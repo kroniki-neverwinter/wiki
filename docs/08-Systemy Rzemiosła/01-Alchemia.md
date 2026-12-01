@@ -134,12 +134,40 @@ Kliknij na **nazwę** przedmiotu, by zacząć wytwarzanie.
 | Mikstura Słonecznej Opończy | butelka, topaz, Słońce Neverwinter, woda święcona |
 
 ### Grupa VII - Trucizny
-| Nazwa Trucizny       | Składniki                            |
-|----------------------|--------------------------------------|
-| Pył Ungol | sakiewka, ruda ungol |
-| Olej Taggit | butelka, grzybki Taggit, orzech Rout |
-| Korzeń Teranivu | butelka, korzeń Teranivu, spirytus alchemiczny |
-| Jad Wielkiego Pająka | fiolka jadu wielkiego pająka |
-| Podmuch Zimy | słoik, smalec, zimny kamień |
-| Jad Ogromnej Osy | fiolka jadu ogromnej osy |
-| Jad Ogromnego Skorpiona | fiolka jadu ogromnego skorpiona |
+
+ST oznacza stopień trudności testu Alchemii przy wytwarzaniu trucizny.
+
+#### I krąg
+
+| Nazwa trucizny | ST | Składniki |
+| --- | ---: | --- |
+| Jad Ogromnej Osy | 23 | fiolka jadu ogromnej osy |
+| Jad Ogromnego Skorpiona | 19 | fiolka jadu ogromnego skorpiona |
+| Jad Wielkiego Pająka | 24 | fiolka jadu wielkiego pająka |
+| Korzeń Teranivu | 22 | butelka, korzeń Teranivu, spirytus alchemiczny |
+| Olej Taggit | 22 | butelka, grzybki Taggit, orzech Rout |
+| Podmuch Zimy | 25 | słoik, smalec, zimny kamień |
+| Pył Ungol | 19 | sakiewka, ruda Ungol |
+
+#### II krąg
+
+| Nazwa trucizny | ST | Składniki |
+| --- | ---: | --- |
+| Diabelski Taniec | 34 | butelka, woda, trujący bluszcz, żywotnik |
+| Esencja Cieni | 32 | butelka, woda, cienisty klejnot |
+| Maź Chaosu | 35 | butelka, spirytus, język Slaada, liść kelanu, grzybki Taggit |
+| Ostrze Śmierci | 38 | butelka, woda, kieł wampira, grzybki Velt |
+| Sok Mózgowy Pełzacza Ścierwojada | 33 | fiolka soku mózgowego Pełzacza Ścierwojada |
+| Spaczenie Umysłu | 36 | butelka, powój, spirytus, rtęć |
+
+#### III krąg
+
+| Nazwa trucizny | ST | Składniki |
+| --- | ---: | --- |
+| Ekstrakt z Czarnego Lotosu | 48 | butelka, woda, kwiat Czarnego Lotosu |
+| Jad Biesa Czeluści | 48 | fiolka jadu Biesa Czeluści |
+| Jad Ogromnego Pająka | 42 | fiolka jadu Ogromnego Pająka |
+| Jad Purpurowego Robala | 48 | fiolka jadu Purpurowego Robala |
+| Jad Wywerny | 44 | fiolka jadu Wywerny |
+| Spojrzenie Meduzy | 46 | butelka, woda, oko meduzy, grzybki Velt |
+| Zarodniki Yalagot | 42 | słoik, smalec, grzybki Yalagot |
