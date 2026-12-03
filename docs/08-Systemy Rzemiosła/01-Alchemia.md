@@ -26,7 +26,7 @@ Istnieją jeszcze dwie osobne gałęzie alchemii: Wyroby Specjalne i Trucizny.
 
 ### Specjalne premie
 
-Atut **Warzenie Mikstur** zapewnia premię +5 do rzutów na Alchemię, odblokowuje wszystkie wyroby grup III-IV oraz następujące Wyroby Specjalne:
+Atut **Warzenie Mikstur** zapewnia premię +2 do rzutów na Alchemię, odblokowuje wszystkie wyroby grup III-IV oraz następujące Wyroby Specjalne:
 
 - Bomba Kwasowa
 - Bomba Ogniowa
