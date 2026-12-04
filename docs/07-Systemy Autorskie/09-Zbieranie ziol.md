@@ -20,7 +20,10 @@ W grze występuje wiele roślin, które mogą mieć zastosowanie w alchemii. I c
 - Elfie Ziele
 - Jemioła
 - Krwawnik
+- Kwaśny Porost
+- Mech Szronowy
 - Melisa
+- Mroczyca
 - Powój
 - Słońce Neverwinter
 - Żywotnik
@@ -33,13 +36,16 @@ W grze występuje wiele roślin, które mogą mieć zastosowanie w alchemii. I c
 - Pięciornik
 - Rozmaryn
 - Skrzyp
+- Szronnica
 - Trujący Bluszcz
 - Widłak
 
 ### Rośliny (i grzyby) znane tylko przez osoby wtajemniczone
 
 **Wymagana Wiedza: Natura 15**
+- Czarny Lotos
 - Grzybki Velt
+- Grzybki Yalagot
 - Imbir
 - Kelan
 - Orchidea
