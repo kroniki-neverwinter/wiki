@@ -60,6 +60,9 @@ Postrzeganie różnych wyznań w Neverwinter i Luskan zostało przedstawione w c
 - **Faworyzowane** - wskazuje na bóstwo ważne dla danego regionu, lub patronujące mu, wielu okolicznych mieszkańców wybiera je na swojego patrona (taki status mają np. bóstwa, których świątynie są obecne w miastach bądź miejscowościach)
 
 ### Panteon ogólny
+<details open>
+    <summary>(...)</summary>
+  
 | Imię | Panteon | Postrzeganie w Neverwinter | Postrzeganie w Luskan | Domeny | Łączenie klas podstawowych dla kapłana |
 | --- | --- | --- | --- | --- | --- |
 | **[Akadi](https://forgottenrealms.fandom.com/wiki/Akadi)** | Ogólny | Neutralne | Neutralne | Powietrze, Iluzje, Oszustwa, Podróż | żadne podstawowe, ani prestiżowe |
@@ -111,8 +114,12 @@ Postrzeganie różnych wyznań w Neverwinter i Luskan zostało przedstawione w c
 | **[Valkur](https://forgottenrealms.fandom.com/wiki/Valkur)** | Ogólny | Neutralne | Faworyzowane | Powietrze, Chaos, Dobro, Ocean, Ochrona, Gniew | łotrzyk, wojownik |
 | **[Velsharoon](https://forgottenrealms.fandom.com/wiki/Velsharoon)** | Ogólny | Zakazane | Niechętnie widziane | Chciwość, Magia, Śmierć, Zazdrość, Zło, Duma, Nieśmierć | czarodziej (specjalista nekromancji) |
 | **[Waukeen](https://forgottenrealms.fandom.com/wiki/Waukeen)** | Ogólny | Faworyzowane | Faworyzowane | Chciwość, Równowaga, Zazdrość, Wiedza, Duma, Ochrona, Lenistwo, Podróż, Handel | bard, łotrzyk |
+</details>
 
 ### [Panteon elfi](https://forgottenrealms.fandom.com/wiki/Seldarine)
+<details open>
+    <summary>(...)</summary>
+  
 | Imię | Panteon | Postrzeganie w Neverwinter | Postrzeganie w Luskan | Domeny | Łączenie klas podstawowych dla kapłana |
 | --- | --- | --- | --- | --- | --- |
 | **[Angharradh](https://forgottenrealms.fandom.com/wiki/Angharradh)** | Seldarine | Neutralne | Neutralne | Chaos, Elfy, Dobro, Wiedza, Roślina, Ochrona, Odnowienie, Gorliwość | wojownik |
@@ -127,6 +134,7 @@ Postrzeganie różnych wyznań w Neverwinter i Luskan zostało przedstawione w c
 | **[Sehanine Moonbow](https://forgottenrealms.fandom.com/wiki/Sehanine_Moonbow)** | Seldarine | Neutralne | Neutralne | Chaos, Dobro, Elfy, Sen, Księżyc, Iluzja, Wiedza, Podróż | czarodziej (specjalista iluzji lub poznania) |
 | **[Shevarash](https://forgottenrealms.fandom.com/wiki/Shevarash)** | Seldarine | Neutralne | Neutralne | Chaos, Elfy, Odwet, Wojna, Duma, Gniew | wojownik, czarownik |
 | **[Solonor Thelandira](https://forgottenrealms.fandom.com/wiki/Solonor_Thelandira)** | Seldarine | Neutralne | Neutralne | Chaos, Dobro, Elfy, Roślina, Wojna | łowca, czarodziej lub czarownik (celem rozwoju mistycznego łucznika) |
+</details>
 
 ### [Panteon drowi](https://forgottenrealms.fandom.com/wiki/Dark_Seldarine)
 
@@ -135,6 +143,9 @@ Postrzeganie różnych wyznań w Neverwinter i Luskan zostało przedstawione w c
 Z uwagi na to, że drowy na serwerze Kroniki Neverwinter **opuściły Podmrok** i związane są ze światem powierzchni, nie istnieje możliwość wyznawania Lolth ani reszty bóstw Mrocznego Seldarine z wyjątkiem Vhaerauna i Eilistraee.
 
 :::
+
+<details open>
+    <summary>(...)</summary>
 
 | Imię | Panteon | Postrzeganie w Neverwinter | Postrzeganie w Luskan | Domeny | Łączenie klas podstawowych dla kapłana |
 | --- | --- | --- | --- | --- | --- |
@@ -158,8 +169,12 @@ Z uwagi na to, że drowy na serwerze Kroniki Neverwinter **opuściły Podmrok** 
 | **[Sharindlar](https://forgottenrealms.fandom.com/wiki/Sharindlar)** | Morndinsamman | Neutralne | Neutralne | Chaos, Czystość, Dobroczynność, Dobro, Krasnoludy, Księżyc, Leczenie, Lenistwo, Urok, Pożądanie | bard |
 | **[Thard Harr](https://forgottenrealms.fandom.com/wiki/Thard_Harr)** | Morndinsamman | Neutralne | Neutralne | Zwierzęta, Chaos, Krasnoludy, Dobro, Rośliny, Gniew | łowca, druid |
 | **[Vergadain](https://forgottenrealms.fandom.com/wiki/Vergadain)** | Morndinsamman | Neutralne | Faworyzowane | Chciwość, Krasnoludy, Obżarstwo, Szczęście, Handel, Oszustwa | łotrzyk |
+</details>
 
 ### [Panteon gnomi](https://forgottenrealms.fandom.com/wiki/Lords_of_the_Golden_Hills)
+<details open>
+    <summary>(...)</summary>
+
 | Imię | Panteon | Postrzeganie w Neverwinter | Postrzeganie w Luskan | Domeny | Łączenie klas podstawowych dla kapłana |
 | --- | --- | --- | --- | --- | --- |
 | **[Baervan Dziki Wędrowiec](https://forgottenrealms.fandom.com/wiki/Baervan_Wildwanderer)** | Władcy ze Złotych Wzgórz | Neutralne | Neutralne | Zwierzęta, Gnomy, Dobro, Rośliny, Podróże | łowca |
@@ -170,8 +185,12 @@ Z uwagi na to, że drowy na serwerze Kroniki Neverwinter **opuściły Podmrok** 
 | **[Garl Świetlistozłoty](https://forgottenrealms.fandom.com/wiki/Garl_Glittergold)** | Władcy ze Złotych Wzgórz | Faworyzowane | Neutralne | Zachłanność, Rzemiosło, Zazdrość, Gnomy, Dobro, Prawo, Ochrona, Oszustwa | łotrzyk, czarodziej (specjalista iluzji) |
 | **[Segojan Herold Ziemi](https://forgottenrealms.fandom.com/wiki/Segojan_Earthcaller)** | Władcy ze Złotych Wzgórz | Neutralne | Neutralne | Jaskinie, Ziemia, Gnomy, Dobro | wojownik, czarodziej (specjalista iluzji) |
 | **[Urdlen](https://forgottenrealms.fandom.com/wiki/Urdlen)** | Władcy ze Złotych Wzgórz | Zakazane | Neutralne | Chaos, Zachłanność, Ziemia, Zazdrość, Zło, Obżarstwo, Gnomy, Nienawiść | łotrzyk |
+</details>
 
 ### [Panteon niziołczy](https://forgottenrealms.fandom.com/wiki/Yondalla's_Children)
+<details open>
+    <summary>(...)</summary>
+
 | Imię | Panteon | Postrzeganie w Neverwinter | Postrzeganie w Luskan | Domeny | Łączenie klas podstawowych dla kapłana |
 | --- | --- | --- | --- | --- | --- |
 | **[Arvoreen](https://forgottenrealms.fandom.com/wiki/Arvoreen)** | Dzieci Yondalli | Neutralne | Neutralne | Dobro, Niziołki, Prawo, Ochrona, Wojna | wojownik, łowca, paladyn |
@@ -181,8 +200,13 @@ Z uwagi na to, że drowy na serwerze Kroniki Neverwinter **opuściły Podmrok** 
 | **[Sheela Peryroyl](https://forgottenrealms.fandom.com/wiki/Sheela_Peryroyl)** | Dzieci Yondalli** | Neutralne | Neutralne | Powietrze, Urok, Niziołi, Pożądanie, Rośliny, Lenistwo | łowca |
 | **[Urogalan](https://forgottenrealms.fandom.com/wiki/Urogalan)** | Dzieci Yondalli | Neutralne | Neutralne | Śmierć, Ziemia, Niziołki, Prawo, Ochrona, Wieczny Spoczynek, Wstrzemięźliwość | brak |
 | **[Yondalla](https://forgottenrealms.fandom.com/wiki/Yondalla)** | Dzieci Yondalli | Faworyzowane | Neutralne | Rodzina, Obżarstwo, Dobro, Niziołki, Ochrona | paladyn |
+</details>
 
 ### [Panteon orczy](https://forgottenrealms.fandom.com/wiki/Orc_pantheon)
+<details open>
+    <summary>(...)</summary>
+
 | Imię | Panteon | Postrzeganie w Neverwinter | Postrzeganie w Luskan | Domeny | Łączenie klas podstawowych dla kapłana |
 | --- | --- | --- | --- | --- | --- |
 | **[Gruumsh](https://forgottenrealms.fandom.com/wiki/Gruumsh)** | Plemię Tego, Który Patrzy | Zakazane | Zakazane | Jaskinie, Chaos, Orkowie, Zło, Nienawiść, Pożądanie, Siła, Wojna, Gniew | barbarzyńca, wojownik |
+</details>
