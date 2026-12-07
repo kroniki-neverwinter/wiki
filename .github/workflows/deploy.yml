@@ -1,0 +1,119 @@
+# Build wiki (Docusaurus) i publikacja na GitHub Pages (gałąź gh-pages, domena z static/CNAME).
+# Zastępuje azure-pipelines.yml. Na PR tylko build: łapie zepsute linki (onBrokenLinks: throw).
+name: deploy
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: wiki-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "BUILD_START=$(date +%s)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      # Bez sekretów (PR z forka) Algolia dostaje atrapy: theme-search-algolia wymaga appId do buildu.
+      - name: Build
+        id: build
+        env:
+          ALGOLIA_APP_ID: ${{ secrets.ALGOLIA_APP_ID || 'placeholder' }}
+          ALGOLIA_API_KEY: ${{ secrets.ALGOLIA_API_KEY || 'placeholder' }}
+          ALGOLIA_INDEX_NAME: ${{ secrets.ALGOLIA_INDEX_NAME || 'placeholder' }}
+        run: npm run build
+
+      - name: Publikacja na gh-pages
+        id: deploy
+        if: github.event_name != 'pull_request' && github.ref_name == 'master'
+        env:
+          GIT_USER: x-access-token
+          GIT_PASS: ${{ github.token }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npx docusaurus deploy --skip-build
+
+      # Karta „Kroniki CI”: zielona po publikacji, czerwona po błędzie (tylko master; PR-y widać w checkach).
+      - name: Discord
+        if: always() && github.event_name != 'pull_request'
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_BUILDS_WEBHOOK }}
+          STATUS: ${{ job.status }}
+          MSG: ${{ github.event.head_commit.message }}
+          EVENT: ${{ github.event_name }}
+          ACTOR: ${{ github.actor }}
+          GH_TOKEN: ${{ github.token }}
+          OUT_BUILD: ${{ steps.build.outcome }}
+          OUT_DEPLOY: ${{ steps.deploy.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          COMMIT_URL: ${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}
+        run: |
+          [ -n "$WEBHOOK" ] || { echo "Brak DISCORD_BUILDS_WEBHOOK, pomijam."; exit 0; }
+          short="${GITHUB_SHA::7}"
+          secs=$(( $(date +%s) - ${BUILD_START:-$(date +%s)} ))
+          took="$(( secs / 60 )) min $(( secs % 60 )) s"
+          if [ "$EVENT" = "push" ]; then source="push do wiki"; else source="ręczny · $ACTOR"; fi
+          quote="${MSG%%$'\n'*}"; quote="${quote:-deploy ręczny}"
+          # PR zmergowany tym pushem: tytuł z linkiem i opis skrócony do 500 znaków
+          pr_quote() {
+            gh api "repos/$1/commits/$2/pulls" 2>/dev/null | jq -r --argjson max 500 '
+              map(select(.merged_at != null)) | first // empty
+              | .html_url as $url
+              | (.body // "" | gsub("\r"; "") | gsub("<!--[\\s\\S]*?-->"; "")
+                 | split("\n")
+                 | map(select(test("\\S") and (test("^_Requested by |^🤖 Generated with|^https://claude\\.ai/code/") | not)))
+                 | map(sub("^#+\\s*(?<h>.*?)\\s*$"; "**\(.h)**"))
+                 | join("\n")) as $body
+              | (if ($body | length) > $max
+                 then ($body[0:$max] | sub("\\s+\\S*$"; "")) + "… [więcej](\($url))"
+                 else $body end) as $short
+              | "**[#\(.number) \(.title)](\($url))**"
+                + ($short | split("\n") | map("\n> " + .) | join(""))' 2>/dev/null || true
+          }
+          pr=""
+          [ "$EVENT" = "push" ] && pr=$(pr_quote "$GITHUB_REPOSITORY" "$GITHUB_SHA")
+          [ -n "$pr" ] && quote="$pr"
+          if [ "$STATUS" = "success" ]; then
+            color=5763719
+            title="Wiki opublikowane"; url="https://wiki.nwn.net.pl"
+            desc="> $quote"
+          else
+            color=15548997
+            if   [ "$OUT_BUILD" = "failure" ]; then step="build Docusaurus (zepsuty link albo MDX?)"
+            elif [ "$OUT_DEPLOY" = "failure" ]; then step="publikacja na gh-pages"
+            else step="inny krok"; fi
+            title="Deploy wiki nieudany"; url="$RUN_URL"
+            desc="Nieudany krok: $step. [Zobacz logi]($RUN_URL)"$'\n'"> $quote"
+          fi
+          jq -n \
+            --arg title "$title" --arg url "$url" --arg desc "$desc" --argjson color "$color" \
+            --arg commit "[\`$short\`]($COMMIT_URL)" --arg source "$source" \
+            --arg foot "deploy.yml · $took" \
+            '{username: "Kroniki CI", avatar_url: "https://github.com/kroniki-neverwinter.png",
+              embeds: [{
+                author: {name: "wiki · deploy"},
+                title: $title, url: $url, description: $desc, color: $color,
+                fields: [
+                  {name: "Commit", value: $commit, inline: true},
+                  {name: "Źródło", value: $source, inline: true}
+                ],
+                footer: {text: $foot}
+              }]}' \
+            | curl -fsS -H 'Content-Type: application/json' -d @- "$WEBHOOK"
