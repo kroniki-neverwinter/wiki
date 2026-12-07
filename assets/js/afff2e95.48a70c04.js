@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkkroniki_neverwinter_wiki=globalThis.webpackChunkkroniki_neverwinter_wiki||[]).push([[2359],{2444(i){i.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"wiedza-o-swiecie"}')}}]);
