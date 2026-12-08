@@ -46,6 +46,7 @@ The development server runs at `http://localhost:3000` by default and reloads af
 | `npm run deploy` | Runs Docusaurus deployment; requires deployment credentials. |
 | `npm run write-translations` | Generates translation files. |
 | `npm run write-heading-ids` | Adds explicit heading IDs to documentation files. |
+| `npm run alchemy-data` | Regenerates `src/data/alchemy.json` and `static/img/alchemia/` for the Alchemia page (see below). |
 
 Run a production build before opening a pull request:
 
@@ -89,6 +90,16 @@ Place images and downloadable files in `static/`. They are served from the site 
 ```md
 ![Example image](/img/wiki/example.png)
 ```
+
+### Alchemia page data
+
+The Alchemia page (`docs/08-Systemy Rzemiosła/01-Alchemia.mdx`, components in `src/components/alchemy/`) reads `src/data/alchemy.json`. Regenerate it after recipes, ingredients or alchemy icons change:
+
+```bash
+KN_SERVER_CONFIG=../ServerConfig KN_R2N=../r2n KN_ALCHEMY_ICONS=../ModuleHak/src/kodeks-alchemy-hub npm run alchemy-data
+```
+
+The paths above are the defaults (repositories cloned next to the wiki). The script keeps only each ingredient's first (visible) essence: the others are discovered in game and must not be published here.
 
 ### Page metadata
 
