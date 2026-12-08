@@ -86,3 +86,14 @@
 
 
 }
+
+/* Zakładki (<Tabs>): aktywna w kolorze akcentu, bo --ifm-color-primary to tu kolor tła. */
+.tabs__item--active {
+  color: var(--hover-link-root-color);
+  border-bottom-color: var(--hover-link-root-color);
+}
+
+[data-theme='dark'] .tabs__item--active {
+  color: var(--dark-link2-color);
+  border-bottom-color: var(--dark-link2-color);
+}

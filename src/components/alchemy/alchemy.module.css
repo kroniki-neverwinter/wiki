@@ -1,0 +1,660 @@
+/* Receptury i Zielnik (Alchemia). Kolory wiki: pergamin, brąz, rdza; każda esencja ma swój kolor z gry (--c). */
+.root {
+  --paper: #f3eedc;
+  --tan: rgb(216, 209, 181);
+  --tan2: rgb(188, 171, 131);
+  --brown: rgb(67, 36, 11);
+  --rust: rgb(136, 59, 40);
+  --mute: #6d5a43;
+  --line: #d9cfb2;
+  --bg: var(--ifm-background-color);
+  --ink: var(--ifm-font-color-base);
+  --rare: #2f6db5;
+  --vrare: #8a3fb0;
+}
+
+:global([data-theme="dark"]) .root {
+  --paper: #1f160c;
+  --tan: #2e2112;
+  --tan2: #4a3820;
+  --brown: #d6b97a;
+  --rust: #e08a5e;
+  --mute: #a8977a;
+  --line: #3a2a18;
+  --rare: #7fb0ec;
+  --vrare: #c99be0;
+}
+
+.root * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.root h2 {
+  color: var(--brown);
+  margin-top: 2rem;
+}
+
+.root button:focus-visible,
+.root input:focus-visible,
+.root select:focus-visible {
+  outline: 3px solid var(--rust);
+  outline-offset: 2px;
+}
+
+.root button {
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.lead {
+  max-width: 72ch;
+}
+
+/* --- Zasady --- */
+.rules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin: 10px 0 8px;
+}
+
+.rules > div {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.rules h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  color: var(--brown);
+}
+
+.rules p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* --- Narzędzia --- */
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 14px;
+}
+
+.groups button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 99px;
+  border: 1px solid var(--tan2);
+  background: var(--bg);
+  font-size: 0.95rem;
+}
+
+.groups button[aria-pressed="true"] {
+  background: var(--brown);
+  border-color: var(--brown);
+  color: var(--bg);
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 18px 0 12px;
+}
+
+.tools input,
+.tools select {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--tan2);
+  border-radius: 8px;
+  padding: 9px 12px;
+  min-height: 44px;
+}
+
+.tools input {
+  flex: 1 1 220px;
+}
+
+.count {
+  font-size: 0.875rem;
+  color: var(--mute);
+  margin-left: auto;
+}
+
+.essenceChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  align-items: center;
+  font-size: 0.875rem;
+  color: var(--mute);
+}
+
+.essenceChips > span {
+  margin-right: 4px;
+}
+
+.essenceChips button {
+  padding: 4px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background: transparent;
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+}
+
+.essenceChips img {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.essenceChips button[aria-pressed="true"] {
+  border-color: var(--rust);
+  background: var(--tan);
+}
+
+.active {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+  margin-bottom: 8px;
+}
+
+.active button {
+  font-size: 0.875rem;
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--rust);
+  background: var(--bg);
+  color: var(--rust);
+}
+
+.empty {
+  padding: 24px;
+  border: 1px dashed var(--tan2);
+  border-radius: 10px;
+  color: var(--mute);
+}
+
+/* --- Lista receptur --- */
+.sectionHead {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--brown);
+  margin: 26px 0 8px;
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.sectionHead small {
+  font-size: 0.875rem;
+  color: var(--mute);
+  font-weight: 400;
+}
+
+.rows {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) 56px 40px minmax(0, 2fr);
+  gap: 12px;
+  align-items: center;
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.row:first-child {
+  border-top: 0;
+}
+
+.row:nth-child(even) {
+  background: color-mix(in srgb, var(--paper) 55%, var(--bg));
+}
+
+.effect {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--mute);
+  margin-top: 2px;
+}
+
+.dc {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: right;
+}
+
+.dc small {
+  color: var(--mute);
+}
+
+.rowGlyph img {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
+.ings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.ings button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8125rem;
+  padding: 2px 8px 2px 3px;
+  border-radius: 7px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.ings button:hover {
+  border-color: var(--tan2);
+}
+
+.ings img,
+.ph {
+  width: 26px;
+  height: 23px;
+  border-radius: 4px;
+  background: var(--tan);
+  display: block;
+}
+
+.ings button.on {
+  border-color: var(--rust);
+  background: color-mix(in srgb, var(--rust) 14%, var(--bg));
+}
+
+/* --- Zielnik: wybór esencji --- */
+.picker {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.picker button {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 8px 2px 6px;
+  border: 0;
+  border-bottom: 4px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  text-align: center;
+  transition: background 0.15s;
+}
+
+.picker img {
+  width: 44px;
+  height: 44px;
+}
+
+.picker b {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.picker small {
+  font-size: 0.8125rem;
+  color: var(--mute);
+}
+
+.picker button:hover {
+  background: var(--tan);
+}
+
+.picker button[aria-pressed="true"] {
+  background: var(--tan);
+  border-bottom-color: var(--c);
+}
+
+.picker button.opposite {
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--c) 70%, transparent);
+}
+
+.essenceCard {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  margin: 12px 0 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--c) 16%, var(--bg));
+  border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line));
+}
+
+.essenceCard > img {
+  width: 56px;
+  height: 56px;
+}
+
+.essenceCard h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--brown);
+}
+
+.essenceCard p {
+  margin: 4px 0 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.chip {
+  font-size: 0.8125rem;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+/* --- Zielnik: siatka i panel --- */
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 20px;
+  align-items: start;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 4px 10px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  text-align: left;
+}
+
+.card:hover {
+  border-color: var(--tan2);
+  background: var(--paper);
+}
+
+.card[aria-pressed="true"] {
+  border-color: var(--rust);
+  box-shadow: 0 0 0 1px var(--rust);
+  background: var(--paper);
+}
+
+.card b {
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.pic {
+  grid-row: span 2;
+  width: 62px;
+  height: 56px;
+  border-radius: 7px;
+  background: var(--tan);
+  display: grid;
+  place-items: center;
+}
+
+.pic img {
+  width: 51px;
+  height: 45px;
+}
+
+.essenceRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  font-size: 0.8125rem;
+}
+
+.essenceName {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.essenceName img {
+  width: 22px;
+  height: 22px;
+}
+
+.dots {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--c);
+}
+
+.pospolity,
+.rzadki,
+.bardzo_rzadki,
+.mistrzowski {
+  font-size: 0.8125rem;
+  color: var(--mute);
+}
+
+.rzadki {
+  color: var(--rare);
+}
+
+.bardzo_rzadki {
+  color: var(--vrare);
+}
+
+.mistrzowski {
+  color: var(--rust);
+  font-weight: 700;
+}
+
+.detail {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 12px);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.engraving img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.bigIcon {
+  width: 100%;
+  aspect-ratio: 34 / 30;
+  max-height: 170px;
+  background: var(--tan);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+.bigIcon img {
+  height: 85%;
+}
+
+.detail h3 {
+  margin: 10px 0 2px;
+  font-size: 1.35rem;
+  color: var(--brown);
+}
+
+.detail table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  margin: 10px 0 0;
+}
+
+.detail tr,
+.detail td {
+  background: transparent;
+  border: 0;
+}
+
+.detail td {
+  padding: 6px 4px;
+  border-top: 1px solid var(--line);
+  vertical-align: middle;
+}
+
+.detail td:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.hint {
+  font-size: 0.8125rem;
+  color: var(--mute);
+  margin: 10px 0 0;
+}
+
+/* Glif nieznanej esencji jest ciemny: w trybie ciemnym dostaje jasne tło. */
+:global([data-theme='dark']) .root img[src$='kn_alc_gh_unk.png'] {
+  background: #cdbf9c;
+  border-radius: 50%;
+}
+
+/* --- Tabela efektów --- */
+.scroll {
+  overflow-x: auto;
+}
+
+.effects {
+  display: table;
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.effects th {
+  background: var(--tan);
+  color: var(--brown);
+}
+
+.effects th,
+.effects td {
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.num {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.effects tr.highlight td {
+  background: color-mix(in srgb, var(--c) 18%, var(--bg));
+}
+
+@media (max-width: 1100px) {
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .detail {
+    position: static;
+    order: -1;
+  }
+
+  .engraving img {
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 700px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+  }
+
+  .row .ings {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .picker {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .count {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .effects {
+    font-size: 0.8125rem;
+  }
+
+  .effects th,
+  .effects td {
+    padding: 6px 4px;
+  }
+
+  .essenceCard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .picker button {
+    transition: none;
+  }
+}

@@ -1,0 +1,23 @@
+---
+title: "Alchemia"
+---
+
+import Tabs from "@theme/Tabs";
+import TabItem from "@theme/TabItem";
+import Receptury from "@site/src/components/alchemy/Receptury";
+import Zielnik from "@site/src/components/alchemy/Zielnik";
+
+###### Pokrewne tematy: [Zbieranie ziół](https://wiki.nwn.net.pl/docs/Systemy%20Autorskie/Zbieranie%20ziol), [Wyroby alchemiczne](https://wiki.nwn.net.pl/docs/Przedmioty/Wyroby%20alchemiczne), [Przedmioty runiczne](https://wiki.nwn.net.pl/docs/Przedmioty/Przedmioty%20runiczne)
+
+Alchemia pozwala wytwarzać mikstury, runy, trucizny i inne wyroby alchemiczne. Podstawowe składniki kupisz w sklepie, zioła zbierzesz, inne zdobędziesz z potworów (np. krew trolla) albo znajdziesz w skrzyniach ze skarbami (np. rtęć). Warzenie trwa kilka sekund i nie koliduje z rzemiosłami czasochłonnymi, takimi jak Kowalstwo czy Płatnerstwo.
+
+Zakładka **Receptury** to zasady warzenia i spis wszystkich wyrobów z filtrem po grupie, esencji i składniku. Zakładka **Zielnik** pokazuje składniki aktywne pogrupowane po esencji, czyli to, czego szukasz do własnych mikstur w Pracowni.
+
+<Tabs queryString="widok">
+  <TabItem value="receptury" label="Receptury" default>
+    <Receptury />
+  </TabItem>
+  <TabItem value="zielnik" label="Zielnik">
+    <Zielnik />
+  </TabItem>
+</Tabs>

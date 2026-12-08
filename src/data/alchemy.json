@@ -1,0 +1,2903 @@
+{
+ "source": "ServerConfig/alchemy-lab (recipes, essences, classic-potions), r2n Component.cs",
+ "recipes": [
+  {
+   "id": "101",
+   "name": "Mikstura Leczenia Lekkich Ran",
+   "dc": 14,
+   "essence": "odn",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Krwawnik",
+     "icon": "kn_alc_i_krwawn"
+    },
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    }
+   ]
+  },
+  {
+   "id": "102",
+   "name": "Mikstura Korowej Skóry",
+   "dc": 12,
+   "essence": "kam",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Kora Dębu",
+     "icon": "kn_alc_i_kora"
+    },
+    {
+     "name": "Bagienne ziele",
+     "icon": "kn_alc_i_bagzie"
+    }
+   ]
+  },
+  {
+   "id": "103",
+   "name": "Woda Święcona",
+   "dc": 10,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Jemioła",
+     "icon": "kn_alc_i_jemiola"
+    }
+   ]
+  },
+  {
+   "id": "104",
+   "name": "Mikstura Żelaznego Żołądka",
+   "dc": 16,
+   "essence": "swi",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Mięta",
+     "icon": "kn_alc_i_mieta"
+    },
+    {
+     "name": "Słońce Neverwinter",
+     "icon": "kn_alc_i_slonce"
+    }
+   ]
+  },
+  {
+   "id": "106",
+   "name": "Maść Kauczukowa",
+   "dc": 14,
+   "essence": null,
+   "effect": "+4 Cichy chód na 1 godzinę czasu gry",
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Smalec",
+     "icon": "kn_alc_i_smalec"
+    },
+    {
+     "name": "Gałąź kauczukowca",
+     "icon": "kn_alc_i_kauczuk"
+    }
+   ]
+  },
+  {
+   "id": "107",
+   "name": "Maść Lecznicza",
+   "dc": 12,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Smalec",
+     "icon": "kn_alc_i_smalec"
+    },
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    },
+    {
+     "name": "Pokrzywa",
+     "icon": "kn_alc_i_pokrzyw"
+    }
+   ]
+  },
+  {
+   "id": "108",
+   "name": "Zestaw do kamuflażu",
+   "dc": 14,
+   "essence": null,
+   "effect": "+4 Ukrywanie na 1 godzinę czasu gry",
+   "components": [
+    {
+     "name": "Sakiewka",
+     "icon": "kn_alc_i_sakiew"
+    },
+    {
+     "name": "Popiół",
+     "icon": "kn_alc_i_popiol"
+    },
+    {
+     "name": "Kora Dębu",
+     "icon": "kn_alc_i_kora"
+    },
+    {
+     "name": "Tatarak",
+     "icon": "kn_alc_i_tatarak"
+    }
+   ]
+  },
+  {
+   "id": "109",
+   "name": "Zestaw Uzdrowiciela (+1)",
+   "dc": 12,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    },
+    {
+     "name": "Sukno",
+     "icon": "kn_alc_i_sukno"
+    }
+   ]
+  },
+  {
+   "id": "201",
+   "name": "Mikstura Leczenia Średnich Ran",
+   "dc": 20,
+   "essence": "odn",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Krwawnik",
+     "icon": "kn_alc_i_krwawn"
+    },
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    }
+   ]
+  },
+  {
+   "id": "202",
+   "name": "Worek Pętlinogi",
+   "dc": 18,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Sakiewka",
+     "icon": "kn_alc_i_sakiew"
+    },
+    {
+     "name": "Gałąź kauczukowca",
+     "icon": "kn_alc_i_kauczuk"
+    },
+    {
+     "name": "Lina",
+     "icon": "kn_alc_i_lina"
+    }
+   ]
+  },
+  {
+   "id": "203",
+   "name": "Duszący Pył",
+   "dc": 18,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Sakiewka",
+     "icon": "kn_alc_i_sakiew"
+    },
+    {
+     "name": "Popiół",
+     "icon": "kn_alc_i_popiol"
+    },
+    {
+     "name": "Powój",
+     "icon": "kn_alc_i_powoj"
+    },
+    {
+     "name": "Trujący bluszcz",
+     "icon": "kn_alc_i_bluszcz"
+    }
+   ]
+  },
+  {
+   "id": "204",
+   "name": "Mikstura Błogosławieństwa",
+   "dc": 22,
+   "essence": "neu",
+   "effect": null,
+   "components": [
+    {
+     "name": "Woda Święcona",
+     "icon": "kn_alc_i_wodasw"
+    },
+    {
+     "name": "Aloes",
+     "icon": "kn_alc_i_aloes"
+    }
+   ]
+  },
+  {
+   "id": "205",
+   "name": "Kamień Gromu",
+   "dc": 18,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Opiłki metalu",
+     "icon": "kn_alc_i_opilki"
+    }
+   ]
+  },
+  {
+   "id": "206",
+   "name": "Ogień Alchemiczny",
+   "dc": 24,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Siarka",
+     "icon": "kn_alc_i_siarka"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    }
+   ]
+  },
+  {
+   "id": "207",
+   "name": "Mikstura Oddychania Pod Wodą",
+   "dc": 26,
+   "essence": "neu",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Ziarna gorczycy",
+     "icon": "kn_alc_i_gorczyc"
+    },
+    {
+     "name": "Rybie skrzela",
+     "icon": "kn_alc_i_skrzela"
+    },
+    {
+     "name": "Liść kelanu",
+     "icon": "kn_alc_i_kelan"
+    }
+   ]
+  },
+  {
+   "id": "301",
+   "name": "Mikstura Intelektu",
+   "dc": 32,
+   "essence": "um",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Rozmaryn",
+     "icon": "kn_alc_i_rozmar"
+    },
+    {
+     "name": "Ogon Myszy",
+     "icon": "kn_alc_i_mysz"
+    }
+   ]
+  },
+  {
+   "id": "302",
+   "name": "Mikstura Kondycji",
+   "dc": 32,
+   "essence": "krz",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Kieł dzika",
+     "icon": "kn_alc_i_dzik"
+    },
+    {
+     "name": "Grzybki Velt",
+     "icon": "kn_alc_i_velt"
+    }
+   ]
+  },
+  {
+   "id": "303",
+   "name": "Mikstura Leczenia Poważnych Ran",
+   "dc": 28,
+   "essence": "odn",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Krwawnik",
+     "icon": "kn_alc_i_krwawn"
+    },
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    },
+    {
+     "name": "Skrzyp",
+     "icon": "kn_alc_i_skrzyp"
+    }
+   ]
+  },
+  {
+   "id": "304",
+   "name": "Mikstura Majestatu",
+   "dc": 32,
+   "essence": "um",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Pióro orła",
+     "icon": "kn_alc_i_orzel"
+    },
+    {
+     "name": "Kwiat Orchidei",
+     "icon": "kn_alc_i_orchid"
+    }
+   ]
+  },
+  {
+   "id": "305",
+   "name": "Mikstura Pomocy",
+   "dc": 30,
+   "essence": "neu",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Liść kelanu",
+     "icon": "kn_alc_i_kelan"
+    },
+    {
+     "name": "Imbir",
+     "icon": "kn_alc_i_imbir"
+    }
+   ]
+  },
+  {
+   "id": "306",
+   "name": "Mikstura Rozsądku",
+   "dc": 32,
+   "essence": "um",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Pióro sowy",
+     "icon": "kn_alc_i_sowa"
+    },
+    {
+     "name": "Orzech Rout",
+     "icon": "kn_alc_i_rout"
+    }
+   ]
+  },
+  {
+   "id": "307",
+   "name": "Mikstura Siły",
+   "dc": 32,
+   "essence": "krz",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Ząb wilka",
+     "icon": "kn_alc_i_wilk"
+    },
+    {
+     "name": "Grzybki Velt",
+     "icon": "kn_alc_i_velt"
+    }
+   ]
+  },
+  {
+   "id": "308",
+   "name": "Mikstura Zręczności",
+   "dc": 32,
+   "essence": "zwi",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Pazur pantery",
+     "icon": "kn_alc_i_pantera"
+    },
+    {
+     "name": "Grzybki Velt",
+     "icon": "kn_alc_i_velt"
+    }
+   ]
+  },
+  {
+   "id": "309",
+   "name": "Zestaw Uzdrowicienia +3",
+   "dc": 30,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Sukno",
+     "icon": "kn_alc_i_sukno"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    }
+   ]
+  },
+  {
+   "id": "310",
+   "name": "Mikstura Niewidzialności",
+   "dc": 36,
+   "essence": "cien",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Kora Dębu",
+     "icon": "kn_alc_i_kora"
+    },
+    {
+     "name": "Pyłek fey",
+     "icon": "kn_alc_i_fey"
+    }
+   ]
+  },
+  {
+   "id": "401",
+   "name": "Antidotum",
+   "dc": 38,
+   "essence": "odn",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Ostropest",
+     "icon": "kn_alc_i_ostrop"
+    },
+    {
+     "name": "Liść kelanu",
+     "icon": "kn_alc_i_kelan"
+    },
+    {
+     "name": "Mięta",
+     "icon": "kn_alc_i_mieta"
+    }
+   ]
+  },
+  {
+   "id": "402",
+   "name": "Księżycowy Pył",
+   "dc": 40,
+   "essence": "um",
+   "effect": "+10 Spostrzegawczość, +10 Nasłuchiwanie, −4 Wola na 5 tur",
+   "components": [
+    {
+     "name": "Sakiewka",
+     "icon": "kn_alc_i_sakiew"
+    },
+    {
+     "name": "Imbir",
+     "icon": "kn_alc_i_imbir"
+    },
+    {
+     "name": "Żywotnik",
+     "icon": "kn_alc_i_zywotn"
+    },
+    {
+     "name": "Diament",
+     "icon": "kn_alc_i_diament"
+    },
+    {
+     "name": "Mąka",
+     "icon": "kn_alc_i_maka"
+    }
+   ]
+  },
+  {
+   "id": "403",
+   "name": "Mentat",
+   "dc": 40,
+   "essence": "um",
+   "effect": "+2 Mądrość, +4 Wola, −4 Refleks na 5 tur",
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Tatarak",
+     "icon": "kn_alc_i_tatarak"
+    },
+    {
+     "name": "Melisa",
+     "icon": "kn_alc_i_melisa"
+    },
+    {
+     "name": "Aloes",
+     "icon": "kn_alc_i_aloes"
+    }
+   ]
+  },
+  {
+   "id": "404",
+   "name": "Mikstura Mniejszego Przywrócenia",
+   "dc": 38,
+   "essence": "odn",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    },
+    {
+     "name": "Pięciornik",
+     "icon": "kn_alc_i_piecior"
+    }
+   ]
+  },
+  {
+   "id": "405",
+   "name": "Mikstura Szybkości",
+   "dc": 40,
+   "essence": "zwi",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Żywotnik",
+     "icon": "kn_alc_i_zywotn"
+    },
+    {
+     "name": "Grzybki Velt",
+     "icon": "kn_alc_i_velt"
+    }
+   ]
+  },
+  {
+   "id": "406",
+   "name": "Mikstura Widzenia",
+   "dc": 42,
+   "essence": "um",
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Orzech Rout",
+     "icon": "kn_alc_i_rout"
+    },
+    {
+     "name": "Widłak",
+     "icon": "kn_alc_i_widlak"
+    }
+   ]
+  },
+  {
+   "id": "407",
+   "name": "Napar Trolla",
+   "dc": 44,
+   "essence": "zyw",
+   "effect": "Regeneracja 10 PŻ na rundę przez 5 tur",
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Krew trolla",
+     "icon": "kn_alc_i_troll"
+    },
+    {
+     "name": "Krwawnik",
+     "icon": "kn_alc_i_krwawn"
+    },
+    {
+     "name": "Pokrzywa",
+     "icon": "kn_alc_i_pokrzyw"
+    }
+   ]
+  },
+  {
+   "id": "501",
+   "name": "Runa Mocy",
+   "dc": 54,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Rubin",
+     "icon": "kn_alc_i_rubin"
+    },
+    {
+     "name": "Uncja Złota",
+     "icon": "kn_alc_i_zloto"
+    }
+   ]
+  },
+  {
+   "id": "502",
+   "name": "Runa Ognia",
+   "dc": 54,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Ognisty Opal",
+     "icon": "kn_alc_i_opal"
+    },
+    {
+     "name": "Ogień Alchemiczny",
+     "icon": "kn_alc_i_ogien"
+    }
+   ]
+  },
+  {
+   "id": "503",
+   "name": "Runa Mrozu",
+   "dc": 54,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Perła",
+     "icon": "kn_alc_i_perla"
+    },
+    {
+     "name": "Szafir",
+     "icon": "kn_alc_i_szafir"
+    },
+    {
+     "name": "Zimny Kamień",
+     "icon": "kn_alc_i_zimny"
+    }
+   ]
+  },
+  {
+   "id": "504",
+   "name": "Runa Ziemi",
+   "dc": 56,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Szmaragd",
+     "icon": "kn_alc_i_szmar"
+    },
+    {
+     "name": "Węgiel",
+     "icon": "kn_alc_i_wegiel"
+    },
+    {
+     "name": "Uncja Mithralu",
+     "icon": "kn_alc_i_mithral"
+    }
+   ]
+  },
+  {
+   "id": "505",
+   "name": "Runa Błyskawicy",
+   "dc": 58,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Szafir",
+     "icon": "kn_alc_i_szafir"
+    },
+    {
+     "name": "Topaz",
+     "icon": "kn_alc_i_topaz"
+    },
+    {
+     "name": "Pióro orła",
+     "icon": "kn_alc_i_orzel"
+    }
+   ]
+  },
+  {
+   "id": "506",
+   "name": "Runa Cienia",
+   "dc": 60,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Cienisty Klejnot",
+     "icon": "kn_alc_i_cienkl"
+    },
+    {
+     "name": "Popiół",
+     "icon": "kn_alc_i_popiol"
+    }
+   ]
+  },
+  {
+   "id": "507",
+   "name": "Runa Trucizny",
+   "dc": 58,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Szmaragd",
+     "icon": "kn_alc_i_szmar"
+    },
+    {
+     "name": "Rtęć",
+     "icon": "kn_alc_i_rtec"
+    },
+    {
+     "name": "Butla Kwasu",
+     "icon": "kn_alc_i_kwas"
+    }
+   ]
+  },
+  {
+   "id": "508",
+   "name": "Runa Magii",
+   "dc": 60,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Szafir",
+     "icon": "kn_alc_i_szafir"
+    },
+    {
+     "name": "Uncja Mithralu",
+     "icon": "kn_alc_i_mithral"
+    },
+    {
+     "name": "Pióro sowy",
+     "icon": "kn_alc_i_sowa"
+    }
+   ]
+  },
+  {
+   "id": "509",
+   "name": "Runa Czaszki",
+   "dc": 60,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Diament",
+     "icon": "kn_alc_i_diament"
+    },
+    {
+     "name": "Węgiel",
+     "icon": "kn_alc_i_wegiel"
+    },
+    {
+     "name": "Ząb wilka",
+     "icon": "kn_alc_i_wilk"
+    }
+   ]
+  },
+  {
+   "id": "510",
+   "name": "Runa Błogosławiona",
+   "dc": 54,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Topaz",
+     "icon": "kn_alc_i_topaz"
+    },
+    {
+     "name": "Diament",
+     "icon": "kn_alc_i_diament"
+    },
+    {
+     "name": "Woda Święcona",
+     "icon": "kn_alc_i_wodasw"
+    }
+   ]
+  },
+  {
+   "id": "511",
+   "name": "Runa Wampira",
+   "dc": 54,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Tabliczka runiczna",
+     "icon": "kn_alc_i_tablicz"
+    },
+    {
+     "name": "Rubin",
+     "icon": "kn_alc_i_rubin"
+    },
+    {
+     "name": "Kieł wampira",
+     "icon": "kn_alc_i_wampir"
+    },
+    {
+     "name": "Rtęć",
+     "icon": "kn_alc_i_rtec"
+    }
+   ]
+  },
+  {
+   "id": "512",
+   "name": "Srebro Alchemiczne",
+   "dc": 50,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Uncja Srebra",
+     "icon": "kn_alc_i_srebro"
+    },
+    {
+     "name": "Szafir",
+     "icon": "kn_alc_i_szafir"
+    },
+    {
+     "name": "Uncja Mithralu",
+     "icon": "kn_alc_i_mithral"
+    },
+    {
+     "name": "Ogień Alchemiczny",
+     "icon": "kn_alc_i_ogien"
+    }
+   ]
+  },
+  {
+   "id": "601",
+   "name": "Biała Wróżka",
+   "dc": 30,
+   "essence": null,
+   "effect": "Broń miotana: Uśpienie (ST 26) na 10 rund",
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Powój",
+     "icon": "kn_alc_i_powoj"
+    },
+    {
+     "name": "Melisa",
+     "icon": "kn_alc_i_melisa"
+    }
+   ]
+  },
+  {
+   "id": "602",
+   "name": "Bomba Kwasowa",
+   "dc": 40,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Butla Kwasu",
+     "icon": "kn_alc_i_kwas"
+    },
+    {
+     "name": "Ogień Alchemiczny",
+     "icon": "kn_alc_i_ogien"
+    },
+    {
+     "name": "Siarka",
+     "icon": "kn_alc_i_siarka"
+    }
+   ]
+  },
+  {
+   "id": "603",
+   "name": "Bomba Ogniowa",
+   "dc": 40,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Węgiel",
+     "icon": "kn_alc_i_wegiel"
+    },
+    {
+     "name": "Ogień Alchemiczny",
+     "icon": "kn_alc_i_ogien"
+    },
+    {
+     "name": "Siarka",
+     "icon": "kn_alc_i_siarka"
+    }
+   ]
+  },
+  {
+   "id": "604",
+   "name": "Flakon Życia",
+   "dc": 60,
+   "essence": null,
+   "effect": "Ożywienie martwych",
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Diament",
+     "icon": "kn_alc_i_diament"
+    },
+    {
+     "name": "Woda Święcona",
+     "icon": "kn_alc_i_wodasw"
+    },
+    {
+     "name": "Kwiat Orchidei",
+     "icon": "kn_alc_i_orchid"
+    }
+   ]
+  },
+  {
+   "id": "605",
+   "name": "Mikstura Oddechu Smoka",
+   "dc": 56,
+   "essence": null,
+   "effect": "Atak oddechowy: smocze zionięcie",
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Siarka",
+     "icon": "kn_alc_i_siarka"
+    },
+    {
+     "name": "Fiolka Jadu Wywerny",
+     "icon": "kn_alc_i_m_wywer"
+    }
+   ]
+  },
+  {
+   "id": "606",
+   "name": "Zestaw Uzdrowicienia +10",
+   "dc": 40,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Sukno",
+     "icon": "kn_alc_i_sukno"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Elfie ziele",
+     "icon": "kn_alc_i_elfzie"
+    }
+   ]
+  },
+  {
+   "id": "607",
+   "name": "Mikstura Słonecznej Opończy",
+   "dc": 50,
+   "essence": "swi",
+   "effect": "Pochłania 10 poziomów zaklęć Nekromancji na 5 tur lub do wyczerpania",
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Topaz",
+     "icon": "kn_alc_i_topaz"
+    },
+    {
+     "name": "Słońce Neverwinter",
+     "icon": "kn_alc_i_slonce"
+    },
+    {
+     "name": "Woda Święcona",
+     "icon": "kn_alc_i_wodasw"
+    }
+   ]
+  },
+  {
+   "id": "701",
+   "name": "Jad Ogromnej Osy",
+   "dc": 23,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Jadu Ogromnej Osy",
+     "icon": "kn_alc_i_j_osa"
+    }
+   ]
+  },
+  {
+   "id": "702",
+   "name": "Jad Ogromnego Skorpiona",
+   "dc": 19,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Jadu Ogromnego Skorpiona",
+     "icon": "kn_alc_i_j_skorp"
+    }
+   ]
+  },
+  {
+   "id": "703",
+   "name": "Jad Wielkiego Pająka",
+   "dc": 24,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Jadu Wielkiego Pająka",
+     "icon": "kn_alc_i_j_pajak"
+    }
+   ]
+  },
+  {
+   "id": "704",
+   "name": "Korzeń Teranivu",
+   "dc": 22,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Korzeń Teranivu",
+     "icon": "kn_alc_i_teraniv"
+    }
+   ]
+  },
+  {
+   "id": "705",
+   "name": "Olej Taggit",
+   "dc": 22,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Orzech Rout",
+     "icon": "kn_alc_i_rout"
+    },
+    {
+     "name": "Grzybki Taggit",
+     "icon": "kn_alc_i_taggit"
+    }
+   ]
+  },
+  {
+   "id": "706",
+   "name": "Podmuch Zimy",
+   "dc": 25,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Zimny Kamień",
+     "icon": "kn_alc_i_zimny"
+    },
+    {
+     "name": "Smalec",
+     "icon": "kn_alc_i_smalec"
+    }
+   ]
+  },
+  {
+   "id": "707",
+   "name": "Pył Ungol",
+   "dc": 19,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Sakiewka",
+     "icon": "kn_alc_i_sakiew"
+    },
+    {
+     "name": "Ruda Ungol",
+     "icon": "kn_alc_i_ungol"
+    }
+   ]
+  },
+  {
+   "id": "711",
+   "name": "Diabelski Taniec",
+   "dc": 34,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Trujący bluszcz",
+     "icon": "kn_alc_i_bluszcz"
+    },
+    {
+     "name": "Żywotnik",
+     "icon": "kn_alc_i_zywotn"
+    }
+   ]
+  },
+  {
+   "id": "712",
+   "name": "Esencja Cieni",
+   "dc": 32,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Cienisty Klejnot",
+     "icon": "kn_alc_i_cienkl"
+    }
+   ]
+  },
+  {
+   "id": "713",
+   "name": "Maź Chaosu",
+   "dc": 35,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Język Slaada",
+     "icon": "kn_alc_i_j_slaad"
+    },
+    {
+     "name": "Liść kelanu",
+     "icon": "kn_alc_i_kelan"
+    },
+    {
+     "name": "Grzybki Taggit",
+     "icon": "kn_alc_i_taggit"
+    }
+   ]
+  },
+  {
+   "id": "714",
+   "name": "Ostrze Śmierci",
+   "dc": 38,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Kieł wampira",
+     "icon": "kn_alc_i_wampir"
+    },
+    {
+     "name": "Grzybki Velt",
+     "icon": "kn_alc_i_velt"
+    }
+   ]
+  },
+  {
+   "id": "715",
+   "name": "Sok Mózgowy Pełzacza Ścierwojada",
+   "dc": 33,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Soku Mózgowego Pełzacza Ścierwojada",
+     "icon": "kn_alc_i_j_pelsc"
+    }
+   ]
+  },
+  {
+   "id": "716",
+   "name": "Spaczenie Umysłu",
+   "dc": 36,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Powój",
+     "icon": "kn_alc_i_powoj"
+    },
+    {
+     "name": "Spirytus alchemiczny",
+     "icon": "kn_alc_i_spiryt"
+    },
+    {
+     "name": "Rtęć",
+     "icon": "kn_alc_i_rtec"
+    }
+   ]
+  },
+  {
+   "id": "721",
+   "name": "Ekstrakt z Czarnego Lotosu",
+   "dc": 48,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Kwiat Czarnego Lotosu",
+     "icon": "kn_alc_i_lotos"
+    }
+   ]
+  },
+  {
+   "id": "722",
+   "name": "Jad Biesa Czeluści",
+   "dc": 48,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Jadu Biesa Czeluści",
+     "icon": "kn_alc_i_j_biesa"
+    }
+   ]
+  },
+  {
+   "id": "723",
+   "name": "Jad Ogromnego Pająka",
+   "dc": 42,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Jadu Ogromnego Pająka",
+     "icon": "kn_alc_i_j_paj_o"
+    }
+   ]
+  },
+  {
+   "id": "724",
+   "name": "Jad Purpurowego Robala",
+   "dc": 48,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Jadu Purpurowego Robala",
+     "icon": "kn_alc_i_j_purpr"
+    }
+   ]
+  },
+  {
+   "id": "725",
+   "name": "Jad Wywerny",
+   "dc": 44,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Fiolka Jadu Wywerny",
+     "icon": "kn_alc_i_m_wywer"
+    }
+   ]
+  },
+  {
+   "id": "726",
+   "name": "Spojrzenie Meduzy",
+   "dc": 46,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Butelka na miksturę",
+     "icon": "kn_alc_i_butelka"
+    },
+    {
+     "name": "Woda",
+     "icon": "kn_alc_i_woda"
+    },
+    {
+     "name": "Oko Meduzy",
+     "icon": "kn_alc_i_oko_med"
+    },
+    {
+     "name": "Grzybki Velt",
+     "icon": "kn_alc_i_velt"
+    }
+   ]
+  },
+  {
+   "id": "727",
+   "name": "Zarodniki Yalagot",
+   "dc": 42,
+   "essence": null,
+   "effect": null,
+   "components": [
+    {
+     "name": "Słoik",
+     "icon": "kn_alc_i_sloik"
+    },
+    {
+     "name": "Smalec",
+     "icon": "kn_alc_i_smalec"
+    },
+    {
+     "name": "Grzybki Yalagot",
+     "icon": "kn_alc_i_yalagot"
+    }
+   ]
+  }
+ ],
+ "ingredients": [
+  {
+   "name": "Krwawnik",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_krwawn",
+   "engraving": "kn_alc_e_krwawn",
+   "essence": "zyw",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Elfie ziele",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_elfzie",
+   "engraving": "kn_alc_e_elfzie",
+   "essence": "zyw",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    },
+    {
+     "dc": 20,
+     "minutes": 45
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Kora Dębu",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_kora",
+   "engraving": "kn_alc_e_kora",
+   "essence": "kam",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 0
+  },
+  {
+   "name": "Bagienne ziele",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_bagzie",
+   "engraving": "kn_alc_e_bagzie",
+   "essence": "kam",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Jemioła",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_jemiola",
+   "engraving": "kn_alc_e_jemiola",
+   "essence": "swi",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Mięta",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_mieta",
+   "engraving": "kn_alc_e_mieta",
+   "essence": "szr",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 0
+  },
+  {
+   "name": "Pokrzywa",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_pokrzyw",
+   "engraving": "kn_alc_e_pokrzyw",
+   "essence": "kwas",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 0
+  },
+  {
+   "name": "Tatarak",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_tatarak",
+   "engraving": "kn_alc_e_tatarak",
+   "essence": "cien",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 0
+  },
+  {
+   "name": "Powój",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_powoj",
+   "engraving": "kn_alc_e_powoj",
+   "essence": "kam",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Opiłki metalu",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_opilki",
+   "engraving": "kn_alc_e_opilki",
+   "essence": "grom",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Siarka",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_siarka",
+   "engraving": "kn_alc_e_siarka",
+   "essence": "zar",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Ziarna gorczycy",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_gorczyc",
+   "engraving": "kn_alc_e_gorczyc",
+   "essence": "zar",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Rybie skrzela",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_skrzela",
+   "engraving": "kn_alc_e_skrzela",
+   "essence": "zwi",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Skrzyp",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_skrzyp",
+   "engraving": "kn_alc_e_skrzyp",
+   "essence": "kam",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 10
+  },
+  {
+   "name": "Węgiel",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_wegiel",
+   "engraving": "kn_alc_e_wegiel",
+   "essence": "zar",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Rozmaryn",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_rozmar",
+   "engraving": "kn_alc_e_rozmar",
+   "essence": "um",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 10
+  },
+  {
+   "name": "Melisa",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_melisa",
+   "engraving": "kn_alc_e_melisa",
+   "essence": "um",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Pięciornik",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_piecior",
+   "engraving": "kn_alc_e_piecior",
+   "essence": "zyw",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 10
+  },
+  {
+   "name": "Ostropest",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_ostrop",
+   "engraving": "kn_alc_e_ostrop",
+   "essence": "zyw",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Widłak",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_widlak",
+   "engraving": "kn_alc_e_widlak",
+   "essence": "zar",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 10
+  },
+  {
+   "name": "Żywotnik",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_zywotn",
+   "engraving": "kn_alc_e_zywotn",
+   "essence": "zwi",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Ogon Myszy",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_mysz",
+   "engraving": "kn_alc_e_mysz",
+   "essence": "cien",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    },
+    {
+     "dc": 20,
+     "minutes": 45
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Pióro sowy",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_sowa",
+   "engraving": "kn_alc_e_sowa",
+   "essence": "um",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Pióro orła",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_orzel",
+   "engraving": "kn_alc_e_orzel",
+   "essence": "um",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Ogień Alchemiczny",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_ogien",
+   "engraving": "kn_alc_e_ogien",
+   "essence": "zar",
+   "strength": 2,
+   "hidden": [],
+   "nature": null
+  },
+  {
+   "name": "Butla Kwasu",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_kwas",
+   "engraving": "kn_alc_e_kwas",
+   "essence": "kwas",
+   "strength": 2,
+   "hidden": [],
+   "nature": null
+  },
+  {
+   "name": "Mech szronowy",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_mech",
+   "engraving": "kn_alc_e_mech",
+   "essence": "szr",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Mroczyca",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_mroczyc",
+   "engraving": "kn_alc_e_mroczyc",
+   "essence": "cien",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Kwaśny porost",
+   "rarity": "pospolity",
+   "icon": "kn_alc_i_porost",
+   "engraving": "kn_alc_e_porost",
+   "essence": "kwas",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 15,
+     "minutes": 30
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Słońce Neverwinter",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_slonce",
+   "engraving": "kn_alc_e_slonce",
+   "essence": "swi",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": 5
+  },
+  {
+   "name": "Trujący bluszcz",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_bluszcz",
+   "engraving": "kn_alc_e_bluszcz",
+   "essence": "roz",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": 10
+  },
+  {
+   "name": "Aloes",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_aloes",
+   "engraving": "kn_alc_e_aloes",
+   "essence": "zyw",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": 10
+  },
+  {
+   "name": "Liść kelanu",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_kelan",
+   "engraving": "kn_alc_e_kelan",
+   "essence": "zwi",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": 15
+  },
+  {
+   "name": "Imbir",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_imbir",
+   "engraving": "kn_alc_e_imbir",
+   "essence": "zar",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": 15
+  },
+  {
+   "name": "Ząb wilka",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_wilk",
+   "engraving": "kn_alc_e_wilk",
+   "essence": "krz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Pazur pantery",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_pantera",
+   "engraving": "kn_alc_e_pantera",
+   "essence": "zwi",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Kieł dzika",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_dzik",
+   "engraving": "kn_alc_e_dzik",
+   "essence": "kam",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Grzybki Velt",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_velt",
+   "engraving": "kn_alc_e_velt",
+   "essence": "krz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    },
+    {
+     "dc": 25,
+     "minutes": 90
+    }
+   ],
+   "nature": 15
+  },
+  {
+   "name": "Orzech Rout",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_rout",
+   "engraving": "kn_alc_e_rout",
+   "essence": "um",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": 15
+  },
+  {
+   "name": "Perła",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_perla",
+   "engraving": "kn_alc_e_perla",
+   "essence": "szr",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Woda Święcona",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_wodasw",
+   "engraving": "kn_alc_e_wodasw",
+   "essence": "swi",
+   "strength": 3,
+   "hidden": [],
+   "nature": null
+  },
+  {
+   "name": "Fiolka Jadu Ogromnej Osy",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_j_osa",
+   "engraving": "kn_alc_e_j_osa",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Fiolka Jadu Ogromnego Skorpiona",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_j_skorp",
+   "engraving": "kn_alc_e_j_skorp",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Fiolka Jadu Wielkiego Pająka",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_j_pajak",
+   "engraving": "kn_alc_e_j_pajak",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Korzeń Teranivu",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_teraniv",
+   "engraving": "kn_alc_e_teraniv",
+   "essence": "roz",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Grzybki Taggit",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_taggit",
+   "engraving": "kn_alc_e_taggit",
+   "essence": "roz",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Ruda Ungol",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_ungol",
+   "engraving": "kn_alc_e_ungol",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Szronnica",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_szronn",
+   "engraving": "kn_alc_e_szronn",
+   "essence": "szr",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    },
+    {
+     "dc": 25,
+     "minutes": 90
+    }
+   ],
+   "nature": 10
+  },
+  {
+   "name": "Atrament mątwy",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_matwa",
+   "engraving": "kn_alc_e_matwa",
+   "essence": "cien",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Bursztyn",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_burszt",
+   "engraving": "kn_alc_e_burszt",
+   "essence": "grom",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Fulguryt",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_fulgur",
+   "engraving": "kn_alc_e_fulgur",
+   "essence": "grom",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Śluz galaretowatego sześcianu",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_sluz",
+   "engraving": "kn_alc_e_sluz",
+   "essence": "kwas",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Język Slaada",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_j_slaad",
+   "engraving": "kn_alc_e_j_slaad",
+   "essence": "roz",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    },
+    {
+     "dc": 25,
+     "minutes": 90
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Fiolka Soku Mózgowego Pełzacza Ścierwojada",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_j_pelsc",
+   "engraving": "kn_alc_e_j_pelsc",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    },
+    {
+     "dc": 25,
+     "minutes": 90
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Krew trolla",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_troll",
+   "engraving": "kn_alc_e_troll",
+   "essence": "zyw",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    },
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Kwiat Orchidei",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_orchid",
+   "engraving": "kn_alc_e_orchid",
+   "essence": "um",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    }
+   ],
+   "nature": 15
+  },
+  {
+   "name": "Pyłek fey",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_fey",
+   "engraving": "kn_alc_e_fey",
+   "essence": "cien",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Kieł wampira",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_wampir",
+   "engraving": "kn_alc_e_wampir",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Korzeń Mandragory",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_mandrag",
+   "engraving": "kn_alc_e_mandrag",
+   "essence": "um",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    },
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Kwiat Czarnego Lotosu",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_lotos",
+   "engraving": "kn_alc_e_lotos",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    },
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": 15
+  },
+  {
+   "name": "Fiolka Jadu Biesa Czeluści",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_j_biesa",
+   "engraving": "kn_alc_e_j_biesa",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    },
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Fiolka Jadu Ogromnego Pająka",
+   "rarity": "rzadki",
+   "icon": "kn_alc_i_j_paj_o",
+   "engraving": "kn_alc_e_j_paj_o",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 20,
+     "minutes": 60
+    },
+    {
+     "dc": 25,
+     "minutes": 90
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Fiolka Jadu Purpurowego Robala",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_j_purpr",
+   "engraving": "kn_alc_e_j_purpr",
+   "essence": "roz",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    },
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Oko Meduzy",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_oko_med",
+   "engraving": "kn_alc_e_oko_med",
+   "essence": "kam",
+   "strength": 3,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    },
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Grzybki Yalagot",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_yalagot",
+   "engraving": "kn_alc_e_yalagot",
+   "essence": "roz",
+   "strength": 2,
+   "hidden": [
+    {
+     "dc": 25,
+     "minutes": 120
+    },
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": 15
+  },
+  {
+   "name": "Serce Żywiołaka Wody",
+   "rarity": "bardzo_rzadki",
+   "icon": "kn_alc_i_m_wody",
+   "engraving": "kn_alc_e_m_wody",
+   "essence": "szr",
+   "strength": 3,
+   "hidden": [],
+   "nature": null
+  },
+  {
+   "name": "Serce Drzewca",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_drzew",
+   "engraving": "kn_alc_e_m_drzew",
+   "essence": "zyw",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Fiolka Jadu Wywerny",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_wywer",
+   "engraving": "kn_alc_e_m_wywer",
+   "essence": "roz",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Serce Żywiołaka Ziemi",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_ziemi",
+   "engraving": "kn_alc_e_m_ziemi",
+   "essence": "kam",
+   "strength": 4,
+   "hidden": [],
+   "nature": null
+  },
+  {
+   "name": "Przędza (Pajęcza nić)",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_nic",
+   "engraving": "kn_alc_e_nic",
+   "essence": "zwi",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Serce Żywiołaka Ognia",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_ognia",
+   "engraving": "kn_alc_e_m_ognia",
+   "essence": "zar",
+   "strength": 4,
+   "hidden": [],
+   "nature": null
+  },
+  {
+   "name": "Serce Żywiołaka Lodu",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_lodu",
+   "engraving": "kn_alc_e_m_lodu",
+   "essence": "szr",
+   "strength": 4,
+   "hidden": [],
+   "nature": null
+  },
+  {
+   "name": "Pióro Astralnej Devy",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_deva",
+   "engraving": "kn_alc_e_deva",
+   "essence": "swi",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Prochy upiora",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_upior",
+   "engraving": "kn_alc_e_m_upior",
+   "essence": "cien",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Gruczoł ankhega",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_ankhe",
+   "engraving": "kn_alc_e_m_ankhe",
+   "essence": "kwas",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Serce Żywiołaka Powietrza",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_powie",
+   "engraving": "kn_alc_e_m_powie",
+   "essence": "grom",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Krew olbrzyma",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_olbrz",
+   "engraving": "kn_alc_e_m_olbrz",
+   "essence": "krz",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  },
+  {
+   "name": "Mózg łupieżcy umysłów",
+   "rarity": "mistrzowski",
+   "icon": "kn_alc_i_m_lupie",
+   "engraving": "kn_alc_e_m_lupie",
+   "essence": "um",
+   "strength": 4,
+   "hidden": [
+    {
+     "dc": 30,
+     "minutes": 180
+    }
+   ],
+   "nature": null
+  }
+ ],
+ "classicPotions": [
+  {
+   "name": "Mikstura Leczenia Lekkich Ran",
+   "essence": "odn"
+  },
+  {
+   "name": "Mikstura Leczenia Średnich Ran",
+   "essence": "odn"
+  },
+  {
+   "name": "Mikstura Leczenia Poważnych Ran",
+   "essence": "odn"
+  },
+  {
+   "name": "Mikstura Mniejszego Przywrócenia",
+   "essence": "odn"
+  },
+  {
+   "name": "Antidotum",
+   "essence": "odn"
+  },
+  {
+   "name": "Napar Trolla",
+   "essence": "zyw"
+  },
+  {
+   "name": "Mikstura Korowej Skóry",
+   "essence": "kam"
+  },
+  {
+   "name": "Mikstura Siły",
+   "essence": "krz"
+  },
+  {
+   "name": "Mikstura Kondycji",
+   "essence": "krz"
+  },
+  {
+   "name": "Mikstura Zręczności",
+   "essence": "zwi"
+  },
+  {
+   "name": "Mikstura Szybkości",
+   "essence": "zwi"
+  },
+  {
+   "name": "Mikstura Oddychania Pod Wodą",
+   "essence": "neu"
+  },
+  {
+   "name": "Mikstura Pomocy",
+   "essence": "neu"
+  },
+  {
+   "name": "Mikstura Intelektu",
+   "essence": "um"
+  },
+  {
+   "name": "Mikstura Rozsądku",
+   "essence": "um"
+  },
+  {
+   "name": "Mikstura Majestatu",
+   "essence": "um"
+  },
+  {
+   "name": "Mentat",
+   "essence": "um"
+  },
+  {
+   "name": "Mikstura Widzenia",
+   "essence": "um"
+  },
+  {
+   "name": "Księżycowy Pył",
+   "essence": "um"
+  },
+  {
+   "name": "Mikstura Niewidzialności",
+   "essence": "cien"
+  },
+  {
+   "name": "Mikstura Żelaznego Żołądka",
+   "essence": "swi"
+  },
+  {
+   "name": "Mikstura Błogosławieństwa",
+   "essence": "neu"
+  },
+  {
+   "name": "Mikstura Słonecznej Opończy",
+   "essence": "swi"
+  }
+ ]
+}
