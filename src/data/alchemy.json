@@ -76,7 +76,7 @@
    "id": "104",
    "name": "Mikstura Żelaznego Żołądka",
    "dc": 16,
-   "essence": "swi",
+   "essence": "neu",
    "effect": null,
    "components": [
     {
@@ -2889,7 +2889,7 @@
   },
   {
    "name": "Mikstura Żelaznego Żołądka",
-   "essence": "swi"
+   "essence": "neu"
   },
   {
    "name": "Mikstura Błogosławieństwa",
