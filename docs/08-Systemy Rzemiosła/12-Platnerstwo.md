@@ -2,84 +2,120 @@
 title: 'Płatnerstwo'
 ---
 
-
 ## Ogólne zasady
 
-Płatnerstwo pozwala na wykuwanie zbroi (koszulka kolcza lub cięższe), karwaszów i hełmów z metalowych sztabek. Obecnie w grze występują 3 typy metali, które są używane do rzemiosła: stan, adamant i mithral. Przy pomocy kowadła i lekkiego młota, postać może wykuć przedmiot.
+Weź **lekki młot** do prawej ręki i użyj kowadła. W oknie **Kuźnia** wybierz **Tworzenie zbroi**.
 
-**Każda próba wykucia zbroi kończy się sukcesem**, a im wyższy poziom rzemiosła tym potężniejszą zbroję można stworzyć.
+1. Po lewej wybierz **kruszec**, grupę i wzór, np. **Stal → Zbroje → Napierśnik**.
+2. Na rycinie sprawdź bazowe statystyki przedmiotu, liczbę sztab, czas i punkty. **Zr** oznacza maksymalną premię ze Zręczności do KP. Ikona oka otwiera podgląd przedmiotu.
+3. Po prawej wybierz **Wsad**. Paski pokazują szanse na poszczególne jakości przy szybkim kuciu. Poniżej sprawdzisz **Gniazda**, **Punkty** i **Premie kruszcu**.
+4. Jeśli chcesz podpisać wyrób imieniem postaci, włącz **Znak markowy**.
 
-**Maksymalne ulepszenie, które można uzyskać to +6** (Mithralowa zbroja z 3 slotami na runę + 3 Runy Mocy). Dotyczy to zarówno KP, jak i Karwaszów Siły.
+| Przycisk | Przebieg kucia | Najwyższa jakość |
+|----------|----------------|------------------|
+| **Wykuj** | Kucie zawsze się udaje. Od razu rusza odliczanie. | Bardzo wysoka |
+| **Kuj mistrzowsko** | Samodzielnie kształtujesz i hartujesz odkuwkę. Może pęknąć. | Mistrzowska |
 
-### Typ rzemiosła i działanie z innymi systemami
+W obu trybach zużywasz sztaby na początku. Czas podany na rycinie liczy się od kliknięcia **Wykuj** lub od hartowania. Po upływie tego czasu wróć do kowadła i wybierz **Tworzenie zbroi → Odbierz**.
 
-Płatnerstwo jest rzemiosłem **czasochłonnym**, co oznacza, że wykuwanie zbroi może potrwać od 1 do nawet 4 godzin czasu realnego. W tym czasie postać może robić co chce, nie trzeba być nawet zalogowanym. Po upłynięciu danego czasu wystarczy wrócić do Kowadła, aby sfinalizować proces tworzenia.
+Czas płynie także po wylogowaniu. W trakcie odliczania możesz wytapiać sztaby, ale kolejne **czasochłonne** rzemiosło rozpoczniesz dopiero po zakończeniu pracy.
 
-Postać może wytwarzać tylko jeden przedmiot w danym momencie, dotyczy to każdego rzemiosła, które jest oznaczone jako czasochłonne. Czyli można "jednocześnie" wykuwać broń i szlifować kamienie/wytapiać sztaby (czynności natychmiastowe), a nawet łowić ryby lub kopać rudę (krótka czynność). Nie można jednak tworzyć broni i pancerza jednocześnie (długie czynności).
+### Wzory i koszt wykonania
 
-### Poziomy wtajemniczenia
+Grupa **Zbroje** obejmuje trzy specjalizacje. Sprawdź, która z nich daje premię do wybranego wzoru.
 
-Nowicjusze w rzemiośle nie znają tajników pracy ze specjalnymi metalami. Aby tworzyć zbroję adamantową potrzeba przynajmniej 7 poziomu płatnerstwa. Mithralowa zbroja wymaga aż 9 poziomu.
+| Grupa w menu | Wzór | Specjalizacja | Sztaby | Czas |
+|--------------|------|---------------|--------|------|
+| Zbroje | Koszulka kolcza | Kolcze | 2 | 120 min |
+| Zbroje | Kolczuga | Kolcze | 3 | 150 min |
+| Zbroje | Zbroja łuskowa | Łuskowe i paskowe | 2 | 120 min |
+| Zbroje | Zbroja paskowa | Łuskowe i paskowe | 3 | 180 min |
+| Zbroje | Napierśnik | Płytowe | 3 | 150 min |
+| Zbroje | Zbroja półpłytowa | Płytowe | 4 | 210 min |
+| Zbroje | Zbroja płytowa | Płytowe | 4 | 240 min |
+| Tarcze | Mała tarcza | Tarcze | 1 | 60 min |
+| Tarcze | Duża tarcza | Tarcze | 2 | 120 min |
+| Tarcze | Pawęż | Tarcze | 3 | 180 min |
+| Hełmy i karwasze | Hełm lub Karwasze Siły | Hełmy i karwasze | 1 | 60 min |
 
-### Specjalne właściwości
+### Kruszec i wsad
 
-**Hełmy**
+| Kruszec | Wymagany poziom | KP zbroi, tarczy i hełmu | Siła z karwaszy | Maks. gniazd |
+|---------|-----------------|---------------------------|-----------------|--------------|
+| Stal | 0 | +1 | +1 | 1 |
+| Adamant | 7 | +2 | +2 | 2 |
+| Mithral | 9 | +3 | +3 | 3 |
 
-| Typ hełmu  | Premia                                |
-|------------|---------------------------------------|
-| Stalowy    | +1 KP, redukcja obrażeń fizycznych 3% |
-| Adamantowy | +2 KP, redukcja obrażeń fizycznych 6% |
-| Mithralowy | +3 KP, redukcja obrażeń fizycznych 9% |
+Hełmy dodatkowo zmniejszają obrażenia fizyczne o **3%** (stal), **6%** (adamant) lub **9%** (mithral). Dają też odpowiednio +1, +2 lub +3 do Blefu i Zastraszania.
 
-**Karwasze**
+Możesz wybrać sztaby **Zwykłe** lub [**Hartowane**](./10-Metalurgia.md#hartowanie). Jeśli zabraknie hartowanych, gra uzupełni wsad zwykłymi. Pełny hartowany wsad daje **+10 do Kunsztu**. Przy zbroi płytowej dwie hartowane sztaby z czterech dają +5.
 
-| Typ karwaszy  | Premia  |
-|------------|---------|
-| Stalowe    | +1 Siła |
-| Adamantowe | +2 Siła |
-| Mithralowe | +3 Siła |
+### Kucie mistrzowskie
 
-**Zbroje**
+Przygotuj przynajmniej 1 sztukę **węgla drzewnego**. Wypełnij pasek **Kształtu**, a następnie wybierz **Hartowanie w oleju**.
 
-| Typ zbroji  | Premia                                                                              |
-|------------|-------------------------------------------------------------------------------------|
-| Stalowa    | +1 KP                                                                               |
-| Adamantowa | +2 KP, redukcja obrażeń 5/+1                                                        |
-| Mithralowa | +3 KP, zmniejszony ciężar (80%), zmniejszone ryzyko niepowodzenia zaklęcia (15-30%) |
+| Sztaby | Wymagany Kształt | Początkowa Wytrzymałość |
+|--------|------------------|-------------------------|
+| 1 | 80 | 10 |
+| 2 | 100 | 12 |
+| 3 | 120 | 14 |
+| 4 | 140 | 16 |
 
-### Zbroja runiczna
+| Akcja | Test | Sukces | Porażka |
+|-------|------|--------|---------|
+| Mocne uderzenie | Siła | +35 Kształtu, −2 Wytrzymałości | +15 Kształtu, −3 Wytrzymałości |
+| Precyzyjne kucie | Zręczność | +10 Kształtu, +1 do +4 Szlifu | +5 Kształtu |
+| Rozgrzanie | Bez testu | Pełny Żar (3) za 1 węgiel i 1 punkt Wytrzymałości | — |
+| Hartowanie w oleju | Mądrość | +2 Szlifu za każdy pozostały punkt Żaru | −5 Szlifu |
 
-Każdy kowal ma szansę na wytworzenie zbroi (dotyczy również hełmu oraz karwaszów) z miejscami na runę. Stalowa zbroja może mieć maksymalnie 1 runę, adamantowa 2, a mithralowa 3.
+Każdy punkt **Szlifu** daje +1 do Kunsztu (maks. +20). Każde uderzenie młota zużywa 1 punkt **Żaru**.
 
-Szansa na 1 miejsce na runę:
+- **Biały żar** podwaja zysk Szlifu w następnej akcji.
+- **Nierówny żar** podwaja koszt Mocnego uderzenia.
+- Przy **Zimnej stali** (0 Żaru) każda akcja poza Rozgrzaniem kosztuje dodatkowe 2 punkty Wytrzymałości.
 
-``poziom Płatnerstwa + poziom w klasie wojownika vs k50``
+Gdy **Wytrzymałość spadnie do zera**, odkuwka pęka. Za każdą sztabę odzyskujesz 1 sztukę złomu. Nie otrzymujesz punktów Płatnerstwa.
 
-Szansa na 2 miejsca na runę:
+**Przerwij sesję** zapisuje postęp. Wybierz **Wróć do odkuwki**, aby wznowić pracę z zerowym Żarem. Niedokończona odkuwka blokuje kucie zbroi i [broni](./06-Kowalstwo.md).
 
-``poziom Płatnerstwa/2 + poziom w klasie wojownika/2 vs k50``
+### Jakość i premie kruszcu
 
-Szansa na 3 miejsca na runę:
+O jakości decyduje **Kunszt + k20**. Na Kunszt składają się poziom Płatnerstwa, premie za wsad, specjalizację i Szlif oraz kara za trudność wzoru. Najedź na paski jakości, aby sprawdzić szczegóły.
 
-``poziom Płatnerstwa/5 + poziom w klasie wojownika/5 vs k50``
+| Jakość | Wynik | Gniazda | Adamant – DR | Mithral – ASF | Mithral – Umiej. |
+|--------|-------|---------|--------------|---------------|------------------|
+| Powyżej średniej | do 24 | 0 | 5/+1 | −10% | +1 |
+| Wysoka | 25–39 | 1 | 5/+1 | −15% | +2 |
+| Bardzo wysoka | 40–59 | 2 | 5/+2 | −20% | +3 |
+| Doskonała | 60–84 | 2, mithral 3 | 5/+3 | −25% | +4 |
+| Mistrzowska | od 85 | 3 | 5/+3 | −30% | +5 |
 
-### Znak markowy
+- **DR** to redukcja obrażeń. Otrzymują ją tylko adamantowe zbroje.
+- **ASF** to szansa niepowodzenia czaru. Jeśli rycina pokazuje 20% ASF, mithral obniży tę wartość najwyżej o 20 punktów procentowych.
+- **Umiej.** to premia do Ukrywania, Cichego chodu i Akrobatyki. Ogranicza ją **Kara** za pancerz. Przy karze −2 możesz uzyskać maksymalnie +2 do każdej z tych umiejętności.
 
-Każdy kowal może wybrać, aby zamieszczać swój znak markowy na wytwarzanych przedmiotach. W ten sposób, każdy będzie mógł określić pochodzenie przedmiotu.
+Mithralowe zbroje i tarcze ważą 80% zwykłego ciężaru. Premie do ASF i umiejętności z mithralu dotyczą tylko zbroi i tarcz.
+
+Liczbę gniazd ogranicza kruszec. **Trzy gniazda** uzyskasz tylko na mithralowym przedmiocie doskonałej lub mistrzowskiej jakości. Dzięki trzem [Runom Mocy](../09-Przedmioty/03-Przedmioty%20runiczne.md#runa-mocy) możesz podnieść premię do **+6 KP** lub **+6 do Siły** na karwaszach.
 
 ### Rozwój rzemiosła
 
-Za każde udane wytworzenie przedmiotu postać otrzymuje 1 punkt [cząstkowy] w rzemiośle. Osiągnięcie każdego nowego poziomu to także nagroda 100 + 5 * nowy poziom XP. Czyli uzyskanie 2 poziomu to 110 XP, trzeciego 115 XP, itd.
+Kolor nazwy wzoru podpowiada, ile punktów Płatnerstwa otrzymasz przy odbiorze.
 
-| Poziom Płatnerstwa | Wymagane punkty |
-|--------------------|-----------------|
-| 2                  | 1               |
-| 3                  | 3               |
-| 4                  | 6               |
-| 5                  | 10              |
-| 6                  | 15              |
-| ...                | ...             |
+| Kolor wzoru | Poziom wzoru względem poziomu Płatnerstwa | Punkty |
+|-------------|-------------------------------------------|--------|
+| Miedziany | Równy lub wyższy | 3 |
+| Jasnozłoty | Niższy o 1–5 | 2 |
+| Zielony | Niższy o 6–10 | 1 |
+| Szary | Niższy o więcej niż 10 | 0 |
 
-### Krok po kroku
+- **Pierwsze wykucie** danego typu przedmiotu daje +2 punkty. Zmiana kruszcu nie odnawia tej premii.
+- **Kucie mistrzowskie** daje +1 punkt, jeśli sam wzór daje przynajmniej 1 punkt.
 
-![dialog płatnerstwo](../../static/img/wiki/wiki-rzemioslo/platnerstwo-1.png)
+Maksymalny poziom Płatnerstwa to **30** (465 punktów). Za każdy awans otrzymujesz `100 + 5 × nowy poziom` XP.
+
+### Specjalizacje
+
+Co 5 poziomów Płatnerstwa otrzymujesz 1 punkt specjalizacji. Kliknij **Specjalizacje** obok paska poziomu, wybierz **+** przy grupie i potwierdź wybór. **Wydanych punktów nie można odzyskać.**
+
+Każdy stopień daje **+2 do Kunsztu** w wybranej grupie (maks. 5 stopni, czyli +10). Płatnerstwo i Kowalstwo mają osobne punkty specjalizacji.

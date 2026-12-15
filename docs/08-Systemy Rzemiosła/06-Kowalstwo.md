@@ -2,92 +2,110 @@
 title: 'Kowalstwo'
 ---
 
-
 ## Ogólne zasady
 
-Kowalstwo pozwala na wykuwanie broni z metalowych sztabek. Obecnie w grze występują 3 typy metali, które są używane do rzemiosła: stan, adamant i mithral. Przy pomocy kowadła i lekkiego młota, postać może wykuć niemal dowolną broń.
+Weź **lekki młot** do prawej ręki i użyj kowadła. W oknie **Kuźnia** wybierz **Wykuwanie broni**.
 
-**Każda próba wykucia broni kończy się sukcesem**, a im wyższy poziom rzemiosła tym potężniejszą broń można stworzyć.
+1. Po lewej wybierz **kruszec**, grupę broni i wzór, np. **Stal → Miecze → Sztylet**.
+2. Pod ryciną sprawdź liczbę sztab, czas i punkty. Ikona oka otwiera podgląd składników i właściwości broni.
+3. Po prawej wybierz **Wsad**. Paski pokazują szanse na poszczególne jakości przy szybkim kuciu. Pod nimi znajdziesz pola **Gniazda**, **Cechy** i **Punkty**.
+4. Jeśli chcesz podpisać broń imieniem postaci, włącz **Znak markowy**.
 
-### Typ rzemiosła i działanie z innymi systemami
+| Przycisk | Przebieg kucia | Najwyższa jakość |
+|----------|----------------|------------------|
+| **Wykuj** | Kucie zawsze się udaje. Od razu rusza odliczanie. | Bardzo wysoka |
+| **Kuj mistrzowsko** | Samodzielnie kształtujesz i hartujesz odkuwkę. Może pęknąć. | Mistrzowska |
 
-Kowalstwo jest rzemiosłem **czasochłonnym**, co oznacza, że wykuwanie broni może potrwać od 1 do nawet 2 godzin czasu realnego. W tym czasie postać może robić co chce, nie trzeba być nawet zalogowanym. Po upłynięciu danego czasu wystarczy wrócić do Kowadła, aby sfinalizować proces tworzenia.
+W obu trybach zużywasz składniki na początku. Po kliknięciu **Wykuj** lub po hartowaniu odczekaj **60, 90 lub 120 minut**. Wróć do kowadła i wybierz **Wykuwanie broni → Odbierz**.
 
-Postać może wytwarzać tylko jeden przedmiot w danym momencie, dotyczy to każdego rzemiosła, które jest oznaczone jako czasochłonne. Czyli można "jednocześnie" wykuwać broń i szlifować kamienie/wytapiać sztaby (czynności natychmiastowe), a nawet łowić ryby lub kopać rudę (krótka czynność). Nie można jednak tworzyć broni i pancerza jednocześnie (długie czynności).
+Czas płynie także po wylogowaniu. W tym czasie możesz np. wytapiać sztaby, ale kolejne **czasochłonne** rzemiosło rozpoczniesz dopiero po zakończeniu odliczania.
 
-### Poziomy wtajemniczenia
+### Kruszec i wsad
 
-Nowicjusze w rzemiośle nie znają tajników pracy ze specjalnymi metalami. Aby tworzyć broń adamantową potrzeba przynajmniej 7 poziomu kowalstwa. Mithralowa broń wymaga aż 9 poziomu.
+| Kruszec | Wymagany poziom | Ulepszenie | Maks. gniazd na [runy](../09-Przedmioty/03-Przedmioty%20runiczne.md) |
+|---------|-----------------|------------|----------------------|
+| Stal | 0 | +1 | 1 |
+| Adamant | 7 | +2 | 2 |
+| Mithral | 9 | +3 | 3 |
+| Srebro alchemiczne | 12 | +1 | 1 |
+| Zimne żelazo | 12 | +1 | 2 |
 
-### Specjalne właściwości
+W zależności od wzoru potrzebujesz jednej lub dwóch [sztab](./10-Metalurgia.md). Na każdą sztabę stali używaną do wyrobu srebrnej broni potrzebujesz też jednej porcji srebra alchemicznego.
 
-| Typ broni  | Premia  |
-|------------|---------|
-| Stalowa    | +1 Ulepszenie |
-| Adamantowa | +2 Ulepszenie |
-| Mithralowa | +3 Ulepszenie |
+Możesz wybrać sztaby **Zwykłe** lub **Hartowane**. Jeśli zabraknie hartowanych, gra uzupełni wsad zwykłymi. Pełny hartowany wsad daje **+10 do Kunsztu**, a jedna hartowana sztaba z dwóch daje **+5**.
 
-### Dodatkowe premie
+### Kucie mistrzowskie
 
-Każdy kowal posiada zawsze **5% szans na wytworzenie broni z Ostrością**.
+Przygotuj przynajmniej 1 sztukę **węgla drzewnego**. Zdobądź **100 punktów Kształtu**, a następnie wybierz **Hartowanie w oleju**. Każdy punkt **Szlifu** daje +1 do Kunsztu (maks. +20).
 
-Dodatkowo, każdy kowal posiada zawsze **5% szans na wytworzenie broni z Potężnym Trafieniem Krytycznym**. Potencjalnie istnieje możliwość stworzenia broni z Ostrością i PTK. Moc PTK określa poniższa tabela.
+| Akcja | Test | Sukces | Porażka |
+|-------|------|--------|---------|
+| Mocne uderzenie | Siła | +35 Kształtu, −2 Wytrzymałości | +15 Kształtu, −3 Wytrzymałości |
+| Precyzyjne kucie | Zręczność | +10 Kształtu, +1 do +4 Szlifu | +5 Kształtu |
+| Rozgrzanie | Bez testu | Pełny Żar (3) za 1 węgiel i 1 punkt Wytrzymałości | — |
+| Hartowanie w oleju | Mądrość | +2 Szlifu za każdy pozostały punkt Żaru | −5 Szlifu |
 
-| Poziom kowalstwa | Premia |
-|------------------|--------|
-| 0                | 1k4    |
-| 5                | 1k6    |
-| 10               | 1k8    |
-| 15               | 1k10   |
-| 20               | 1k12   |
-| 25               | 2k6    |
-| 30               | 2k8    |
-| 35               | 2k10   |
-| 40               | 2k12   |
+Każde uderzenie młota zużywa 1 punkt **Żaru**. Obserwuj **Stan żaru** przed kolejną akcją.
 
-### Broń runiczna
+- **Biały żar** podwaja zysk Szlifu.
+- **Nierówny żar** podwaja koszt Mocnego uderzenia.
+- Przy **Zimnej stali** (0 Żaru) każda akcja poza Rozgrzaniem kosztuje dodatkowe 2 punkty Wytrzymałości.
 
-Każdy kowal ma szansę na wytworzenie broni z miejscami na runę. Stalowa broń może mieć maksymalnie 1 runę, adamantowa 2, a mithralowa 3.
+Zaczynasz z **10 punktami Wytrzymałości**. Gdy Wytrzymałość spadnie do zera, odkuwka pęka. Otrzymujesz tylko złom, bez punktów Kowalstwa.
 
-Szansa na 1 miejsce na runę:
-``poziom Kowalstwa + poziom w klasie wojownika vs k50``
+**Przerwij sesję** zapisuje postęp. Wybierz **Wróć do odkuwki**, aby wznowić pracę z zerowym Żarem. Niedokończona odkuwka blokuje kucie broni i zbroi.
 
-Szansa na 2 miejsca na runę:
-``poziom Kowalstwa/2 + poziom w klasie wojownika/2 vs k50``
+### Jakość i cechy broni
 
-Szansa na 3 miejsca na runę:
-``poziom Kowalstwa/5 + poziom w klasie wojownika/5 vs k50``
+O jakości decyduje **Kunszt + k20**. Na Kunszt składają się poziom Kowalstwa, premie za wsad, specjalizację i Szlif oraz kara za trudność wzoru. Szczegóły zobaczysz po najechaniu na paski jakości.
 
-### Znak markowy
+| Jakość | Wynik | Gniazda | Cecha podstawowa | Cecha rzadka |
+|--------|-------|---------|------------------|--------------|
+| Powyżej średniej | do 24 | 0 | 5% | 1% |
+| Wysoka | 25–39 | 1 | 20% | 3% |
+| Bardzo wysoka | 40–59 | 2 | 40% | 6% |
+| Doskonała | 60–84 | 2, mithral 3 | 65% | 12% |
+| Mistrzowska | od 85 | 3 | 90% | 25% |
 
-Każdy kowal może wybrać, aby zamieszczać swój znak markowy na wytwarzanych przedmiotach. W ten sposób, każdy będzie mógł określić pochodzenie przedmiotu.
+Liczbę gniazd ogranicza kruszec. **Trzy gniazda** uzyskasz tylko na broni mithralowej doskonałej lub mistrzowskiej jakości.
 
-![dialog kowalstwo](../../static/img/wiki/wiki-rzemioslo/kowalstwo-1.png)
+Przy odbiorze gra losuje cechy niezależnie. Broń może mieć jednocześnie **cechę podstawową i rzadką**.
+
+| Cecha | Rodzaj | Premia |
+|-------|--------|--------|
+| Hartowana krawędź lub Ciężki obuch | Podstawowa | +1 do obrażeń fizycznych broni |
+| Lekka | Podstawowa | Ciężar mniejszy o 40% |
+| Pewny chwyt | Podstawowa | +2 do Dyscypliny |
+| Do parady | Podstawowa | Atut Uniki (tylko wybrane typy broni) |
+| Broń zagłady | Rzadka | Ostrość |
+| Broń zniszczenia | Rzadka | Potężne trafienie krytyczne, od 1k4 do 2k6 zależnie od jakości |
 
 ### Rozwój rzemiosła
 
-Za każde wytworzenie broni postać otrzymuje 1 punkt [cząstkowy] w rzemiośle. Osiągnięcie każdego nowego poziomu to także nagroda 100 + 5 * nowy poziom XP. Czyli uzyskanie 2 poziomu to 110 XP, trzeciego 115 XP, itd.
+Kolor nazwy wzoru podpowiada, ile punktów Kowalstwa otrzymasz przy odbiorze broni.
 
-| Poziom Kowalstwa | Wymagane punkty |
-|------------------|-----------------|
-| 2                | 1               |
-| 3                | 3               |
-| 4                | 6               |
-| 5                | 10              |
-| 6                | 15              |
-| ...              | ...             |
+| Kolor wzoru | Poziom wzoru względem poziomu Kowalstwa | Punkty |
+|-------------|-----------------------------------------|--------|
+| Miedziany | Równy lub wyższy | 3 |
+| Jasnozłoty | Niższy o 1–5 | 2 |
+| Zielony | Niższy o 6–10 | 1 |
+| Szary | Niższy o więcej niż 10 | 0 |
 
-### Przykładowe właściwości
+- **Pierwsze wykucie** danego typu broni daje +2 punkty. Stalowy i adamantowy długi miecz liczą się jako ten sam typ.
+- **Kucie mistrzowskie** daje +1 punkt, jeśli sam wzór daje przynajmniej 1 punkt.
 
-Jakie właściwości ostatecznie otrzyma broń wykuta przez twoją postać? Jest to suma kilku czynników:
+Maksymalny poziom Kowalstwa to **30** (465 punktów). Za każdy awans otrzymujesz `100 + 5 × nowy poziom` XP.
 
-- Premia za Ulepszenie (+1/2/3) w zaleności od zastosowanego materiału
-- Dodatkowo, zawsze 5% szans na ostrość, 5% szans na PTK
-- Dodatkowo, zawsze jest szansa na stworzenie broni z runą.
+### Specjalizacje
 
-Czyli ostatecznie, w najlepszym wypadku możesz stworzyć, np. Mithralowy Długi Miecz +3, Ostrość, PTK 2k12, z 3 miejscami na runę.
-Taki przedmiot nie posiada innych specjalnych właściwości, takich jak np. premia do obrażeń. Można je dodać później przy pomocy [run](../09-Przedmioty//03-Przedmioty%20runiczne.md).
+Co 5 poziomów Kowalstwa otrzymujesz 1 punkt specjalizacji. Kliknij **Specjalizacje** obok paska poziomu, wybierz **+** przy grupie broni i potwierdź wybór. **Wydanych punktów nie można odzyskać.**
 
-### Krok po kroku
+Każdy stopień daje **+2 do Kunsztu** w danej grupie (maks. +10). Za wykucie wszystkich typów broni w grupie otrzymujesz 1 darmowy stopień.
 
-![dialog kowalstwo](../../static/img/wiki/wiki-rzemioslo/kowalstwo-2.png)
+| Stopień | Dodatkowa premia |
+|---------|------------------|
+| 1 | Wybór cechy podstawowej |
+| 3 | Wybór cechy rzadkiej |
+| 5 | +10 punktów procentowych do szansy na cechę rzadką |
+
+W oknie Kowalstwa kliknij **Cecha specjalna** i wskaż cechę lub pozostaw **Losowa**. Wybrana cecha pojawi się tylko po udanym rzucie.
