@@ -2,61 +2,93 @@
 title: 'Górnictwo'
 ---
 
-
 ## Ogólne zasady
 
-System górnictwa pozwala na wydobywanie rud metali (obecnie: rudy żelaza). Z rudy można wytapiać sztabki, które można sprzedawać u kowala lub wykuwać broń (u NPC w Port Llast lub przez postacie graczy).
+Weź **kilof** do prawej ręki i użyj żyły lub zaatakuj ją kilofem. Otworzy się okno **Wydobycie**. Na początek wystarczy dowolny kilof i żyła żelaza.
 
-### Czas wydobycia
+1. Po lewej sprawdź **Stabilność** żyły. Zaczynasz z 4 punktami.
+2. Po prawej wybierz jedną z **Technik**. Procent przy technice pokazuje szansę na wydobycie rudy.
+3. W sekcji **Twoje akcje** sprawdź wynik rzutu. Urobek od razu trafia do plecaka.
+4. Gdy Stabilność spadnie do zera, zobaczysz podsumowanie sesji i zdobyte punkty Górnictwa.
 
-Szybkość wydobycia rudy zależy od siły postaci i jakości kilofa. Jeden cykl wydobycia trwa
+Kliknij **Przerwij sesję**, aby wrócić do żyły później. Zamknięcie okna, odejście, walka, odpoczynek lub rzucenie czaru też przerywają pracę. Zachowujesz urobek, a po powrocie wznawiasz sesję z pozostałą Stabilnością.
 
-``120 sekund - [3 sekundy * modyfikator Siły] - [premia za jakość kilofa]``
+### Żyły i wymagania
 
-Przy czym minimalny czas wydobycia 1 jednostki rudy to 10 sekund.
+**Każda postać ma własny zapas rudy w żyle.**
 
-Premia za kilof przedstawiona jest w tabeli poniżej.
+| Żyła | Wymagany poziom | Wymagany kilof | ST wydobycia | Ostatni poziom z punktami |
+|------|-----------------|----------------|--------------|----------------------------|
+| Żelazo | 0 | Dowolny | 9 | 5 |
+| Miedź | 3 | Dowolny | 12 | 8 |
+| Srebro | 6 | Dowolny | 16 | 11 |
+| Złoto | 9 | Dowolny | 19 | 14 |
+| Zimne żelazo | 12 | Dowolny | 23 | 17 |
+| Adamant | 15 | Adamantowy lub mithralowy | 29 | 19 |
+| Mithral | 18 | Mithralowy | 34 | 19 |
 
-| Materiał    | Mały kilof | Duży kilof |
-|-------------|------------|------------|
-| Zwykły/Stal | 10         | 20         |
-| Adamant     | 20         | 40         |
-| Mithral     | 30         | 60         |
+### Techniki wydobycia
 
-**Przykład:** Terror Terric ma 20 siły (mod +5) i duży adamantowy kilof. Dla tej postaci czas wydobycia jednej jednostki rudy potrwa ``120 - 3 * 5 - 40``, czyli ``65 sekund``.
+| Technika | Czas | Stabilność | Efekt udanej próby |
+|----------|------|------------|--------------------|
+| Uderzenie | 3 s | −1 | 1 sztuka rudy, jakość zależna od rzutu |
+| Mocne uderzenie | 4 s | −2 | 3 sztuki rudy, jakość niższa o jeden stopień |
+| Ostrożne odcinanie | 5 s | −1 | 1 sztuka rudy, większa szansa na bryłę |
+| Opukanie | 3 s | Bez zmian | +2 do testów wydobycia do końca sesji i informacja o wtrąceniu |
+| Stempel | 4 s | +2 | Zużywa 1 Stempel Górniczy z plecaka, bez rzutu |
 
-### Wskazówka
+**Zacznij od Opukania.** Jeśli zobaczysz **wtrącenie**, żyła kryje bryłę. Wybierz wtedy **Ostrożne odcinanie**. Opukania i Stempla możesz użyć po jednym razie na sesję.
 
-W grze można natrafić na specjalne kilofy [Górnika], które dodatkowo redukują czas wydobycia.
+**Odprysk** oznacza nieudaną próbę. Tracisz Stabilność i nie otrzymujesz rudy.
 
-### Wydobycie rudy
+### Kilof i test wydobycia
 
-Każda próba wydobycia rudy zakończona jest rzutem na górnictwo wg. następującej formuły
+`k20 + poziom Górnictwa + połowa modyfikatora cechy + premie`
 
-``k20 + poziom Górnictwa + modyfikator Siły + premia rasowa vs ST wydobycia``
+Oba uderzenia korzystają z Siły, a Ostrożne odcinanie ze Zręczności. Połowę modyfikatora zaokrąglasz w dół. Mocne uderzenie ma karę −2 do testu.
 
-- ST wydobycia dla rudy żelaza wynosi **20**
-- krasnoludy posiadają modyfikator rasowy +5 do wydobycia
+**Lekki kilof** daje +1 do Ostrożnego odcinania, a **ciężki** +1 do obu uderzeń. Do tego dolicz premię za materiał [kilofa](./06-Kowalstwo.md) i ewentualny dopisek **„Górnika”** (+1 lub +2).
 
-**Przykład:** Rurik Rand jest początkującym górnikiem (poziom rzemiosła 0), krasnoludem (+5) o sile 22 (+6). Rurik wykonuje testy Górnictwa z premią ``0 + 5 + 6``, czyli ``+11``.
+| Materiał kilofa | Premia do wydobycia |
+|-----------------|---------------------|
+| Stal, srebro alchemiczne lub zimne żelazo | Brak |
+| Adamant | +2 |
+| Mithral | +4 |
+
+Wynik równy ST żyły lub wyższy oznacza sukces. Naturalna 1 zawsze oznacza porażkę, a 20 sukces.
+
+Przy **Opukaniu** liczy się wyższa z dwóch umiejętności – Wiedza lub Przeszukiwanie. Atut **Znajomość kamienia** daje +4 do Opukania oraz +2 do wydobycia i rozłupywania brył.
+
+### Jakość rudy
+
+Żelazo, zimne żelazo, adamant i mithral występują w trzech jakościach. Miedź, srebro i złoto mają tylko jedną jakość.
+
+| Wynik udanej próby | Uderzenie | Mocne uderzenie | Ostrożne odcinanie |
+|--------------------|-----------|-----------------|--------------------|
+| Do ST + 5 | Zwykła | Zwykła | Czysta |
+| Od ST + 6 do ST + 11 | Czysta | Zwykła | Czysta |
+| Od ST + 12 | Wyborna | Czysta | Wyborna |
+
+Rudę przetopisz w [Hucie](./10-Metalurgia.md). Czystą i Wyborną rudę możesz też zachować do [hartowania sztab](./10-Metalurgia.md#hartowanie).
+
+### Rozłupywanie brył
+
+Żyła może kryć **jedną bryłę**. Jeśli jest w niej wtrącenie, każde udane Ostrożne odcinanie daje **60%** szans na znalezienie bryły, a każde udane uderzenie **30%**. Przy Mocnym uderzeniu połowa znalezionych brył pęka.
+
+| Bryła | Żyły | Szansa na wtrącenie | ST rozłupania |
+|-------|------|---------------------|---------------|
+| Szara bryła | Żelazo, miedź | 25% | 10 |
+| Krystaliczna bryła | Srebro, złoto | 30% | 18 |
+| Bryła z głębin | Zimne żelazo, adamant, mithral | 35% | 25 |
+
+Weź **lekki młot** do prawej ręki, użyj kowadła i wybierz **Kuźnia → Rozłupywanie brył**. Opcja pojawia się, gdy masz bryły w plecaku. Postać rozłupie je wszystkie po kolei (2 sekundy na sztukę). Walka przerywa pracę.
+
+Do rzutu k20 dodajesz wyższy z poziomów Górnictwa i [Jubilerstwa](./04-Jubilerstwo.md) oraz połowę modyfikatora Mądrości. W bryłach znajdziesz nieoszlifowane kamienie, rudę Ungol lub Zimny Kamień. Nawet przy porażce coś znajdziesz. Wynik o co najmniej 10 wyższy od ST daje dodatkowy przedmiot.
 
 ### Rozwój rzemiosła
 
-Za każde udane wydobycie jednostki rudy postać otrzymuje 1 punkt [cząstkowy] w rzemiośle. Osiągnięcie każdego nowego poziomu to także nagroda 100 + 5 * nowy poziom XP. Czyli uzyskanie 2 poziomu to 110 XP, trzeciego 115 XP, itd.
+Za **wyczerpanie żyły** otrzymujesz **2 punkty Górnictwa** i dodatkowy **1 punkt**, jeśli podczas sesji udało ci się wydobyć choć jedną Wyborną rudę. Rozłupywanie brył nie daje punktów.
 
-| Poziom Górnictwa | Wymagane punkty |
-|------------------|-----------------|
-| 2                | 1               |
-| 3                | 3               |
-| 4                | 6               |
-| 5                | 10              |
-| 6                | 15              |
-| ...              | ...             |
+Po przekroczeniu progu z tabeli żył nadal możesz kopać. Przykładowo, na 6. poziomie żelazo przestaje dawać punkty, ale zdobędziesz je na miedzi i srebrze.
 
-**Obecnie maksymalny poziom górnictwa to 20.**
-
-### Krok po kroku
-
-![dialog górnictwo](../../static/img/wiki/wiki-rzemioslo/gornictwo-1.png)
-
-![dialog górnictwo](../../static/img/wiki/wiki-rzemioslo/gornictwo-2.png)
+Maksymalny poziom Górnictwa to **20** (210 punktów). Za każdy awans otrzymujesz `100 + 5 × nowy poziom` XP.
