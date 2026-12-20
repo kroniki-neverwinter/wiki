@@ -4,116 +4,120 @@ title: 'Kaletnictwo'
 
 ## Ogólne zasady
 
-Kaletnictwo pozwala na wytwarzanie różnych typów wyrobów ze skóry: lekkich zbroi, butów, pasów, proc, rękwic ćwiekowanych i toreb. Obecnie w grze występują 3 typy skór, które są używane do rzemiosła: zwykła gruba skóra, skóra Monstrualnego Niedźwiedzia i skóra Wiwerny. Przy pomocy pracowni kaletnika, postać może stworzyć przedmiot.
+W oknie **Warsztat kaletnika** kliknij stół **Kaletnictwo**. Do szycia wystarczą surowe skóry.
 
-**Każda próba stworzenia przedmiotu kończy się sukcesem**, a im wyższy poziom rzemiosła tym potężniejszy przedmiot można stworzyć.
+1. Po lewej wybierz skórę, grupę i wzór, np. **Gruba → Obuwie i pasy → Buty**.
+2. Pod ryciną sprawdź liczbę skór, czas i punkty.
+3. Po prawej wybierz **Wsad**. Sprawdź szanse na jakość przy szybkim szyciu i **Premie skóry**.
+4. Jeśli chcesz podpisać wyrób imieniem postaci, włącz **Znak markowy**.
 
-**Maksymalne ulepszenie, które można uzyskać to +6** (Zbroja ze Skóry Wiwerny z 3 slotami na runę + 3 Runy Mocy). Dotyczy to zarówno KP, jak i Pasów [Kondycja], Butów [KP] i Rękawic [premia za ulepszenie].
+| Przycisk | Przebieg pracy | Najwyższa jakość |
+|----------|----------------|------------------|
+| **Uszyj** | Szycie zawsze się udaje. Od razu rusza odliczanie. | Bardzo wysoka |
+| **Szyj mistrzowsko** | Wykrój może się rozedrzeć. Odliczanie rusza po wykończeniu. | Mistrzowska |
 
-### Typ rzemiosła i działanie z innymi systemami
+Skóry zużywasz na początku pracy. Czas płynie także po wylogowaniu. Gdy zobaczysz **Wyrób gotowy**, wybierz **Kaletnictwo → Odbierz**.
 
-Kaletnictwo jest rzemiosłem **czasochłonnym**, co oznacza, że tworzenie przedmiotu może potrwać od 1 do nawet 2 godzin czasu realnego. W tym czasie postać może robić co chce, nie trzeba być nawet zalogowanym. Po upłynięciu danego czasu wystarczy wrócić do pracowni kaletnika, aby sfinalizować proces tworzenia.
+Podczas szycia i schnięcia wyrobu nie możesz moczyć skór ani rozpocząć innego **czasochłonnego** rzemiosła.
 
-Postać może wytwarzać tylko jeden przedmiot w danym momencie, dotyczy to każdego rzemiosła, które jest oznaczone jako czasochłonne. Czyli można "jednocześnie" szyć płaszcze i szlifować kamienie/wytapiać sztaby (czynności natychmiastowe), a nawet łowić ryby lub kopać rudę (krótka czynność). Nie można jednak tworzyć broni i szyć jednocześnie (długie czynności).
+### Wzory i koszt wykonania
 
-### Poziomy wtajemniczenia
+| Grupa | Wyrób | Skóry | Czas |
+|-------|-------|-------|------|
+| Zbroje skórzane | Przeszywanica, zbroja skórzana lub ćwiekowana | 3 | 120 min |
+| Obuwie i pasy | Buty | 2 | 90 min |
+| Obuwie i pasy | Pas Kondycji | 1 | 60 min |
+| Rękawice i oręż | Rękawice ćwiekowane | 2 | 90 min |
+| Rękawice i oręż | Proca lub bicz | 1 | 60 min |
+| Torby | Torba | 2 | 90 min |
 
-Nowicjusze w rzemiośle nie znają tajników pracy ze specjalnymi materiałami. Aby tworzyć przedmiot ze skóry Monstrualnego Niedźwiedzia potrzeba przynajmniej 7 poziomu kaletnictwa. Przedmioty ze skóry Wiwerny wymagają aż 9 poziomu.
+### Skóry i premie
 
-### Specjalne właściwości
+| Właściwość | Gruba | Niedźwiedź | Wiwerna |
+|------------|-------|------------|---------|
+| Wymagany poziom Kaletnictwa | 0 | 7 | 9 |
+| KP zbroi i butów | +1 | +2 | +3 |
+| Kondycja z pasa | +1 | +2 | +3 |
+| Ulepszenie rękawic i bicza | +1 | +2 | +3 |
+| Proca (atak / Potężny) | +1 / 2 | +2 / 4 | +3 / 6 |
+| Zmniejszenie ciężaru zawartości torby | Brak | 20% | 40% |
+| Maks. gniazd na runy | 1 | 2 | 3 |
 
-**Zbroje skórzane**
+W sekcji **Wsad** wybierz **Surowe** lub [**Wyprawione**](./15-Garbarstwo.md). Jeśli zabraknie wyprawionych skór, gra uzupełni wsad surowymi. Im więcej wyprawionych skór we wsadzie, tym większa premia (do **+5 do Kunsztu**).
 
-| Typ zbroi            | Premia |
-|----------------------|--------|
-| Zwykła (z dobrej jakości skóry) | +1 KP  |
-| Ze skóry Monstrualnego Niedźwiedzia | +2 KP, Redukcja obrażeń 5/+1  |
-| Ze skóry Wiwerny | +3 KP, zmniejszony ciężar (80%), zmniejszone ryzyko niepowodzenia zaklęcia (15-30%)  |
+Kliknij wiersz pod wsadem, by zużywać skóry **od najlepszych** lub **od najgorszych**. Kolejność obowiązuje też w kadzi. Do Kunsztu dolicz średnią premii za klasę skór (od −5 do +5).
 
-**Buty**
+### Szycie mistrzowskie
 
-| Typ butow            | Premia       |
-|----------------------|--------------|
-| Dobre                | +1 KP |
-| Piękne               | +2 KP |
-| Wspaniałe            | +3 KP |
+Przygotuj co najmniej 1 porcję **smalcu**. Wypełnij pasek **Kroju** i wybierz **Wykończenie**. Każdy punkt **Szwu** daje +1 do Kunsztu (maks. +20).
 
-**Pasy**
+| Skóry | Wymagany Krój | Początkowa Wytrzymałość |
+|-------|---------------|-------------------------|
+| 1 | 80 | 10 |
+| 2 | 100 | 12 |
+| 3 | 120 | 14 |
 
-| Typ pasa             | Premia     |
-|----------------------|------------|
-| Dobry                | +1 Kondycja |
-| Piękny               | +2 Kondycja |
-| Wspaniały            | +3 Kondycja |
+| Akcja | Test | Sukces | Porażka |
+|-------|------|--------|---------|
+| Cięcie | Siła | +35 Kroju, −2 Wytrzymałości | +15 Kroju, −3 Wytrzymałości |
+| Szew precyzyjny | Zręczność | +10 Kroju, od 1 do 4 punktów Szwu | +5 Kroju |
+| Natłuszczanie | Bez testu | Pełne Natłuszczenie (3) za 1 porcję smalcu i 1 punkt Wytrzymałości | — |
+| Wykończenie | Mądrość | +2 do Szwu za każdy pozostały punkt Natłuszczenia | −5 do Szwu |
 
-**Proce**
+Cięcie i Szew precyzyjny zużywają po 1 punkcie Natłuszczenia. Obserwuj **Stan skóry**.
 
-| Typ procy         | Premia      |
-|----------------------|-------------|
-| Dobra proca                | premia +1 do ataku, potężny 2|
-| Proca z garbowanej skóry      | premia +2 do ataku, potężny 4 |
-| Proca ze skóry wiwerny | premia +3 do ataku, potężny 6 |
+- **Skóra elastyczna** podwaja zysk punktów Szwu w następnej akcji.
+- **Nierówne natłuszczenie** podwaja koszt Cięcia.
+- **Sucha skóra** zwiększa koszt każdej akcji poza Natłuszczaniem o 2 punkty Wytrzymałości.
 
-**Rękawice ćwiekowane**
+Gdy Wytrzymałość spadnie do zera, **wykrój się rozdziera**. Tracisz skóry i nie otrzymujesz punktów.
 
-| Typ rękawic             | Premia     |
-|----------------------|------------|
-| Dobre                | premia za ulepszenie +1, premia do obrażeń (kłute) |
-| Piękne               | premia za ulepszenie +2, premia do obrażeń (kłute)|
-| Wspaniałe            | premia za ulepszenie +3, premia do obrażeń (kłute) |
+**Przerwij sesję** zapisuje postęp. Po wybraniu **Wróć do wykroju** skóra będzie sucha.
 
-Premia do obrażeń ustalana jest według poniższej tabeli. 
+### Jakość i gniazda
 
-| Poziom kaletnictwa | Premia |
-|------------------|--------|
-| 0                | 1k4    |
-| 5                | 1k6    |
-| 10               | 1k8    |
-| 15               | 1k10   |
-| 20               | 1k12   |
-| 25               | 2k6    |
-| 30               | 2k8    |
-| 35               | 2k10   |
-| 40               | 2k12   |
+O jakości decyduje **Kunszt + k20**. Najedź na paski jakości, żeby sprawdzić wpływ poziomu Kaletnictwa, skór, specjalizacji i trudności wzoru.
 
-**Torby**
+| Jakość | Wynik | Gniazda | Niedźwiedź (DR) | Wiwerna (ASF / umiejętności) |
+|--------|-------|---------|-----------------------|------------------|
+| Powyżej średniej | do 24 | 0 | 5/+1 | −10% / +1 |
+| Wysoka | 25–39 | 1 | 5/+1 | −15% / +2 |
+| Bardzo wysoka | 40–59 | 2 | 5/+2 | −20% / +3 |
+| Doskonała | 60–84 | 2, wiwerna 3 | 5/+3 | −25% / +4 |
+| Mistrzowska | od 85 | 3 | 5/+3 | −30% / +5 |
 
-| Typ torby             | Premia     |
-|----------------------|------------|
-| Zwykla                | brak |
-| Magiczna sakiewka (skóra monstrualnego niedźwiedzia)              | zmniejszenie ciężaru -20% |
-| Mniejsza Magiczna Torba (skóra wiwerny)            | zmniejszenie ciężaru -40% |
+- **Zbroja ze skóry niedźwiedzia** zapewnia redukcję obrażeń (DR).
+- **Zbroja ze skóry wiwerny** obniża szansę niepowodzenia czarów (ASF), maksymalnie o tyle, ile wynosi ASF zbroi. Daje też premię do Ukrywania, Cichego chodu i Akrobatyki.
 
-### Przedmioty runiczne
+Tylko wyroby ze skóry wiwerny mogą mieć **3 gniazda na [runy](../09-Przedmioty/03-Przedmioty%20runiczne.md)**. Dotyczy to także toreb.
 
-Każdy kaletnik ma szansę na wytworzenie przedmiotu z miejscami na runę. Zwykły przedmiot może mieć maksymalnie 1 runę, ze skóry niedźwiedzia 2, a ze skóry wiwerny 3.
+**Rękawice ćwiekowane** zadają dodatkowe obrażenia kłute.
 
-Szansa na 1 miejsce na runę:\
-``poziom Kaletnictwa + poziomy w klasie barbarzyńcy, druida i łowcy vs k50``
-
-Szansa na 2 miejsca na runę:\
-``poziom Kaletnictwa/2 + poziomy w klasie barbarzyńcy, druida i łowcy/2 vs k50``
-
-Szansa na 3 miejsca na runę:\
-``poziom Kaletnictwa/5 + poziomy w klasie barbarzyńcy, druida i łowcy/5 vs k50``
-
-### Znak markowy
-
-Każdy kaletnik może wybrać, aby zamieszczać swój znak markowy na wytwarzanych przedmiotach. W ten sposób, każdy będzie mógł określić pochodzenie przedmiotu.
+| Jakość rękawic | Gruba skóra | Niedźwiedź | Wiwerna |
+|----------------|-------------|------------|---------|
+| Powyżej średniej | 1k4 | 1k4 | 1k6 |
+| Wysoka | 1k6 | 1k6 | 1k8 |
+| Bardzo wysoka | 1k6 | 1k8 | 1k10 |
+| Doskonała | 1k6 | 1k8 | 1k12 |
+| Mistrzowska | 1k6 | 1k8 | 2k6 |
 
 ### Rozwój rzemiosła
 
-Za każde udane wytworzenie przedmiotu postać otrzymuje 1 punkt [cząstkowy] w rzemiośle. Osiągnięcie każdego nowego poziomu to także nagroda 100 + 5 * nowy poziom XP. Czyli uzyskanie 2 poziomu to 110 XP, trzeciego 115 XP, itd.
+Punkty za wzór zależą od jego koloru na liście.
 
-| Poziom Kaletnictwa | Wymagane punkty |
-|-------------------|-----------------|
-| 2                 | 1               |
-| 3                 | 3               |
-| 4                 | 6               |
-| 5                 | 10              |
-| 6                 | 15              |
-| ...               | ...             |
+| Kolor wzoru | Miedziany | Jasnozłoty | Zielony | Szary |
+|-------------|-----------|------------|---------|-------|
+| Punkty | 3 | 2 | 1 | 0 |
 
-### Krok po kroku
+- **Pierwsze uszycie** danego typu wyrobu daje +2 punkty. Zmiana skóry nie odnawia premii.
+- **Szycie mistrzowskie** daje +1 punkt za każdy wzór poza szarym.
 
-![dialog kaletnictwo](../../static/img/wiki/wiki-rzemioslo/kaletnictwo-1.png)
+Od 11. poziomu gruba skóra przestaje dawać punkty za wzór. Od 23. poziomu punkty za wzór daje tylko skóra wiwerny.
+
+Maksymalny poziom Kaletnictwa to **30** (465 punktów). Za każdy awans otrzymujesz `100 + 5 × nowy poziom` XP.
+
+### Specjalizacje
+
+Co 5 poziomów otrzymujesz 1 punkt specjalizacji. Kliknij **Specjalizacje** obok paska poziomu, wybierz **+** przy grupie wyrobów i potwierdź wybór. **Wydanych punktów nie można odzyskać.**
+
+Każdy stopień daje **+2 do Kunsztu** w wybranej grupie (maks. +10). **Oszczędny krój** daje 3% szans na zwrot jednej surowej skóry za każdy stopień (maks. 15%). Działa przy wzorach wymagających co najmniej dwóch skór.
