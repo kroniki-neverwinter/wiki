@@ -11,7 +11,7 @@ System pozwala na łowienie ryb za pomocą wędki (można ją nabyć m.in. u Ing
 
 Połów może trwać od 1 do 10 minut. Czas ustawisz przyciskami **−** i **+**. Przez ten czas postać musi pozostawać w tym samym miejscu i nie wykonywać żadnych innych czynności. Za każdą minutę spędzoną na łowieniu ryb, postaci przysługuje rzut wg. następującego wzoru:
 
-``k100 + poziom Łowienia ryb + modyfikator Zręczności vs ST 66``
+``k100 + poziom Łowienia ryb + połowa modyfikatora Zręczności vs ST 66``
 
 ### Rozwój rzemiosła
 
