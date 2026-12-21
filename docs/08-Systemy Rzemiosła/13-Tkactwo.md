@@ -24,13 +24,14 @@ Po upływie czasu wybierz **Zdejmij tkaninę z krosna**. Do odbioru partii nie m
 
 Przy odbiorze partii gra rzuca **osobno dla każdej sztuki** i porównuje wynik ze stopniem trudności (ST) tkaniny.
 
-**Wynik = k20 + poziom Tkactwa + modyfikator Zręczności**
+`k20 + poziom Tkactwa + połowa modyfikatora Zręczności`
 
-Modyfikator Zręczności z chwili odbioru obowiązuje dla całej partii. Poziom Tkactwa gra sprawdza przed każdym rzutem. Jeśli awansujesz w trakcie odbioru, kolejne sztuki korzystają już z nowego poziomu.
+Przy odbiorze gra bierze połowę modyfikatora Zręczności i zaokrągla ją w dół. Ta wartość obowiązuje dla całej partii. Poziom Tkactwa gra sprawdza przed każdym rzutem. Jeśli awansujesz w trakcie odbioru, kolejne sztuki korzystają już z nowego poziomu.
 
 | Zręczność | 8–9 | 10–11 | 12–13 | 14–15 | 16–17 | 18–19 | 20–21 |
 |-----------|-----|-------|-------|-------|-------|-------|-------|
 | Modyfikator | −1 | 0 | +1 | +2 | +3 | +4 | +5 |
+| Do rzutu | −1 | 0 | 0 | +1 | +1 | +2 | +2 |
 
 ### Klasa tkaniny
 
@@ -42,7 +43,7 @@ Wynik testu określa klasę tkaniny i jej wpływ na Kunszt w [Krawiectwie](./07-
 | Od ST do ST + 9 | Zwykła | 0 |
 | Od ST + 10 | Doskonała | +5 |
 
-**Przykład.** Przy Tkactwie 5 i Zręczności 14 (+2) rzucasz **k20 + 7**. Dla jedwabiu (ST 15) rzut 1–7 daje tkaninę wadliwą, 8–17 zwykłą, a 18–20 doskonałą.
+**Przykład.** Przy Tkactwie 5 i Zręczności 14 (+2) rzucasz **k20 + 6**. Dla jedwabiu (ST 15) rzut 1–8 daje tkaninę wadliwą, 9–18 zwykłą, a 19–20 doskonałą.
 
 ### Rozwój rzemiosła
 

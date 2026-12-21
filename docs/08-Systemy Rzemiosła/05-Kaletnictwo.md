@@ -57,6 +57,10 @@ Przygotuj co najmniej 1 porcję **smalcu**. Wypełnij pasek **Kroju** i wybierz 
 | 2 | 100 | 12 |
 | 3 | 120 | 14 |
 
+Przy każdej akcji wymagającej testu gra rzuca `k20 + połowa modyfikatora cechy`. Połowę zaokrągla w dół. Poziom rzemiosła wpływa na Kunszt, ale nie zwiększa wyniku tej akcji.
+
+Wynik równy ST lub wyższy oznacza sukces. Naturalna 1 zawsze oznacza porażkę, a naturalna 20 zawsze oznacza sukces.
+
 | Akcja | Test | Sukces | Porażka |
 |-------|------|--------|---------|
 | Cięcie | Siła | +35 Kroju, −2 Wytrzymałości | +15 Kroju, −3 Wytrzymałości |

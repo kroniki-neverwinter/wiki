@@ -53,12 +53,16 @@ Obowiązuje limit gniazd tkaniny. **3 gniazda** może mieć tylko wyrób z karka
 
 Przygotuj **węgiel drzewny**. Wypełnij pasek **Kroju** i wybierz **Wykończenie**. Każdy punkt **Haftu** daje +1 do Kunsztu (maks. +20).
 
-| Akcja | Sukces | Porażka |
-|-------|--------|---------|
-| Cięcie | +35 Kroju, −2 Wytrzymałości | +15 Kroju, −3 Wytrzymałości |
-| Ścieg precyzyjny | +10 Kroju, od 1 do 4 punktów Haftu | +5 Kroju |
-| Prasowanie | Rozgrzewa żelazko do 3 za 1 węgiel i 1 punkt Wytrzymałości | Bez testu |
-| Wykończenie | +2 do Haftu za każdy pozostały punkt żaru | −5 do Haftu |
+Przy każdej akcji wymagającej testu gra rzuca `k20 + połowa modyfikatora cechy`. Połowę zaokrągla w dół. Poziom rzemiosła wpływa na Kunszt, ale nie zwiększa wyniku tej akcji.
+
+Wynik równy ST lub wyższy oznacza sukces. Naturalna 1 zawsze oznacza porażkę, a naturalna 20 zawsze oznacza sukces.
+
+| Akcja | Test | Sukces | Porażka |
+|-------|------|--------|---------|
+| Cięcie | Siła | +35 Kroju, −2 Wytrzymałości | +15 Kroju, −3 Wytrzymałości |
+| Ścieg precyzyjny | Zręczność | +10 Kroju, od 1 do 4 punktów Haftu | +5 Kroju |
+| Prasowanie | Bez testu | Rozgrzewa żelazko do 3 za 1 węgiel i 1 punkt Wytrzymałości | — |
+| Wykończenie | Mądrość | +2 do Haftu za każdy pozostały punkt żaru | −5 do Haftu |
 
 Cięcie i Ścieg precyzyjny zużywają po 1 punkcie żaru. **Gładka tkanina** podwaja zysk Haftu, a **nierówne zaprasowanie** podwaja koszt Cięcia. Zimne żelazko zwiększa koszt każdej akcji poza Prasowaniem o 2 punkty Wytrzymałości.
 

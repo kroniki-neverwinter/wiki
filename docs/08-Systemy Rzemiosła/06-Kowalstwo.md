@@ -38,6 +38,10 @@ Możesz wybrać sztaby **Zwykłe** lub **Hartowane**. Jeśli zabraknie hartowany
 
 Przygotuj przynajmniej 1 sztukę **węgla drzewnego**. Zdobądź **100 punktów Kształtu**, a następnie wybierz **Hartowanie w oleju**. Każdy punkt **Szlifu** daje +1 do Kunsztu (maks. +20).
 
+Przy każdej akcji wymagającej testu gra rzuca `k20 + połowa modyfikatora cechy`. Połowę zaokrągla w dół. Poziom rzemiosła wpływa na Kunszt, ale nie zwiększa wyniku tej akcji.
+
+Wynik równy ST lub wyższy oznacza sukces. Naturalna 1 zawsze oznacza porażkę, a naturalna 20 zawsze oznacza sukces.
+
 | Akcja | Test | Sukces | Porażka |
 |-------|------|--------|---------|
 | Mocne uderzenie | Siła | +35 Kształtu, −2 Wytrzymałości | +15 Kształtu, −3 Wytrzymałości |

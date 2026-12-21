@@ -26,7 +26,11 @@ Każda partia zawiera tylko jeden rodzaj skóry. Czas płynie także po wylogowa
 | Zwykła | Bez uszkodzeń, test nieudany lub pominięty | Bez premii |
 | Doskonała | Bez uszkodzeń, udany test Zrozumienia Zwierząt | +5 |
 
-Jeśli masz choć 1 rangę **Zrozumienia Zwierząt**, gra automatycznie wykonuje test dla nieuszkodzonej skóry.
+Jeśli ostatni cios nie uszkodził skóry i masz choć 1 rangę **Zrozumienia Zwierząt**, gra wykonuje jeden ukryty rzut na zwierzę. Wynik dotyczy wszystkich jego skór.
+
+`k20 + całkowita wartość Zrozumienia Zwierząt ≥ 10 + poziom zwierzęcia zaokrąglony w dół`
+
+Po udanym teście skóry są doskonałe. W kadzi zachowują swoją klasę.
 
 Każda uszkodzona skóra ma **25% szans na rozpad** w kadzi. Tracisz wtedy skórę i garbnik, ale zachowujesz punkty Garbarstwa.
 

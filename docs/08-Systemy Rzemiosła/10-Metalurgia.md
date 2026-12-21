@@ -77,11 +77,11 @@ Przy kowadle wybierz **Przetapianie** i wskaż przedmiot w plecaku. Jeśli masz 
 
 ### Rozwój rzemiosła
 
-Próba udaje się, jeśli wynik testu osiągnie ST przepisu.
+Gra wykonuje osobny rzut na każdą próbę wytopu lub hartowania. Próba udaje się, jeśli wynik osiągnie ST przepisu.
 
-`k20 + poziom Metalurgii + modyfikator Inteligencji + premie`
+`k20 + poziom Metalurgii + połowa modyfikatora Inteligencji + premie`
 
-Atut **Znajomość kamienia** daje +5 do testu. Premia za jakość rudy działa tylko przy wytopie.
+Połowę modyfikatora gra zaokrągla w dół (np. +3 daje +1, a −1 daje −1). Atut **Znajomość kamienia** daje +5 do testu. Premia za jakość rudy działa tylko przy wytopie.
 
 Za udany wytop lub hartowanie otrzymujesz **1 punkt Metalurgii**, dopóki twój poziom jest niższy od ST przepisu. Przykładowo, na 25. poziomie wytop adamantu z rudy (ST 30) nadal daje punkty, a ze złomu (ST 25) już nie.
 

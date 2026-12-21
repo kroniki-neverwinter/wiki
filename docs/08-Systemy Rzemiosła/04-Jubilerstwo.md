@@ -16,11 +16,11 @@ Postać może wytwarzać tylko jeden przedmiot w danym momencie, dotyczy to każ
 
 Aby oszlifować kamień, wystarczy użyć narzędzi na wybranym kamieniu. W menu można też wybrać docelową jakość - im wyższa jakość, tym bardziej cenny będzie kamień. Oczywiście ST wykonania rośnie wraz z jakością!
 
-Dla każdego kamienia wykonywany jest następujący rzut
+Gra wykonuje osobny rzut dla każdego kamienia. Szlif udaje się, gdy wynik osiągnie stopień trudności (ST) wybranej jakości.
 
-``k20 + poziom Jubilerstwa + modyfikator Zręczności + premia za jakość narzędzi vs ST szlifu``
+`k20 + poziom Jubilerstwa + połowa modyfikatora Zręczności + premia za narzędzia`
 
-**Przykład:** Rurik Rand jest początkującym jubilerem (poziom rzemiosła 0), o zręczności 14 (+2) i posługuje się Narzędziami Jubilerskimi +3. Rurik wykonuje testy Jubilerstwa z premią ``0 + 2 + 3``, czyli ``+5``.
+Połowę modyfikatora gra zaokrągla w dół. Rurik ma Jubilerstwo na poziomie 0, Zręczność 14 (modyfikator +2) i Narzędzia Jubilerskie +3. Do rzutu dodaje `0 + 1 + 3`, więc jego wynik to **k20 + 4**.
 
 ### Tworzenie amuletów i pierścieni
 
@@ -52,14 +52,15 @@ Każdy jubiler ma szansę na wytworzenie przedmiotu z miejscami na runę. Srebrn
 
 Dzięki runom można stworzyć np. Amulet Odporności na Ogień, Pierścień z redukcją Obrażeń Magicznych czy po prostu zwiększyć ulepszenie przedmiotu (z +3 do maksymalnie +6 Inteligencja/Mądrość/KP). 
 
-Szansa na 1 miejsce na runę:\
-``poziom Jubilerstwa / 5 + wartość umieszczonego kamienia / 10 vs k50``
+Gra zaczyna od największej dozwolonej liczby miejsc. Dla każdej kolejnej próby rzuca **k50**. Jeśli wynik jest **niższy** od progu, przedmiot otrzymuje tyle miejsc i losowanie się kończy. W przeciwnym razie gra próbuje o jedno miejsce mniej.
 
-Szansa na 2 miejsca na runę:\
-``poziom Jubilerstwa / 10 + wartość umieszczonego kamienia / 100 vs k50``
+Gra zaokrągla każdy iloraz w dół, a następnie mnoży sumę przez mnożnik z receptury (domyślnie 1).
 
-Szansa na 3 miejsca na runę:\
-``poziom Jubilerstwa / 15 + wartość umieszczonego kamienia / 500 vs k50``
+| Miejsca na runy | Próg przed zastosowaniem mnożnika |
+|---|---|
+| 3 | `poziom Jubilerstwa / 15 + wartość kamienia / 500` |
+| 2 | `poziom Jubilerstwa / 10 + wartość kamienia / 100` |
+| 1 | `poziom Jubilerstwa / 5 + wartość kamienia / 10` |
 
 ###### Więcej o: [przedmiotach runicznych](https://wiki.nwn.net.pl/docs/Przedmioty/Przedmioty%20runiczne).
 
