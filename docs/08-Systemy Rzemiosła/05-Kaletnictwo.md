@@ -41,7 +41,7 @@ Podczas szycia i schnięcia wyrobu nie możesz moczyć skór ani rozpocząć inn
 | Ulepszenie rękawic i bicza | +1 | +2 | +3 |
 | Proca (atak / Potężny) | +1 / 2 | +2 / 4 | +3 / 6 |
 | Zmniejszenie ciężaru zawartości torby | Brak | 20% | 40% |
-| Maks. gniazd na runy | 1 | 2 | 3 |
+| Maks. gniazd na runy | 1 | 2 | 3 (torby **2**) |
 
 W sekcji **Wsad** wybierz **Surowe** lub [**Wyprawione**](./15-Garbarstwo.md). Jeśli zabraknie wyprawionych skór, gra uzupełni wsad surowymi. Im więcej wyprawionych skór we wsadzie, tym większa premia (do **+5 do Kunsztu**).
 
@@ -89,7 +89,7 @@ O jakości decyduje **Kunszt + k20**. Najedź na paski jakości, żeby sprawdzi�
 - **Zbroja ze skóry niedźwiedzia** zapewnia redukcję obrażeń (DR).
 - **Zbroja ze skóry wiwerny** obniża szansę niepowodzenia czarów (ASF), maksymalnie o tyle, ile wynosi ASF zbroi. Daje też premię do Ukrywania, Cichego chodu i Akrobatyki.
 
-Tylko wyroby ze skóry wiwerny mogą mieć **3 gniazda na [runy](../09-Przedmioty/03-Przedmioty%20runiczne.md)**. Dotyczy to także toreb.
+Tylko wyroby ze skóry wiwerny mogą mieć 3 gniazda na [runy](../09-Przedmioty/03-Przedmioty%20runiczne.md). **Torby ze skóry wiwerny mają maksymalnie 2 gniazda**, nawet przy mistrzowskiej jakości.
 
 **Rękawice ćwiekowane** zadają dodatkowe obrażenia kłute.
 

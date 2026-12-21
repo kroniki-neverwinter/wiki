@@ -4,91 +4,77 @@ title: 'Krawiectwo'
 
 ## Ogólne zasady
 
-Krawiectwo pozwala na szycie szat, rękawic, kapturów i płaszczy. Obecnie w grze występują 3 typy materiałów krawieckich, które są używane do rzemiosła: zwykle sukno, jedwab i karkaris. Przy pomocy stołu krawieckiego, postać może uszyć przedmiot.
+W **Pracowni krawieckiej** kliknij stół **Krawiectwo**. Wybierz tkaninę, grupę i wzór. Pod ryciną sprawdź koszt, czas i punkty.
 
-**Każda próba uszycia przedmiotu kończy się sukcesem**, a im wyższy poziom rzemiosła tym potężniejszy przedmiot można stworzyć.
+Kliknij wiersz pod **Wsadem**, by zużywać [tkaniny](./13-Tkactwo.md) **od najlepszych** lub **od najgorszych**. Aby podpisać wyrób imieniem postaci, włącz **Znak markowy**.
 
-**Maksymalne ulepszenie, które można uzyskać to +6** (Szata z mithralowymi runami z 3 slotami na runę + 3 Runy Mocy). Dotyczy to zarówno KP, jak i Rękawic [Zręczność], Kapturów [Mądrość] i Płaszczy [Charyzma].
+| Przycisk | Przebieg pracy | Najwyższa jakość |
+|----------|----------------|------------------|
+| **Uszyj** | Szycie zawsze się udaje. Odliczanie rusza od razu. | Bardzo wysoka |
+| **Szyj mistrzowsko** | Wykrój może się rozpruć. Odliczanie rusza po wykończeniu. | Mistrzowska |
 
-### Typ rzemiosła i działanie z innymi systemami
+Czas płynie także po wylogowaniu. Gotowy wyrób odbierz przy stole. Do tego czasu nie możesz tkać ani rozpocząć innego **czasochłonnego** rzemiosła.
 
-Krawiectwo jest rzemiosłem **czasochłonnym**, co oznacza, że szycie może potrwać od 1 do nawet 2 godzin czasu realnego. W tym czasie postać może robić co chce, nie trzeba być nawet zalogowanym. Po upłynięciu danego czasu wystarczy wrócić do stołu krawieckiego, aby sfinalizować proces tworzenia.
+### Wzory i materiały
 
-Postać może wytwarzać tylko jeden przedmiot w danym momencie, dotyczy to każdego rzemiosła, które jest oznaczone jako czasochłonne. Czyli można "jednocześnie" szyć płaszcze i szlifować kamienie/wytapiać sztaby (czynności natychmiastowe), a nawet łowić ryby lub kopać rudę (krótka czynność). Nie można jednak tworzyć broni i szyć jednocześnie (długie czynności).
+| Wyrób | Tkaniny | Czas | Premia |
+|-------|---------|------|--------|
+| Rękawice Zręczności | 1 | 60 min | Zręczność |
+| Kaptur Mądrości | 1 | 60 min | Mądrość |
+| Płaszcz Nimfy | 2 | 90 min | Charyzma |
+| Szata | 3 | 120 min | KP |
 
-### Poziomy wtajemniczenia
+Każdy wzór wymaga też **1 uncji kruszcu**.
 
-Nowicjusze w rzemiośle nie znają tajników pracy ze specjalnymi materiałami. Aby tworzyć jedwabną szatę potrzeba przynajmniej 7 poziomu krawiectwa. Karkarisowa szata wymaga aż 9 poziomu.
+| Tkanina | Poziom Krawiectwa | Kruszec | Premia | Maks. gniazd |
+|---------|-------------------|---------|--------|--------------|
+| Sukno | 0 | Srebro | +1 | 1 |
+| Jedwab | 7 | Złoto | +2 | 2 |
+| Karkaris | 9 | Mithral | +3 | 3 |
+| Tkaniny legendarne | 10 lub 12 | Mithral | Według wzoru | 2 |
 
-### Specjalne właściwości
+**Wzory specjalne** ze skarbów wymagają 10. poziomu (Pajęcza Nić) lub 12. (pozostałe). Szycie trwa **24 godziny**.
 
-**Szaty**
+### Jakość i gniazda
 
-| Typ szaty            | Premia |
-|----------------------|--------|
-| Dobra                | +1 KP  |
-| Piękna (jedwab)      | +2 KP  |
-| Wspaniała (karkaris) | +3 KP  |
+O jakości decyduje **Kunszt + k20**. Do poziomu Krawiectwa dodaj premię ze specjalizacji, średnią premii za klasę tkanin i punkty Haftu. Odejmij 1 za płaszcz lub 2 za szatę.
 
-**Rękawice**
+| Jakość | Wynik | Gniazda na [runy](../09-Przedmioty/03-Przedmioty%20runiczne.md) |
+|--------|-------|---------|
+| Powyżej średniej | do 24 | 0 |
+| Wysoka | 25–39 | 1 |
+| Bardzo wysoka | 40–59 | 2 |
+| Doskonała | 60–84 | 2, karkaris 3 |
+| Mistrzowska | od 85 | 3 |
 
-| Typ rękawic          | Premia       |
-|----------------------|--------------|
-| Dobre                | +1 Zręczność |
-| Piękne (jedwab)      | +2 Zręczność |
-| Wspaniałe (karkaris) | +3 Zręczność |
+Obowiązuje limit gniazd tkaniny. **3 gniazda** może mieć tylko wyrób z karkarisu.
 
-**Kaptury**
+### Szycie mistrzowskie
 
-| Typ kaptura          | Premia     |
-|----------------------|------------|
-| Dobry                | +1 Mądrość |
-| Piękny (jedwab)      | +2 Mądrość |
-| Wspaniały (karkaris) | +3 Mądrość |
+Przygotuj **węgiel drzewny**. Wypełnij pasek **Kroju** i wybierz **Wykończenie**. Każdy punkt **Haftu** daje +1 do Kunsztu (maks. +20).
 
-**Płaszcze**
+| Akcja | Sukces | Porażka |
+|-------|--------|---------|
+| Cięcie | +35 Kroju, −2 Wytrzymałości | +15 Kroju, −3 Wytrzymałości |
+| Ścieg precyzyjny | +10 Kroju, od 1 do 4 punktów Haftu | +5 Kroju |
+| Prasowanie | Rozgrzewa żelazko do 3 za 1 węgiel i 1 punkt Wytrzymałości | Bez testu |
+| Wykończenie | +2 do Haftu za każdy pozostały punkt żaru | −5 do Haftu |
 
-| Typ płaszcza         | Premia      |
-|----------------------|-------------|
-| Dobry                | +1 Charyzma |
-| Piękny (jedwab)      | +2 Charyzma |
-| Wspaniały (karkaris) | +3 Charyzma |
+Cięcie i Ścieg precyzyjny zużywają po 1 punkcie żaru. **Gładka tkanina** podwaja zysk Haftu, a **nierówne zaprasowanie** podwaja koszt Cięcia. Zimne żelazko zwiększa koszt każdej akcji poza Prasowaniem o 2 punkty Wytrzymałości.
 
-
-### Przedmioty runiczne
-
-Każdy krawiec ma szansę na wytworzenie przedmiotu z miejscami na runę. Zwykły przedmiot może mieć maksymalnie 1 runę, jedwabny 2, a karkarisowy 3.
-
-Szansa na 1 miejsce na runę:\
-``poziom Krawiectwa + poziomy w klasie łotra i barda vs k50``
-
-Szansa na 2 miejsca na runę:\
-``poziom Krawiectwa/2 + poziomy w klasie łotra i barda/2 vs k50``
-
-Szansa na 3 miejsca na runę:\
-``poziom Krawiectwa/5 + poziomy w klasie łotra i barda/5 vs k50``
-
-### Znak markowy
-
-Każdy krawiec może wybrać, aby zamieszczać swój znak markowy na wytwarzanych przedmiotach. W ten sposób, każdy będzie mógł określić pochodzenie przedmiotu.
+Gdy Wytrzymałość spadnie do zera, **tracisz materiały i nie dostajesz punktów**. Po wznowieniu przerwanej sesji żelazko jest zimne.
 
 ### Rozwój rzemiosła
 
-Za każde udane wytworzenie przedmiotu postać otrzymuje 1 punkt [cząstkowy] w rzemiośle. Osiągnięcie każdego nowego poziomu to także nagroda 100 + 5 * nowy poziom XP. Czyli uzyskanie 2 poziomu to 110 XP, trzeciego 115 XP, itd.
+| Kolor wzoru | Miedziany | Jasnozłoty | Zielony | Szary |
+|-------------|-----------|------------|---------|-------|
+| Punkty | 3 | 2 | 1 | 0 |
 
-| Poziom Krawiectwa | Wymagane punkty |
-|-------------------|-----------------|
-| 2                 | 1               |
-| 3                 | 3               |
-| 4                 | 6               |
-| 5                 | 10              |
-| 6                 | 15              |
-| ...               | ...             |
+- Pierwsze uszycie danego typu wyrobu daje **+2 punkty**. Zmiana tkaniny nie odnawia premii.
+- Szycie mistrzowskie daje **+1 punkt** za każdy wzór poza szarym.
+- Od 11. poziomu sukno przestaje dawać punkty za wzór, a od 23. także jedwab.
+- Wzory specjalne dają 3 punkty bez premii za pierwsze uszycie.
 
-### Krok po kroku
+Maksymalny poziom Krawiectwa to **30**. Co 5 poziomów otrzymujesz 1 punkt **Specjalizacji**. Wybierz grupę **Rękawice i kaptury**, **Płaszcze** lub **Szaty**. Wybór jest trwały.
 
-![dialog krawiectwo](../../static/img/wiki/wiki-rzemioslo/krawiectwo-1.png)
-
-![dialog krawiectwo](../../static/img/wiki/wiki-rzemioslo/krawiectwo-2.png)
-
-![dialog krawiectwo](../../static/img/wiki/wiki-rzemioslo/krawiectwo-3.png)
+Każdy stopień daje **+2 do Kunsztu** w grupie (maks. +10). Przy szyciu płaszczy i szat **Oszczędny krój** daje 3% szans na zwrot jednej tkaniny za stopień (maks. 15%).
