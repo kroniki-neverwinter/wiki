@@ -9,7 +9,7 @@ System pozwala na łowienie ryb za pomocą wędki (można ją nabyć m.in. u Ing
 
 ### Połów
 
-Połów może trwać od 1 do 10 minut (czas jest do określenia przy pomocy suwaka). Przez ten czas postać musi pozostawać w tym samym miejscu i nie wykonywać żadnych innych czynności. Za każdą minutę spędzoną na łowieniu ryb, postaci przysługuje rzut wg. następującego wzoru:
+Połów może trwać od 1 do 10 minut. Czas ustawisz przyciskami **−** i **+**. Przez ten czas postać musi pozostawać w tym samym miejscu i nie wykonywać żadnych innych czynności. Za każdą minutę spędzoną na łowieniu ryb, postaci przysługuje rzut wg. następującego wzoru:
 
 ``k100 + poziom Łowienia ryb + modyfikator Zręczności vs ST 66``
 
@@ -30,7 +30,26 @@ Za każdy udany połów postać otrzymuje 1 punkt [cząstkowy] w rzemiośle. Osi
 
 ### Krok po kroku
 
-![rybołóstwo](../../static/img/wiki/wiki-rzemioslo/rybolostwo-1.png)
-![rybołóstwo](../../static/img/wiki/wiki-rzemioslo/rybolostwo-2.png)
-![rybołóstwo](../../static/img/wiki/wiki-rzemioslo/rybolostwo-3.png)
-![rybołóstwo](../../static/img/wiki/wiki-rzemioslo/rybolostwo-4.png)
+#### Przed rozpoczęciem łowienia
+
+Sprawdź, co bierze na łowisku o tej porze dnia. Ustaw czas połowu i wybierz **Zarzuć wędkę**.
+
+![Połów morski ustawiony na 8 minut i lista możliwych zdobyczy](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-przed.png)
+
+#### W trakcie łowienia
+
+W dzienniku sprawdzisz wyniki ostatnich zarzutów i czas do kolejnego brania. Aby zakończyć połów wcześniej, wybierz **Zwiń wędkę**.
+
+![Dziennik po czterech zarzutach z trzema udanymi próbami i jedną nieudaną](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-w-trakcie.png)
+
+#### Po zakończeniu połowu
+
+Podsumowanie pokazuje liczbę udanych zarzutów, zdobyte punkty i złowione okazy. Wybierz **Kontynuuj**, aby ponownie zarzucić wędkę, lub **Zwiń wędkę**, aby zakończyć łowienie.
+
+![Podsumowanie połowu morskiego z sześcioma udanymi zarzutami i sześcioma zdobytymi punktami](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-po.png)
+
+#### Komunikaty w grze i sprzedaż ryb
+
+![Komunikaty o złowieniu dorsza i awansie na kolejny poziom](../../static/img/wiki/wiki-rzemioslo/rybolostwo-3.png)
+
+![Sprzedaż dorsza, flądry i makreli u Ingrid](../../static/img/wiki/wiki-rzemioslo/rybolostwo-4.png)
