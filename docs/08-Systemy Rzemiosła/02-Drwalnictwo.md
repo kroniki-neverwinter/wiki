@@ -67,7 +67,7 @@ Każde drewno występuje w trzech jakościach: **Zwykłe**, **Dobre** i **Wyborn
 | Od ST + 6 do ST + 11 | Dobra | Zwykła | Dobra |
 | Od ST + 12 | Wyborna | Dobra | Wyborna |
 
-Skup płaci za Dobre drewno półtora raza więcej niż za Zwykłe, a za Wyborne dwa razy więcej. [Łuczarz](./09-Łuczarstwo.md) przyjmuje drewno każdej jakości i zużywa najpierw Zwykłe.
+Skup płaci za Dobre drewno półtora raza więcej niż za Zwykłe, a za Wyborne dwa razy więcej. [Łuczarz](./09-Łuczarstwo.md) przyjmuje drewno każdej jakości, a lepsza kłoda zwiększa szanse na lepszą broń.
 
 ### Znaleziska z dziupli
 
