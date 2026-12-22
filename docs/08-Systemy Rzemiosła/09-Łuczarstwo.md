@@ -42,9 +42,9 @@ Wynik równy ST lub wyższy oznacza sukces. Naturalna 1 zawsze oznacza porażkę
 
 | Drewno | Krótki łuk | Długi łuk | Lekka kusza | Ciężka kusza |
 |--------|------------|-----------|-------------|--------------|
-| Jesion | ST 12 | ST 13 | ST 14 | ST 15 |
-| Cis | ST 16 | ST 17 | ST 18 | ST 19 |
-| Żelazodrzewo | ST 18 | ST 19 | ST 20 | ST 21 |
+| Jesion | ST 12 | ST 13 | ST 13 | ST 14 |
+| Cis | ST 16 | ST 17 | ST 17 | ST 18 |
+| Żelazodrzewo | ST 18 | ST 19 | ST 19 | ST 20 |
 
 | Akcja | Test | Sukces | Porażka |
 |-------|------|--------|---------|
@@ -65,7 +65,7 @@ Zaczynasz z **10 punktami Wytrzymałości**. Gdy Wytrzymałość spadnie do zera
 
 ### Jakość i cechy broni
 
-O jakości decyduje **Kunszt + k20**. Na Kunszt składają się poziom Łuczarstwa, premie za kłodę, specjalizację i Balans oraz kara za trudność wzoru: długi łuk −2, lekka kusza −4, ciężka kusza −6. Szczegóły zobaczysz po najechaniu na paski jakości.
+O jakości decyduje **Kunszt + k20**. Na Kunszt składają się poziom Łuczarstwa, premie za kłodę, specjalizację i Balans oraz kara za trudność wzoru: długi łuk −2, lekka kusza −2, ciężka kusza −4. Szczegóły zobaczysz po najechaniu na paski jakości.
 
 | Jakość | Wynik | Gniazda | Cecha | Cecha dodatkowa |
 |--------|-------|---------|-------|-----------------|
