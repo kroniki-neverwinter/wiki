@@ -119,8 +119,7 @@ Każdy stopień daje **+2 do Kunsztu** w danej grupie (maks. +10).
 
 | Stopień | Dodatkowa premia |
 |---------|------------------|
-| 1 | Wybór cechy |
-| 3 | Wybór cechy dodatkowej |
+| 3 | Wybór cechy |
 | 5 | +10 punktów procentowych do szansy na cechę dodatkową |
 
-W oknie Łuczarstwa kliknij **Cecha specjalna** i wskaż cechę lub pozostaw **Losowa**. Wybrana cecha pojawi się tylko po udanym rzucie.
+W oknie Łuczarstwa kliknij **Cecha specjalna** i wskaż cechę lub pozostaw **Losowa**. Wybrana cecha pojawi się tylko po udanym rzucie. **Cecha dodatkowa jest zawsze losowa.**
