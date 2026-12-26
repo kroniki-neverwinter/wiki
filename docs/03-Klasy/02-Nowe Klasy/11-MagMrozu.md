@@ -39,7 +39,7 @@ Wszystkie Wiedze
 
 **Poziom 1: Lodowy Pancerz**
 
-Skórę Maga Mrozu pokrywa cienka warstwa lodu, twarda jak zbroja. Postać otrzymuje premię do KP (uniki): +1 na 1. poziomie klasy, +2 na 4., +3 na 7. i +4 na 10. poziomie.
+Skórę Maga Mrozu pokrywa cienka warstwa lodu, twarda jak zbroja. Postać otrzymuje premię do naturalnego pancerza, która sumuje się z premiami z przedmiotów i czarów: +1 na 1. poziomie klasy, +2 na 4., +3 na 7. i +4 na 10. poziomie.
 
 **Poziom 2: Odporność na zimno 10**
 
