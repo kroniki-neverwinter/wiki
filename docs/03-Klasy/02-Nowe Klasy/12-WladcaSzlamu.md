@@ -62,7 +62,7 @@ Dłoń Władcy Szlamu wysysa ciepło jak brunatna pleśń. Udany atak dotykowy w
 
 **Poziom 4: Plastyczność**
 
-Ciało Władcy Szlamu wyślizguje się z każdej pułapki. Postać jest niewrażliwa na oplątanie, a raz dziennie może uwolnić się od paraliżu, oplątania i spowolnienia i zyskać na nie niewrażliwość na 1 turę na poziom klasy.
+Ciało Władcy Szlamu wyślizguje się z każdej pułapki. Postać jest na stałe niewrażliwa na paraliż, oplątanie, spowolnienie i zmniejszenie szybkości ruchu.
 
 **Poziom 5: Dotyk Sześcianu**
 
@@ -82,4 +82,4 @@ Raz dziennie Władca Szlamu zalewa żrącym szlamem obszar o promieniu 4,5 metra
 
 **Poziom 10: Jedność ze Szlamem**
 
-Władca Szlamu staje się jednością ze szlamem. Jest niewrażliwy na trucizny, sen, paraliż, ogłuszenie i ataki z zaskoczenia, a do tego zyskuje atut Walka na Oślep. Jego rasa się nie zmienia.
+Władca Szlamu staje się jednością ze szlamem. Jest niewrażliwy na trucizny, sen, ogłuszenie i ataki z zaskoczenia, a do tego zyskuje atut Walka na Oślep. Jego rasa się nie zmienia.
