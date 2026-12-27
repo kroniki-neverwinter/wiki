@@ -51,3 +51,9 @@ Unik Cienia trwa turę na poziom i zapewnia premie wg. poniższej tabeli.
 | 28     |   19/+7  |   19%   |       4      |
 | 29     |   19/+7  |   19%   |       4      |
 | 30     |   20/+7  |   20%   |       4      |
+
+### Chód Cienia
+
+Na 6. poziomie Tancerz Cieni otrzymuje Chód Cienia. Raz dziennie zyskuje 50% premii do szybkości poruszania się na 1 turę na poziom klasy. Efekt jest magiczny i można go rozproszyć.
+
+Tę samą zdolność ma [Widmowy Wędrowiec](<../02-Nowe Klasy/10-WidmowyWedrowiec.md>). Poziomy obu klas sumują się przy liczeniu czasu trwania.

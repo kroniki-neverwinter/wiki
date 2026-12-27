@@ -67,7 +67,7 @@ Widmowy Wędrowiec staje się częściowo eteryczny i zyskuje ukrycie na 1 turę
 
 **Poziom 5: Chód Cienia**
 
-Raz dziennie Widmowy Wędrowiec zyskuje 50% premii do szybkości poruszania się na 1 turę na poziom klasy. Poziomy Tancerza Cieni wydłużają czas trwania tak samo jak poziomy Widmowego Wędrowca. Efekt jest magiczny i można go rozproszyć.
+Raz dziennie Widmowy Wędrowiec zyskuje 50% premii do szybkości poruszania się na 1 turę na poziom klasy. Poziomy Tancerza Cieni, który ma tę samą zdolność od 6. poziomu, wydłużają czas trwania tak samo jak poziomy Widmowego Wędrowca. Efekt jest magiczny i można go rozproszyć.
 
 **Poziom 8: Talent (Skradanie się)**
 
