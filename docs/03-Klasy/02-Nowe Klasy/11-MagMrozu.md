@@ -24,7 +24,7 @@ Magami Mrozu zostają czarodzieje i czarownicy, rzadziej bardowie.
 **Umiejętności:** Wiedza Tajemna 8\
 **Atuty:** [Mroźna Magia](../../04-Atuty/02-Nowe%20Atuty/index.md)\
 **Rzucanie zaklęć mistycznych 3 kręgu**\
-**Sugestia fabularna:** postać powinna wcześniej przetrwać burzę śnieżną, bez ognia i ochronnych czarów. Gra tego nie sprawdza i nie jest potrzebna zgoda Mistrza Gry.
+**Wymaganie fabularne:** postać powinna wcześniej przetrwać burzę śnieżną, bez ognia i ochronnych czarów.
 
 Klasy nie można łączyć z Bladym Mistrzem ani z Uczniem Smoka. Wyjątkiem jest Uczeń Białego Smoka.
 
