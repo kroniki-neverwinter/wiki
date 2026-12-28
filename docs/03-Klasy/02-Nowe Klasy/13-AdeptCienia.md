@@ -77,4 +77,4 @@ Od 8. poziomu klasy Cienista Osłona daje też odporność na czary równą 20 +
 
 **Poziom 10: Cienisty Sobowtór**
 
-Raz dziennie Adept Cienia wzywa swój cień, który przybiera jego wygląd i ma tyle punktów życia co on. Sobowtór walczy pazurami z cienia przez 1 rundę na poziom czarującego. Nie rzuca czarów i nie ma ekwipunku postaci. Zajmuje miejsce przywołańca.
+Raz dziennie Adept Cienia wzywa swój cień, który przybiera jego wygląd i walczy u jego boku przez 1 rundę na poziom klasy. Sobowtór jest niezniszczalny. Atakuje pazurami z cienia: ma +10 do ataku, a pazury dostają premię z ulepszenia równą modyfikatorowi cechy czarującej (od +5 do +20). Nie rzuca czarów i nie ma ekwipunku postaci. Zajmuje miejsce przywołańca.
