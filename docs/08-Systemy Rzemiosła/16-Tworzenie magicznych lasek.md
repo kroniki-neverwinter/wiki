@@ -6,7 +6,7 @@ title: 'Tworzenie magicznych lasek'
 
 Magiczna laska to dystansowa broń czarodziejów, czarowników i szamanów. Strzela promieniem raz na rundę i zużywa przy tym ładunek. Bard może jej używać tylko dzięki Używaniu Magicznych Urządzeń, a jego poziom liczy się wtedy w połowie.
 
-Laski tworzy się przy stole twórcy lasek. **Zwykła praca zawsze się udaje**, a od Kunsztu zależy jakość laski.
+Laski mogą tworzyć tylko postacie z atutem **Tworzenie Różdżek**. Robi się je przy stole twórcy lasek. **Zwykła praca zawsze się udaje**, a od Kunsztu zależy jakość laski.
 
 Rzemiosło jest **czasochłonne**: laska powstaje od 60 do 90 minut czasu realnego i nie trzeba być w tym czasie zalogowanym. Postać może wykonywać tylko jeden czasochłonny przedmiot naraz.
 
