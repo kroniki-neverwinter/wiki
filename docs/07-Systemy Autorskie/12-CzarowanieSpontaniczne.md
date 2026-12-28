@@ -11,6 +11,8 @@ System ignoruje graczy, którzy nie posiadają kombinacji Barda lub Czarownika z
 
 **WAŻNE**: W przypadku, jeśli postać jest zarówno Czarownikiem i Bardem, system bierze pod uwagę tę klasę, która była wzięta jako pierwsza.
 
+System obsługuje też Szamana, ale tylko w połączeniu z [Władcą Szlamu](../03-Klasy/02-Nowe%20Klasy/12-WladcaSzlamu.md). Szaman wybiera czary ze swojej listy, a dostępne kręgi zależą od Mądrości. Jeśli taka postać jest też Czarownikiem albo Bardem, okno dotyczy tylko klasy mistycznej.
+
 ## Jak to działa?
 
 W momencie rozdania mistycznej klasy prestiżowej system sprawdza, czy postać posiada Czarownika lub Barda. Analogicznie, jeśli rozda poziom Czarownika lub Barda system sprawdzi, czy posiada mistyczną klasę prestiżową. Jeśli odnajdzie taką kombinację, otwiera się okno wyboru zaklęć. 
@@ -24,7 +26,7 @@ W przypadku utraty połączenia/crashu serwera poziom zostanie cofnięty i oddan
 
 > _Czy mogę zrobić Szamana/Czarownika/Teurga? Czy wtedy Szaman również będzie dostawał odpowiednie kręgi i zaklęcia?_
 
-Szaman połączony z Teurgiem nie jest fabularnie spójny i może się spotkać z zażądaniem przez MG *solidnego* uzasadnienia, ale szanuję próbę powerbuildowania. System dotyczy tylko klas mistycznych. Jeżeli dodamy w przyszłości jeszcze jakieś klasy prestiżowe z progresją magii objawień (orpócz DPH), możliwe, że system zostanie poszerzony.
+Szaman połączony z Teurgiem nie jest fabularnie spójny i może się spotkać z zażądaniem przez MG *solidnego* uzasadnienia, ale szanuję próbę powerbuildowania. System nie obsługuje Szamana z Teurgiem. Jedyną klasą prestiżową, z którą Szaman wybiera nowe zaklęcia, jest Władca Szlamu.
 
 > _Rozdałem poziom w klasie prestiżowej, ale ilość znanych zaklęć nie zwiększyła się?_
 
