@@ -19,8 +19,8 @@ Kliknij **Przerwij sesję**, aby wrócić do żyły później. Zamknięcie okna,
 
 | Żyła | Wymagany poziom | Wymagany kilof | ST wydobycia | Ostatni poziom z punktami |
 |------|-----------------|----------------|--------------|----------------------------|
-| Żelazo | 0 | Dowolny | 9 | 5 |
-| Miedź | 3 | Dowolny | 12 | 8 |
+| Żelazo | 0 | Dowolny | 12 | 5 |
+| Miedź | 3 | Dowolny | 14 | 8 |
 | Srebro | 6 | Dowolny | 16 | 11 |
 | Złoto | 9 | Dowolny | 19 | 14 |
 | Zimne żelazo | 12 | Dowolny | 23 | 17 |
