@@ -19,11 +19,11 @@ Kliknij **Przerwij sesję**, aby wrócić do drzewa później. Zamknięcie okna,
 
 | Drzewo | Wymagany poziom | Wymagany toporek | ST ścinki | Ostatni poziom z punktami |
 |--------|-----------------|------------------|-----------|----------------------------|
-| Jesion | 0 | Dowolny | 9 | 5 |
-| Cis | 4 | Dowolny | 13 | 9 |
-| Dąb | 8 | Dowolny | 17 | 13 |
-| Orzech | 12 | Dowolny | 21 | 17 |
-| Żelazodrzewo | 16 | Adamantowy lub mithrilowy | 30 | 19 |
+| Jesion | 0 | Dowolny | 12 | 5 |
+| Cis | 4 | Dowolny | 15 | 9 |
+| Dąb | 8 | Dowolny | 20 | 13 |
+| Orzech | 12 | Dowolny | 24 | 17 |
+| Żelazodrzewo | 16 | Adamantowy lub mithrilowy | 32 | 19 |
 
 ### Techniki ścinki
 
