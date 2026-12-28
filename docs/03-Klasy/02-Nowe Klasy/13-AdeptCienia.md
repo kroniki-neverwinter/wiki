@@ -56,7 +56,7 @@ Postać dostaje +2 do rzutów obronnych przeciw czarom nekromancji (3. poziom), 
 
 **Poziom 4: Cienista Osłona**
 
-Adept Cienia otacza się tarczą z cienia. Przez 1 rundę na poziom klasy ma +4 premii do KP z tarczy (jak czar Tarcza, z którym się nie sumuje), 20% ukrycia i jest niewrażliwy na magiczne pociski. Zdolności można użyć 2 razy dziennie. Efekt jest magiczny i można go rozproszyć.
+Adept Cienia otacza się tarczą z cienia. Przez 1 turę na poziom klasy ma +4 premii do KP z tarczy (jak czar Tarcza, z którym się nie sumuje) i 20% ukrycia, jest niewrażliwy na magiczne pociski i pochłania pierwsze 5 punktów każdych obrażeń magicznych. Zdolności można użyć 2 razy dziennie. Efekt jest magiczny i można go rozproszyć.
 
 **Poziom 5: Większa Magiczna Penetracja**
 
