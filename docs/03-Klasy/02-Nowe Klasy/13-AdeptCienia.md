@@ -23,8 +23,7 @@ Adeptami Cienia zostają czarodzieje i czarownicy, rzadziej bardowie.
 **Charakter:** każdy oprócz dobrego\
 **Umiejętności:** Wiedza Tajemna 8, Czaroznawstwo 8\
 **Atuty:** [Magia Cienistego Splotu](../../04-Atuty/02-Nowe%20Atuty/index.md) i dowolny atut metamagii\
-**Rzucanie zaklęć mistycznych 3 kręgu**\
-**Specjalne:** zgoda Mistrza Gry.
+**Rzucanie zaklęć mistycznych 3 kręgu**
 
 Magiczna Penetracja, Większa Magiczna Penetracja i Mistyczna Obrona to zwykłe atuty z gry. Kto wybrał je wcześniej, nie dostaje w zamian nic innego.
 
@@ -77,4 +76,4 @@ Od 8. poziomu klasy Cienista Osłona daje też odporność na czary równą 20 +
 
 **Poziom 10: Cienisty Sobowtór**
 
-Raz dziennie Adept Cienia wzywa swój cień, który przybiera jego wygląd i walczy u jego boku przez 1 rundę na poziom klasy. Sobowtór jest niezniszczalny. Atakuje pazurami z cienia: ma +10 do ataku, a pazury dostają premię z ulepszenia równą modyfikatorowi cechy czarującej (od +5 do +20). Nie rzuca czarów i nie ma ekwipunku postaci. Zajmuje miejsce przywołańca.
+Raz dziennie Adept Cienia wzywa swój cień, który przybiera jego wygląd i odwraca uwagę wrogów przez 1 rundę na poziom klasy. Sobowtór jest niezniszczalny, ale nie atakuje i nie rzuca czarów. Zajmuje miejsce przywołańca.
