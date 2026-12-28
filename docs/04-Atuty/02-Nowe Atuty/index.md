@@ -29,3 +29,12 @@ title: 'Nowe Atuty'
 >_Shar zazdrośnie strzeże swoich sekretów, a ci, którzy próbują igrać z Cienistym Splotem bez jej błogosławieństwa, stają się celem agentów jej kościoła, dbających o to, by Cienisty Splot pozostał tajemnicą. Zaś ci, którzy posługują się nim jawnie, nie starając się za wszelką cenę ukryć źródła swojej magii, muszą liczyć się z tym, że wiele z obecnych w regionie sił, zarówno "dobrych" jak i "złych" uzna go za zagrożenie, które wymaga natychmiastowej eliminacji [**ryzyko śmierci fabularnej postaci**]._
 
 ![image](https://github.com/user-attachments/assets/89452383-2225-469c-b82e-4911c4132c92)
+
+## Mroźna Magia
+**Rodzaj atutu**: Ogólny\
+**Wymagania**:
+- Umiejętność rzucania zaklęć mistycznych 1. poziomu
+- Kondycja 13
+
+**Opis**: Kości obrażeń czarów zimna są liczone tak, jakby postać miała o 1 poziom czarującego więcej, a w mroźnej lokacji o 2 poziomy więcej. O tyle samo rośnie największa liczba kości czaru. Mroźna lokacja to taka, w której pada śnieg, albo daleka północ. Atut działa na Lodowy Sztylet, Lodową Nawałnicę, Stożek Zimna, Lodową Kulę i Polarny Promień. Promień Lodu zadaje stałe obrażenia, więc nic nie zyskuje.\
+**Użycie**: Automatyczne.

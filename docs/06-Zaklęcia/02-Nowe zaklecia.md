@@ -26,8 +26,12 @@ title: 'Nowe zaklęcia'
 - **Szkodliwa Polimorfia:** zmienia przeciwnika w żabę
 
 ### Poziom VI
+- **Lodowa Kula:** 1k6 obrażeń od zimna na poziom czarującego (maks. 15k6) w promieniu 3 metrów; Refleks zmniejsza obrażenia o połowę
+
 ### Poziom VII
 ### Poziom VIII
+- **Polarny Promień:** 1k6 obrażeń od zimna na poziom czarującego (maks. 25k6) po udanym dystansowym ataku dotykowym
+
 ### Poziom IX
 ### Czary PnP
 - **Czary PnP (Pen & Paper)** to specjalne zaklęcia, służące głównie do odgrywania.
