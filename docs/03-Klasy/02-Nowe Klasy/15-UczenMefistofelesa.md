@@ -56,7 +56,7 @@ Postać pochłania pierwsze 10 punktów każdych obrażeń od ognia, a od 6. poz
 
 **Poziom 3: Piekielny Podmuch**
 
-Postać ciska kulą piekielnego ognia na odległość do 20 metrów. Udany dystansowy atak dotykowy zadaje 4k6 obrażeń, na 5. poziomie klasy 5k6, na 7. 6k6, a na 9. 7k6. Obrażenia są typu Ogień Piekielny. Trafienie krytyczne podwaja obrażenia. Zdolność nie ma limitu użyć.
+Postać razi wroga strumieniem piekielnego ognia na odległość do 20 metrów. Udany dystansowy atak dotykowy zadaje 4k6 obrażeń, na 5. poziomie klasy 5k6, na 7. 6k6, a na 9. 7k6. Obrażenia są typu Ogień Piekielny. Trafienie krytyczne podwaja obrażenia. Zdolność nie ma limitu użyć.
 
 **Poziom 4: Piekielne Ostrze**
 
