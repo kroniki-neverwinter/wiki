@@ -44,7 +44,7 @@ Na 1., 3., 5., 7. i 9. poziomie klasy Charyzma postaci rośnie na stałe o 1, ra
 
 **Poziom 2: Serce Namiętności**
 
-Postać dostaje +2 do Aktorstwa, Blefu, Dyplomacji, Zastraszania i Empatii ze zwierzętami.
+Postać dostaje +2 do Aktorstwa, Blefu, Dyplomacji i Zastraszania.
 
 **Poziom 4: Pocałunek Zachwytu**
 
