@@ -9,8 +9,6 @@ Miłość potrafi zatrzymać wojnę, a jedno spojrzenie rzucić na kolana króla
 
 Najliczniejsi służą Sune, Pani Ognistowłosej, ale tą samą drogą idą kapłani Sharess, Lliiry, Hanali Celanil, Eilistraee i Sharindlar. Łączą zakochanych, godzą zwaśnionych i pocieszają odrzuconych. Kto jednak weźmie ich łagodność za słabość, szybko przekona się, jak trudno oprzeć się ich głosowi. Z czasem moc bóstwa odmienia ich samych i stają się bliżsi baśniowym istotom niż śmiertelnikom.
 
-Opiekunami od Serca zostają wyłącznie kapłani, którzy wybrali domeny Urok i Pożądanie.
-
 
 **Maksymalna ilość poziomów:** 10.\
 **Kość Wytrzymałości:** k4.\
@@ -26,9 +24,6 @@ Opiekunami od Serca zostają wyłącznie kapłani, którzy wybrali domeny Urok i
 **Atuty:** Unik, Talent Magiczny (Zaklinanie)\
 **Rzucanie zaklęć objawień 3 kręgu:** kapłan 5. poziomu, Mądrość co najmniej 13
 
-Obie domeny i chaotycznych dobrych kapłanów mają Sune, Sharess, Lliira, Hanali Celanil, Eilistraee i Sharindlar.
-
-Większy Talent Magiczny (Zaklinanie), Magiczna Penetracja, Większa Magiczna Penetracja i Wyczulony wzrok to zwykłe atuty z gry. Kto wybrał je wcześniej, nie dostaje w zamian nic innego.
 
 ### Umiejętności
 Blef\
