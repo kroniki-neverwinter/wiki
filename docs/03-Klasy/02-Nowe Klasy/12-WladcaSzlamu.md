@@ -78,7 +78,7 @@ Dłoń Władcy Szlamu uwalnia zarodniki żółtej pleśni. Trafiony atakiem doty
 
 **Poziom 8: Fala Szlamu**
 
-Raz dziennie Władca Szlamu zalewa żrącym szlamem obszar o promieniu 4,5 metra. Wrogowie, którym nie uda się rzut na Refleks (ST 10 + poziom klasy + modyfikator cechy czarującej), tracą 1k6 punktów Kondycji na 5 rund i przez 5 rund otrzymują co rundę 2k6 obrażeń od kwasu. Odporność na czary nie chroni przed tą zdolnością.
+Raz dziennie Władca Szlamu wyrzuca przed siebie falę żrącego szlamu w stożku długości 11 metrów. Wrogowie, którym nie uda się rzut na Refleks (ST 10 + poziom klasy + modyfikator cechy czarującej), tracą 1k6 punktów Kondycji na 5 rund i przez 5 rund otrzymują co rundę 2k6 obrażeń od kwasu. Odporność na czary nie chroni przed tą zdolnością.
 
 **Poziom 10: Jedność ze Szlamem**
 
