@@ -26,15 +26,14 @@ Najliczniejsi służą Sune, Pani Ognistowłosej, ale tą samą drogą idą kap�
 
 
 ### Umiejętności
+Aktorstwo\
 Blef\
 Czaroznawstwo\
 Dyplomacja\
-Empatia ze zwierzętami\
 Koncentracja\
 Leczenie\
 Wiedza (Religia)\
-Wyczucie pobudek\
-Występy
+Wyczucie pobudek
 
 
 ### Zdolności klasowe
@@ -45,7 +44,7 @@ Na 1., 3., 5., 7. i 9. poziomie klasy Charyzma postaci rośnie na stałe o 1, ra
 
 **Poziom 2: Serce Namiętności**
 
-Postać dostaje +2 do Blefu, Dyplomacji, Występów, Zastraszania i Empatii ze zwierzętami.
+Postać dostaje +2 do Aktorstwa, Blefu, Dyplomacji, Zastraszania i Empatii ze zwierzętami.
 
 **Poziom 4: Pocałunek Zachwytu**
 
