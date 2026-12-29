@@ -64,7 +64,7 @@ Broń w głównej ręce postaci, a gdy ręka jest pusta, założone rękawice, p
 
 **Poziom 5 i 9: Przywołanie Hamatuli**
 
-Raz dziennie postać wzywa z Piekieł hamatulę, kolczastego diabła, który walczy po jej stronie przez 1 godzinę na poziom klasy. Hamatula zajmuje miejsce innego przywołanego stworzenia. Od 9. poziomu klasy na wezwanie odpowiada silniejsza hamatula.
+Raz dziennie postać wzywa z Piekieł hamatulę, kolczastego diabła, który walczy po jej stronie przez 1 godzinę na poziom klasy. Hamatula zajmuje miejsce innego przywołanego stworzenia. Ciska w pobliskich wrogów kolcami, a każdy, kto trafi ją w zwarciu, otrzymuje 1k8 obrażeń kłutych + modyfikator Siły hamatuli. Od 9. poziomu klasy na wezwanie odpowiada silniejsza hamatula.
 
 **Poziom 6: Piekielny Wybuch**
 
