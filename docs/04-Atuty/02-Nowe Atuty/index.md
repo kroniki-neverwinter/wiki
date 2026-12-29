@@ -38,3 +38,19 @@ title: 'Nowe Atuty'
 
 **Opis**: Kości obrażeń czarów zimna są liczone tak, jakby postać miała o 1 poziom czarującego więcej, a w mroźnej lokacji o 2 poziomy więcej. O tyle samo rośnie największa liczba kości czaru. Mroźna lokacja to taka, w której pada śnieg, albo daleka północ. Atut działa na Lodowy Sztylet, Lodową Nawałnicę, Stożek Zimna, Lodową Kulę i Polarny Promień. Promień Lodu zadaje stałe obrażenia, więc nic nie zyskuje.\
 **Użycie**: Automatyczne.
+
+## Uczeń Ciemności
+**Rodzaj atutu**: Ogólny\
+**Wymagania**:
+- Zły charakter
+
+**Opis**: Postać oddała się jednemu czarciemu patronowi i może prosić go o wsparcie. Raz dziennie na 10 rund dostaje +2 do ataku, umiejętności i rzutów obronnych. Efekt jest nadnaturalny i nie można go rozproszyć. Patrona gracz wybiera fabularnie. Uczeń Mefistofelesa musi służyć Mefistofelesowi.\
+**Użycie**: Po wybraniu.
+
+## Znamię Zła
+**Rodzaj atutu**: Ogólny\
+**Wymagania**:
+- Zły charakter
+
+**Opis**: Czart naznaczył ciało postaci swoim symbolem. Postać dostaje +2 do Zastraszania i Blefu. Znamię jest widoczne na skórze i zdradza sługę czartów. W Neverwinter to dowód w sprawie o Wiarę Plugawą.\
+**Użycie**: Automatyczne.
