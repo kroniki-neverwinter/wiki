@@ -77,6 +77,7 @@ Należy jednak pamiętać, że:
 | Wielkie tworzenie	                 | V | - | - | - | - | - |
 | Wykrycie magii	                   | 0 | 0 | 0 | 0 | - | - |
 | Wykrycie myśli	                   | II | - | - | - | - | - |
+| Wykrycie nieumarłych               | I | - | I | - | - | I |
 | Wykrycie podsłuchu	               | IV | - | - | - | - | - |
 | Wykrycie sekretnego przejścia	     | I | - | - | - | - | - |
 | Wykrycie trucizny	                 | 0 | - | 0 | 0 | I | I |
