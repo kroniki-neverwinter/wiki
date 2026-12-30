@@ -60,5 +60,5 @@ title: 'Nowe Atuty'
 **Wymagania**:
 - Szał Barbarzyńcy
 
-**Opis**: Gdy postać wpada w Szał Barbarzyńcy, najbliższy wróg w promieniu 10 metrów wykonuje rzut na Wolę (ST 10 + połowa poziomu postaci + modyfikator Charyzmy). Po nieudanym ma -2 do ataku, rzutów obronnych i umiejętności do końca szału. Istoty niewrażliwe na strach są bezpieczne. Atut jest wymagany do klasy [Rozszalały Berserker](../../03-Klasy/02-Nowe%20Klasy/18-RozszalalyBerserker.md).\
+**Opis**: Gdy postać wpada w Szał Barbarzyńcy, najbliższy wróg w promieniu 10 metrów musi wykonać rzut obronny na Wolę (ST 10 + połowa poziomu postaci + modyfikator Charyzmy). Jeśli rzut się nie uda, wróg ma -2 do ataku, rzutów obronnych i umiejętności do końca szału. Atut nie działa na istoty niewrażliwe na strach. Atut jest wymagany do klasy [Rozszalały Berserker](../../03-Klasy/02-Nowe%20Klasy/18-RozszalalyBerserker.md).\
 **Użycie**: Automatyczne.
