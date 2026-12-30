@@ -5,6 +5,8 @@ sidebar_label: 'Uczeń Mefistofelesa'
 
 # Uczeń Mefistofelesa
 
+![Uczeń Mefistofelesa – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/uczen-mefistofelesa.png)
+
 ### (KLASA PRESTIŻOWA)
 Mefistofeles, Pan Cani, zgłębił naturę ognia tak dokładnie, że stworzył własny: płomień, przed którym nie chroni ani smocza łuska, ani magia. Dzieli się nim z tymi śmiertelnikami, którzy oddadzą mu wszystko, co mają. Jego uczniowie noszą ten ogień w dłoniach, w ostrzach, a w końcu we własnej krwi.
 

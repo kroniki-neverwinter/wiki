@@ -4,6 +4,8 @@ sidebar_label: 'Opiekun od Serca'
 
 # Opiekun od Serca
 
+![Opiekun od Serca – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/opiekun-od-serca.png)
+
 ### (KLASA PRESTIŻOWA)
 Miłość potrafi zatrzymać wojnę, a jedno spojrzenie rzucić na kolana króla. Opiekunowie od Serca wiedzą o tym najlepiej. To kapłani, którzy w pięknie i namiętności widzą najczystszy z darów bogów i strzegą go przed tymi, którzy chcieliby go kupić, wymusić albo zdeptać.
 

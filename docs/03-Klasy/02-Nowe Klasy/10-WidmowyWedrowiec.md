@@ -4,6 +4,8 @@ sidebar_label: 'Widmowy Wędrowiec'
 
 # Widmowy Wędrowiec
 
+![Widmowy Wędrowiec – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/widmowy-wedrowiec.png)
+
 ### (KLASA PRESTIŻOWA)
 
 Do miasta przybywa tajemnicza postać, niezauważona i niezapowiedziana. Kroczy błotnistymi uliczkami, a jej jedynym towarzyszem jest cisza. Nikt wcześniej jej nie widział, ale wszyscy czują, że od tej chwili ich życie nie będzie już takie samo.
