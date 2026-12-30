@@ -54,3 +54,11 @@ title: 'Nowe Atuty'
 
 **Opis**: Czart naznaczył ciało postaci swoim symbolem. Postać dostaje +2 do Zastraszania i Blefu. Znamię jest widoczne na skórze i zdradza sługę czartów. W Neverwinter to dowód w sprawie o Wiarę Plugawą.\
 **Użycie**: Automatyczne.
+
+## Zastraszający Szał
+**Rodzaj atutu**: Ogólny\
+**Wymagania**:
+- Szał Barbarzyńcy
+
+**Opis**: Gdy postać wpada w Szał Barbarzyńcy, najbliższy wróg w promieniu 10 metrów musi wykonać rzut obronny na Wolę (ST 10 + połowa poziomu postaci + modyfikator Charyzmy). Jeśli rzut się nie uda, wróg ma -2 do ataku, rzutów obronnych i umiejętności do końca szału. Atut nie działa na istoty niewrażliwe na strach. Atut jest wymagany do klasy [Rozszalały Berserker](../../03-Klasy/02-Nowe%20Klasy/18-RozszalalyBerserker.md).\
+**Użycie**: Automatyczne.
