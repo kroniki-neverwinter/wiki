@@ -4,7 +4,7 @@ sidebar_label: 'Szaman'
 
 # Szaman
 
-![Szaman](../../../static/img/wiki/wiki-klasy/szaman.png)
+![](../../../static/img/wiki/wiki-klasy/szaman.png)
 
 ### (KLASA PODSTAWOWA)
 Mistrz świata duchów, szaman duchowy, wyznaje inną boską tradycję niż tradycja kapłana czy druida. Ich świat jest pełen potężnych, żywych duchów, niektórych pomocnych i innych złośliwych. Targując się z tymi duchami, duchowy szaman zyskuje władzę nad światem natury i potężną boską magię, za pomocą której może pomóc swoim towarzyszom lub uderzyć wrogów. Do stworzeń uważanych za duchy zaliczają się istoty magiczne, żywiołaki i bezcielesni nieumarli, tacy jak upiory i cienie.

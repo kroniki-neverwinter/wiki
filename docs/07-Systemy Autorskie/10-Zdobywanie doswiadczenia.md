@@ -74,7 +74,7 @@ Punkty do statusu gracza nie są naliczane wstecz, na podstawie punktów SAM zdo
 
 :::
 
-![book](../../static/img/wiki/wiki-systemy/player_status.png)
+![](../../static/img/wiki/wiki-systemy/player_status.png)
 
 ## Storytelling bonus
 Mistrzowie Gry mają możliwość obdarowania graczy dodatkowym doświadczeniem za rozwijanie swoich wątków poza grą. Taki bonus może być wydany za przesyłanie kontynuacji wątków fabularnych poprzez [Storytelling](https://wiki.nwn.net.pl/docs/Systemy%20Autorskie/StorytellingMilestone#komenda-na-discord-storytelling) bądź za pisanie pamiętanika czy historii postaci na [publiczym kanale Discord](https://discord.com/channels/752493729289601025/1287497301144633396).

@@ -26,11 +26,11 @@ sidebar_label: 'Czarny Strażnik'
 
 Na **5 poziomie** Czarny Strażnik zyskuje umiejętność przywołania Czarciego Sługi, którego siła następnie rośnie na **9 poziomie**. Do wyboru są dwie opcje: Sukkub (Chaotycznie Zły demon) i Erynia (Praworządnie Zły diabeł). Istnieje także możliwość nadania przezwiska dla Czarciego Sługi (ustawienie wyświetlanego imienia).
 
-![czarny strażnik dialog](../../../static/img/wiki/wiki-klasy/cs-przywolaniec.png)
+![](../../../static/img/wiki/wiki-klasy/cs-przywolaniec.png)
 
 Dodatkową korzyścią z posiadania Czarciego Sługi jest dostęp do specjalnych opcji dialogowych, które pozwalają na otrzymanie zaklęć ochronnych, naukę języka Otchłannego/Piekielnego czy nawet całkowitą zmianę wyglądu towarzysza.
 
-![czarny strażnik przywołaniec](../../../static/img/wiki/wiki-klasy/cs-przywolaniec-2.png)
+![](../../../static/img/wiki/wiki-klasy/cs-przywolaniec-2.png)
 
 _**Uwaga!** Czar "Epicki Czarci Sługa" obecnie nie ma efektu. W dalszym terminie planowane jest wprowadzenie przywołania potężnego pozasferowca._
 

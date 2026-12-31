@@ -5,7 +5,7 @@ sidebar_label: 'Władca Szlamu'
 
 # Władca Szlamu
 
-![Władca Szlamu – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/wladca-szlamu.png)
+![](../../../static/img/wiki/wiki-klasy/wladca-szlamu.png)
 
 ### (KLASA PRESTIŻOWA)
 Szlamy, śluzy i pleśnie budzą w większości istot odrazę. Władca Szlamu widzi w nich najprostszą i najdoskonalszą postać życia: taką, która nie zna strachu, nie potrzebuje kształtu i przetrwa wszystko. Hoduje je w jaskiniach i kanałach, bada, a w końcu wpuszcza do własnego ciała.

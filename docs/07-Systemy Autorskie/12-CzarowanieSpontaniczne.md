@@ -20,7 +20,7 @@ W momencie rozdania mistycznej klasy prestiżowej system sprawdza, czy postać p
 Gdy zaklęcia zostaną wybrane i gracz wciśnie OK, zostaną mu one przyznane i zapisane do bazy danych. Wciśnięcie przycisku Anuluj spowoduje cofnięcie i oddanie rozdanego poziomu.\
 W przypadku utraty połączenia/crashu serwera poziom zostanie cofnięty i oddany.
 
-![zaklęcia](../../static/img/wiki/wiki-systemy/czar_spontan.png)
+![](../../static/img/wiki/wiki-systemy/czar_spontan.png)
 
 ## Często zadawane pytania
 

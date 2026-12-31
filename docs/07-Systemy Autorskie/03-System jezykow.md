@@ -42,7 +42,7 @@ Języków można się uczyć w trakcie rozgrywki, wchodząc w interakcję z inny
 
 Książki w języku rasowym posiadają nagłówek, który identyfikuje używany język. Poniżej książka "Miasto Neverwinter" w języku elfów. Postać, która zna dany język zobaczy przetłumaczony tekst
 
-![book](../../static/img/wiki/book.png)
+![](../../static/img/wiki/book.png)
 
 ## Dodatkowe informacje
 

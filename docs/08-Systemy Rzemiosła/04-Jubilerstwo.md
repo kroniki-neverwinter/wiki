@@ -91,14 +91,14 @@ Za każde udane oszlifowanie kamienia postać otrzymuje 1/10 punktu, a za wykona
 
 ### Krok po kroku
 
-![dialog jubilerstwo](../../static/img/wiki/wiki-rzemioslo/jubiler-1.png)
+![](../../static/img/wiki/wiki-rzemioslo/jubiler-1.png)
 
-![log jubilerstwo](../../static/img/wiki/wiki-rzemioslo/jubiler-2.png)
+![](../../static/img/wiki/wiki-rzemioslo/jubiler-2.png)
 
 #### Zwiększenie jakości
 
-![dialog jubilerstwo](../../static/img/wiki/wiki-rzemioslo/jubiler-3.png)
+![](../../static/img/wiki/wiki-rzemioslo/jubiler-3.png)
 
 #### Tworzenie przedmiotów
 
-![dialog jubilerstwo](../../static/img/wiki/wiki-rzemioslo/jubiler-4.png)
+![](../../static/img/wiki/wiki-rzemioslo/jubiler-4.png)

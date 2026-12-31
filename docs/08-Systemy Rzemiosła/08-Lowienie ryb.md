@@ -34,22 +34,22 @@ Za każdy udany połów postać otrzymuje 1 punkt [cząstkowy] w rzemiośle. Osi
 
 Sprawdź, co bierze na łowisku o tej porze dnia. Ustaw czas połowu i wybierz **Zarzuć wędkę**.
 
-![Połów morski ustawiony na 8 minut i lista możliwych zdobyczy](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-przed.png)
+![](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-przed.png)
 
 #### W trakcie łowienia
 
 W dzienniku sprawdzisz wyniki ostatnich zarzutów i czas do kolejnego brania. Aby zakończyć połów wcześniej, wybierz **Zwiń wędkę**.
 
-![Dziennik po czterech zarzutach z trzema udanymi próbami i jedną nieudaną](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-w-trakcie.png)
+![](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-w-trakcie.png)
 
 #### Po zakończeniu połowu
 
 Podsumowanie pokazuje liczbę udanych zarzutów, zdobyte punkty i złowione okazy. Wybierz **Kontynuuj**, aby ponownie zarzucić wędkę, lub **Zwiń wędkę**, aby zakończyć łowienie.
 
-![Podsumowanie połowu morskiego z sześcioma udanymi zarzutami i sześcioma zdobytymi punktami](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-po.png)
+![](../../static/img/wiki/wiki-rzemioslo/lowienie-ryb-po.png)
 
 #### Komunikaty w grze i sprzedaż ryb
 
-![Komunikaty o złowieniu dorsza i awansie na kolejny poziom](../../static/img/wiki/wiki-rzemioslo/rybolostwo-3.png)
+![](../../static/img/wiki/wiki-rzemioslo/rybolostwo-3.png)
 
-![Sprzedaż dorsza, flądry i makreli u Ingrid](../../static/img/wiki/wiki-rzemioslo/rybolostwo-4.png)
+![](../../static/img/wiki/wiki-rzemioslo/rybolostwo-4.png)

@@ -15,12 +15,12 @@ Wiadomości zapisane w języku rasowym mogą być odczytane jedynie przez postac
 
 ### Krok po kroku
 
-![dialog1](../../static/img/wiki/wiki-systemy/notatki-1.png)
+![](../../static/img/wiki/wiki-systemy/notatki-1.png)
 
-![dialog2](../../static/img/wiki/wiki-systemy/notatki-2.png)
+![](../../static/img/wiki/wiki-systemy/notatki-2.png)
 
-![dialog3](../../static/img/wiki/wiki-systemy/notatki-3.png)
+![](../../static/img/wiki/wiki-systemy/notatki-3.png)
 
 **Książka w języku rasowym - widok postaci, która nie zna wymaganego języka**
 
-![dialog4](../../static/img/wiki/wiki-systemy/notatki-4.png)
+![](../../static/img/wiki/wiki-systemy/notatki-4.png)

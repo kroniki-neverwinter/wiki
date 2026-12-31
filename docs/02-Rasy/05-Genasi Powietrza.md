@@ -5,7 +5,7 @@ sidebar_label: 'Genasi Powietrza'
 
 # Genasi Powietrza
 
-![genasi powietrza](../../static/img/wiki/wiki-rasy/genasi-powietrza.png)
+![](../../static/img/wiki/wiki-rasy/genasi-powietrza.png)
 
 ### Rasa podstawowa
 Genasi powietrza nie wymaga autoryzacji, oznacza to, że można założyć taką postać i natychmiast dołączyć do gry (nawet bez wysyłania karty postaci).

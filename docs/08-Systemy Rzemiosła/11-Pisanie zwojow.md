@@ -25,12 +25,12 @@ Czyste zwoje można zakupić w Neverwinter, w **Skrytowieży** oraz w większoś
 ### Krok po kroku
 **1.**
 
-![dialog pisanie zwojów](../../static/img/wiki/wiki-rzemioslo/pisanie-zwojow-1.png)
+![](../../static/img/wiki/wiki-rzemioslo/pisanie-zwojow-1.png)
 
 **2.**
 
-![dialog pisanie zwojów](../../static/img/wiki/wiki-rzemioslo/pisanie-zwojow-2.png)
+![](../../static/img/wiki/wiki-rzemioslo/pisanie-zwojow-2.png)
 
 **3.**
 
-![dialog pisanie zwojów](../../static/img/wiki/wiki-rzemioslo/pisanie-zwojow-3.png)
+![](../../static/img/wiki/wiki-rzemioslo/pisanie-zwojow-3.png)

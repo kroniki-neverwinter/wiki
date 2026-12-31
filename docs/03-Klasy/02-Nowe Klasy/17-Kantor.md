@@ -5,7 +5,7 @@ sidebar_label: 'Kantor'
 
 # Kantor
 
-![Kantor – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/kantor.png)
+![](../../../static/img/wiki/wiki-klasy/kantor.png)
 
 ### (KLASA PODSTAWOWA)
 Niektórzy bardowie śpiewają dla złota, inni dla sławy. Kantor śpiewa dla swojego bóstwa. Prowadzi hymny w świątyniach, niesie pieśń wiernych na pole bitwy i do karczm, w których nikt nie widział kapłana od lat. Jego magia nie pochodzi ze studiów, tylko z łaski patrona, a każda pieśń jest modlitwą.

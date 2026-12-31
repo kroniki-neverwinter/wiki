@@ -4,7 +4,7 @@ sidebar_label: 'Rycerz'
 
 # Rycerz
 
-![Rycerz](../../../static/img/wiki/wiki-klasy/rycerz.png)
+![](../../../static/img/wiki/wiki-klasy/rycerz.png)
 
 ## (KLASA PODSTAWOWA)
 > Rycerz to wojownik ukształtowany przez etos rycerski: honor, dyscyplinę, lojalność i wagę danego słowa. Dla rycerza liczy się nie tylko wynik, ale też sposób, w jaki do niego doszło. W praktyce oznacza to przywiązanie do formy, opanowanie w działaniu i przekonanie, że reputacja jest czymś, co buduje się latami, a traci w jednej chwili. Rycerze często noszą barwy, znaki i symbole, bo ich tożsamość jest powiązana z rodem, zakonem, panem feudalnym albo sprawą, której służą.

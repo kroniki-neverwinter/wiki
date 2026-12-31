@@ -5,7 +5,7 @@ sidebar_label: 'Duchowy Przewodnik Harfiarzy'
 
 # Duchowy Przewodnik Harfiarzy
 
-![duchowy przewodnik harfiarzy](../../../static/img/wiki/wiki-klasy/harfiarz.png)
+![](../../../static/img/wiki/wiki-klasy/harfiarz.png)
 
 ### (KLASA PRESTIŻOWA)
 Prawie każdy Harfiarz dostrzega znaczenie bóstw, które zainspirowały powstanie Harfiarzy. Niektórzy jednak wybierają bliższy związek z tymi bóstwami, które zjednoczyły się w Dolinie Tańca.

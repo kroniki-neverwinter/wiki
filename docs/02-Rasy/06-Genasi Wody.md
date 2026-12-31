@@ -5,7 +5,7 @@ sidebar_label: 'Genasi Wody'
 
 # Genasi Wody
 
-![genasi wody](../../static/img/wiki/wiki-rasy/genasi-wody.png)
+![](../../static/img/wiki/wiki-rasy/genasi-wody.png)
 
 ### Rasa podstawowa
 Genasi wody nie wymaga autoryzacji, oznacza to, że można założyć taką postać i natychmiast dołączyć do gry (nawet bez wysyłania karty postaci).

@@ -15,7 +15,7 @@ Poniżej znajdują się ogólne informacje, a lista konkretów jest dostępna na
 
 Wciąż pracujemy nad wyeliminowaniem wszystkich błędów na Manekinie i w Lustrze.\
 Głównym mankamentem są obecnie nieprawidłowo wyświetlone ikonki kolorów. Kolory nakładają się prawidłowo, jako pomoc można użyć poniższego screenshota by zobaczyć właściwą ikonę kolorów (kolory są w poprawnych miejscach w NUI):\
-![kolory_postac_ubior](../../static/img/wiki/kolory_postac_ubior.png)
+![](../../static/img/wiki/kolory_postac_ubior.png)
 
 ### 2. Dialogi i questy mechaniczne
 

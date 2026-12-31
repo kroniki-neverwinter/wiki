@@ -28,7 +28,7 @@ title: 'Nowe Atuty'
 >
 >_Shar zazdrośnie strzeże swoich sekretów, a ci, którzy próbują igrać z Cienistym Splotem bez jej błogosławieństwa, stają się celem agentów jej kościoła, dbających o to, by Cienisty Splot pozostał tajemnicą. Zaś ci, którzy posługują się nim jawnie, nie starając się za wszelką cenę ukryć źródła swojej magii, muszą liczyć się z tym, że wiele z obecnych w regionie sił, zarówno "dobrych" jak i "złych" uzna go za zagrożenie, które wymaga natychmiastowej eliminacji [**ryzyko śmierci fabularnej postaci**]._
 
-![image](https://github.com/user-attachments/assets/89452383-2225-469c-b82e-4911c4132c92)
+![](https://github.com/user-attachments/assets/89452383-2225-469c-b82e-4911c4132c92)
 
 ## Mroźna Magia
 **Rodzaj atutu**: Ogólny\
