@@ -11,7 +11,7 @@ sidebar_label: 'Skrytki bankowe'
 
 Każdy mieszkaniec i nowoprzybyły otrzymuje konto bankowe i małą skrytkę. Wystarczy udać się do oddziału banku i porozmawiać z przedstawicielem bądź użyć skrytek otwierających indywidualne sfery kieszonkowe
 
-![Bank](../../static/img/wiki/bank-deposit.png)
+![](../../static/img/wiki/bank-deposit.png)
 
 ## Jak funkcjonuje skrytka?
 

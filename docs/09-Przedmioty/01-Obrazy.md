@@ -13,5 +13,5 @@ Raz na restart serwera, system losuje 3 obrazy, które będą skupowane danego d
 
 Lista skupowanych obrazów jest wyświetlana na kanale Discord [**#kolekcjoner**](https://discord.com/channels/752493729289601025/1342127948383391784).
 
-![discord](../../static/img/wiki/wiki-obrazy/obraz-1.png)\
-![dialog](../../static/img/wiki/wiki-obrazy/obaz-2.png)
+![](../../static/img/wiki/wiki-obrazy/obraz-1.png)\
+![](../../static/img/wiki/wiki-obrazy/obaz-2.png)

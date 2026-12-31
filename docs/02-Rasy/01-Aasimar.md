@@ -5,7 +5,7 @@ sidebar_label: 'Aasimar'
 
 # Aasimar
 
-![aasimar](../../static/img/wiki/wiki-rasy/aasimar.png)
+![](../../static/img/wiki/wiki-rasy/aasimar.png)
 
 ### Rasa prestiżowa
 Aby ubiegać się o autoryzację gry rasą prestiżową, wymagany jest co najmniej [Status Gracza na poziomie Złoty](https://wiki.nwn.net.pl/docs/Systemy%20Autorskie/Zdobywanie%20doswiadczenia#status-gracza).\

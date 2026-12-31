@@ -5,7 +5,7 @@ sidebar_label: 'Szermierz'
 
 # Szermierz
 
-![szermierz](../../../static/img/wiki/wiki-klasy/szermierz.png)
+![](../../../static/img/wiki/wiki-klasy/szermierz.png)
 
 ### (KLASA PRESTIŻOWA)
 

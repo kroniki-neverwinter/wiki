@@ -2,7 +2,7 @@
 sidebar_label: 'Mistyczny Sztukmistrz'
 ---
 
-![mistyczny sztukmistrz](../../../static/img/wiki/mistyczny-sztukmistrz.png)
+![](../../../static/img/wiki/mistyczny-sztukmistrz.png)
 
 ## (KLASA PRESTIŻOWA)
 > *-- Mam!*

@@ -21,7 +21,7 @@ A to dlatego, że Alistar skupuje i odsprzedaje przedmioty od innych takich jak 
 
 Możesz wystawić **dowolny przedmiot na sprzedaż** ze swojego ekwipunku (lub stack). Wystarczy, że go przeciągniesz lub klikniesz prawym i wybierasz "Sprzedaj". Pojawi się okienko gdzie będzie można wpisać swoją cenę.
 
-![dialog market](../../static/img/wiki/dialog-market.png)
+![](../../static/img/wiki/dialog-market.png)
 
 - Minimalna cena za jaką możesz coś wystawić to **100 sztuk złota**.
 - Maksymalna cena - **1 000 000 sztuk złota**.

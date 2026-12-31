@@ -2,7 +2,7 @@
 sidebar_label: 'Mistyczny Teurg'
 ---
 
-![Mistyczny Teurg – kobieta i mężczyzna](../../../static/img/wiki/mityczny-tuareg.png)
+![](../../../static/img/wiki/mityczny-tuareg.png)
 
 ## (KLASA PRESTIŻOWA)
 

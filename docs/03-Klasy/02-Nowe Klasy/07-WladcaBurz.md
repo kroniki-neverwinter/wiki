@@ -5,7 +5,7 @@ sidebar_label: 'Władca Burz'
 
 # Władca Burz
 
-![władca burz](../../../static/img/wiki/wiki-klasy/storm-lord.png)
+![](../../../static/img/wiki/wiki-klasy/storm-lord.png)
 
 ### (KLASA PRESTIŻOWA)
 Władcy Burz są agentami Talosa, siejącymi spustoszenie i zniszczenie, gdziekolwiek się pojawią. Talos dba jedynie o to, by wywoływali burze lub dokonywali widowiskowych aktów przemocy. Władcy Burz często żyją jak zbóje, oddając się swoim osobistym pragnieniom bogactwa, jedzenia, luksusu i rozpusty, jednocześnie łaknąc chaotycznych, spektakularnych aktów przemocy. Władcą Burz zostają Druidzi lub Kapłani wyznający Talosa.

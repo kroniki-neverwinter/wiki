@@ -14,11 +14,11 @@ Po co wynajmować pokój w gospodzie, kiedy można wynająć wygodny apartament?
 Po kilknięciu na drzwi uznaczone na mapie jako "Mieszkanie na wynajem", otwiera się okno dialogowe z cennikiem. Wystarczy że postać posiada daną kwotę przy sobie. 
 Okres najmu to 1 tydzień czasu rzeczywistego, po upłynięciu tego okresu trzeba dokonać wpłaty ponownie. 
 
-![Wynajem](../../static/img/wiki/wiki-systemy/rent1.png)
+![](../../static/img/wiki/wiki-systemy/rent1.png)
 
 Gdy mieszkanie jest już opłacone, można przejść do mieszkania. Możliwe jest take odiwedzanie postaci, które należą do naszej drużyny. 
 
-![Mieszkanie](../../static/img/wiki/wiki-systemy/rent2.png)
+![](../../static/img/wiki/wiki-systemy/rent2.png)
 
 ## Często zadawane pytania
 

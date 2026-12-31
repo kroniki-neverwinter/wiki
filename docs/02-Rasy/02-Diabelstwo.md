@@ -5,7 +5,7 @@ sidebar_label: 'Diabelstwo'
 
 # Diabelstwo
 
-![diabelstwo](../../static/img/wiki/wiki-rasy/diabelstwo.png)
+![](../../static/img/wiki/wiki-rasy/diabelstwo.png)
 
 ### Rasa prestiżowa
 Aby ubiegać się o autoryzację gry rasą prestiżową, wymagany jest co najmniej [Status Gracza na poziomie Złoty](https://wiki.nwn.net.pl/docs/Systemy%20Autorskie/Zdobywanie%20doswiadczenia#status-gracza).\

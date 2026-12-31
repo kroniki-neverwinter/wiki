@@ -10,7 +10,7 @@ Maksymalna ilość miejsc na runę to 3.
 
 ## Runy
 
-![dialog](../../static/img/wiki/wiki-runy/runy-1.png)
+![](../../static/img/wiki/wiki-runy/runy-1.png)
 
 W grze występuje **12 rodzajów run**. Może z nich korzystać każda klasa, bez żadnych ograniczeń czy specjalnych wymagań. Wystarczy użyć runę na przedmiocie (oczywiście przedmiot musi posiadać wolne miejsce na runę!). To samo dotyczy odporności.
 - Moc run na przedmiocie kumuluje się, co oznacza, że sztylet, który ma 3 Runy Mrozu ma premię do obrażeń +3k4 Zimno.

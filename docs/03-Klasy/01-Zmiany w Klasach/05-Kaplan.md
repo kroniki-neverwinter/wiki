@@ -33,7 +33,7 @@ Wymienione są tam również domeny dla każdego bóstwa i klasy podstawowe, z k
 Każde bóstwo w Zapomnianych Krainach posiada własne portfolio wpływów, które koncentrują się na konkretnej, unikalnej dziedzinie. Portfolia z kolei dzielą się na obszary wpływów, z których korzystają kapłani - nazywa się je **domenami** i pozwalają one sięgać kapłanom po dodatkowe, zsyłane przez bóstwo zaklęcia.\
 Kapłan wybiera domeny spośród tych, które są dostępne dla jego bóstwa, podczas edycji postaci w lokacji startowej.
 
-![wybór domeny](../../../static/img/wiki/wiki-klasy/wybor-domeny.png)
+![](../../../static/img/wiki/wiki-klasy/wybor-domeny.png)
 
 ### Nowe domeny kapłańskie
 

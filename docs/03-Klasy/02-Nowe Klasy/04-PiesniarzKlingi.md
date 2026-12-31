@@ -4,7 +4,7 @@ sidebar_label: 'Pieśniarz Klingi'
 
 # Pieśniarz Klingi
 
-![pieśniarz klingi](../../../static/img/wiki/wiki-klasy/piesniarz-klingi.png)
+![](../../../static/img/wiki/wiki-klasy/piesniarz-klingi.png)
 
 ## (KLASA PRESTIŻOWA)
 

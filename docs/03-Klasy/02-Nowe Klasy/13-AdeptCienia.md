@@ -4,7 +4,7 @@ sidebar_label: 'Adept Cienia'
 
 # Adept Cienia
 
-![Adept Cienia – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/adept-cienia.png)
+![](../../../static/img/wiki/wiki-klasy/adept-cienia.png)
 
 ### (KLASA PRESTIŻOWA)
 Większość magów sięga po Splot, dar Mystry. Adept Cienia porzucił go dla tego, co leży pod spodem: Cienistego Splotu, sekretu bogini Shar. Kto raz zaczerpnie z niego do końca, nie wraca już do światła. W zamian jego czary przenikają przez magiczne osłony, a cudza magia ześlizguje się z niego jak z gładkiego kamienia.

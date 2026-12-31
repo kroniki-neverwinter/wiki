@@ -4,7 +4,7 @@ sidebar_label: 'Widmowy Wędrowiec'
 
 # Widmowy Wędrowiec
 
-![Widmowy Wędrowiec – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/widmowy-wedrowiec.png)
+![](../../../static/img/wiki/wiki-klasy/widmowy-wedrowiec.png)
 
 ### (KLASA PRESTIŻOWA)
 

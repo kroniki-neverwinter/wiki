@@ -5,7 +5,7 @@ sidebar_label: 'Genasi Ognia'
 
 # Genasi Ognia
 
-![genasi ognia](../../static/img/wiki/wiki-rasy/genasi-ognia.png)
+![](../../static/img/wiki/wiki-rasy/genasi-ognia.png)
 
 ### Rasa podstawowa
 Genasi ognia nie wymaga autoryzacji, oznacza to, że można założyć taką postać i natychmiast dołączyć do gry (nawet bez wysyłania karty postaci).

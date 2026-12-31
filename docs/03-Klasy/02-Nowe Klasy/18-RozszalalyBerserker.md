@@ -5,7 +5,7 @@ sidebar_label: 'Rozszalały Berserker'
 
 # Rozszalały Berserker
 
-![Rozszalały Berserker – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/rozszalaly-berserker.png)
+![](../../../static/img/wiki/wiki-klasy/rozszalaly-berserker.png)
 
 ### (KLASA PRESTIŻOWA)
 Rozszalały Berserker to wojownik, który nie panuje już nad swoim gniewem. Barbarzyńca potrafi wpaść w szał, a po walce ochłonąć. Rozszalały Berserker w Furii nie czuje bólu, nie słucha rozkazów i nie odróżnia przyjaciół od wrogów. Kiedy zabraknie mu przeciwników, potrafi rzucić się na własnych towarzyszy.

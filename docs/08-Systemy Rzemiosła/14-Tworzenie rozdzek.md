@@ -22,12 +22,12 @@ Puste różdżki (Kościana Różdżka) można zakupić w Neverwinter, w **Skryt
 
 **1.**
 
-![dialog tworzenie różdżek](../../static/img/wiki/wiki-rzemioslo/tworzenie-rozdzek-1.png)
+![](../../static/img/wiki/wiki-rzemioslo/tworzenie-rozdzek-1.png)
 
 **2.**
 
-![dialog tworzenie różdżek](../../static/img/wiki/wiki-rzemioslo/tworzenie-rozdzek-2.png)
+![](../../static/img/wiki/wiki-rzemioslo/tworzenie-rozdzek-2.png)
 
 **3.**
 
-![dialog tworzenie różdżek](../../static/img/wiki/wiki-rzemioslo/tworzenie-rozdzek-3.png)
+![](../../static/img/wiki/wiki-rzemioslo/tworzenie-rozdzek-3.png)

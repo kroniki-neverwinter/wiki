@@ -18,7 +18,7 @@ sidebar_label: 'Harfiarz Zawiadowca'
 **Opis:** Harfiarz uzyskuje dostęp do specjalnych wyrobów alchemicznych: Białej Wróżki, Flakonu Życia, Mikstury Oddechu Smoka, Mikstury Słonecznej Opończy i Zestawu Uzdrowiciela +10. \
 **Użycie:** automatycznie.
 
-![harfiarz przedmioty](../../../static/img/wiki/wiki-klasy/harfiarz-przedmioty.png)
+![](../../../static/img/wiki/wiki-klasy/harfiarz-przedmioty.png)
 
 ### Zaklęcia
 

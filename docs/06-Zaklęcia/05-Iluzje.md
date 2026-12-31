@@ -17,7 +17,7 @@ Iluzja, która zostanie zaatakowana lub stanie się celem Rozproszenia Magii zni
 
 Podczas rzucania czaru z kategorii iluzji można wybrać pożądany efekt z menu. 
 
-![iluzje](../../static/img/wiki/wiki-systemy/illusions.png)
+![](../../static/img/wiki/wiki-systemy/illusions.png)
 
 # Rozpoznanie Iluzji
 

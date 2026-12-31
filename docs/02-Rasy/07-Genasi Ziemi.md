@@ -5,7 +5,7 @@ sidebar_label: 'Genasi Ziemi'
 
 # Genasi Ziemi
 
-![genasi Ziemi](../../static/img/wiki/wiki-rasy/genasi-ziemi.png)
+![](../../static/img/wiki/wiki-rasy/genasi-ziemi.png)
 
 ### Rasa podstawowa
 Genasi ziemi nie wymaga autoryzacji, oznacza to, że można założyć taką postać i natychmiast dołączyć do gry (nawet bez wysyłania karty postaci).

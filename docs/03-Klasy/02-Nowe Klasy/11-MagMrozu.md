@@ -5,7 +5,7 @@ sidebar_label: 'Mag Mrozu'
 
 # Mag Mrozu
 
-![Mag Mrozu – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/mag-mrozu.png)
+![](../../../static/img/wiki/wiki-klasy/mag-mrozu.png)
 
 ### (KLASA PRESTIŻOWA)
 Tam, gdzie inni widzą tylko śmierć i pustkę, Mag Mrozu widzi czystą, doskonałą potęgę. Studiuje magię zimna w miejscach, w których oddech zamarza na ustach, a jego nauczycielami są zamieć, lodowiec i długa polarna noc. Zanim ktokolwiek nazwie go Magiem Mrozu, musi stanąć sam na sam z zamiecią, bez ognia i ochronnych czarów, i przeżyć.

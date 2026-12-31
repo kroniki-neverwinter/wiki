@@ -5,7 +5,7 @@ sidebar_label: 'Żeglarz'
 
 # Żeglarz
 
-![Żeglarz](../../../static/img/wiki/wiki-klasy/zeglarz.png)
+![](../../../static/img/wiki/wiki-klasy/zeglarz.png)
 
 ### (KLASA PODSTAWOWA)
 Żeglarze spędzają swoje życie na morzu, budząc się przy zapachu słonego powietrza i zasypiając w nocy przy dźwięku fal. Niektórzy żeglarze to pracowici, prości ludzie, którzy kochają życie na morzu. Inni to bezwzględni korsarze, dążący do zdobycia osobistego bogactwa siłą i umiejętnościami. Żeglarze mogą radzić sobie całkiem dobrze na lądzie, ale zawsze tęsknią za wolnością oceanu. Wielu ludzi zostaje żeglarzami, aby zobaczyć szeroki świat, podczas gdy inni wyruszają w morze w poszukiwaniu skarbów lub zemsty na wrogach. Ponieważ sytuacje na pokładzie mogą się szybko zmieniać, żeglarz musi być przygotowany na różne niebezpieczeństwa, od huraganów po pożary, od głodu po bunt. Żeglarz uczy się szybko dostosowywać do zmieniających się okoliczności, aby przetrwać. Żeglarze czują się najlepiej, gdy mają morze w zasięgu wzroku, a często popadają w przygnębienie, gdy zapuszczają się zbyt daleko w głąb lądu. Reagują błyskawicznie na zagrożenia i nagłe niebezpieczeństwa. Nie kierują się emocjami, lecz analizują sytuację i działają zgodnie z nią. Ci, którzy żyją na morzu, przyzwyczajeni są do trudów życia i przyjmują pragmatyczne podejście, aby przetrwać. Dla lądowych nowicjuszy taka postawa może wydawać się bezduszna, a nawet okrutna.

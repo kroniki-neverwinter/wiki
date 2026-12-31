@@ -5,7 +5,7 @@ sidebar_label: 'Sługa Fal'
 
 # Sługa Fal
 
-![Sługa Fal – kobieta i mężczyzna](../../../static/img/wiki/wiki-klasy/sluga-fal.png)
+![](../../../static/img/wiki/wiki-klasy/sluga-fal.png)
 
 ### (KLASA PRESTIŻOWA)
 Morze nie zna litości i nie przyjmuje przeprosin. Umberlee, Królowa Głębin, rości sobie prawo do każdego statku i każdego utopionego, a Słudzy Fal pilnują, by nikt o tym nie zapomniał. To jej wybrani kapłani: zbierają daniny w portach, błogosławią albo przeklinają rejsy i wrzucają do wody to, co się jej należy.
