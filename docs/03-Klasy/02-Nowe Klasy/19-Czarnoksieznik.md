@@ -5,6 +5,8 @@ sidebar_label: 'Czarnoksiężnik'
 
 # Czarnoksiężnik
 
+![Czarnoksiężniczka z zielonym podmuchem i czarnoksiężnik z ognistym znamieniem na dłoni](../../../static/img/wiki/wiki-klasy/czarnoksieznik.png)
+
 ### (KLASA PODSTAWOWA)
 Czarnoksiężnicy zawarli pakt z siłą spoza świata śmiertelnych: czartem, demonem, władcą fey albo istotą, której imienia lepiej nie wymawiać. Jedni zrobili to sami, inni odziedziczyli pakt po przodkach. W zamian otrzymali moc, której nie muszą się uczyć ani o nią modlić.
 
