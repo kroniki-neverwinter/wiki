@@ -6,7 +6,7 @@ sidebar_label: 'Czarnoksiężnik'
 # Czarnoksiężnik
 
 ### (KLASA PODSTAWOWA)
-Czarnoksiężnicy zawarli pakt z siłą spoza świata śmiertelnych: czartem, demonem, władcą wróżek albo istotą, której imienia lepiej nie wymawiać. Jedni zrobili to sami, inni odziedziczyli pakt po przodkach. W zamian otrzymali moc, której nie muszą się uczyć ani o nią modlić.
+Czarnoksiężnicy zawarli pakt z siłą spoza świata śmiertelnych: czartem, demonem, władcą fey albo istotą, której imienia lepiej nie wymawiać. Jedni zrobili to sami, inni odziedziczyli pakt po przodkach. W zamian otrzymali moc, której nie muszą się uczyć ani o nią modlić.
 
 Czarnoksiężnik nie rzuca czarów jak czarodziej czy kapłan. Włada Mrocznym Podmuchem i zna inwokacje, których może używać do woli, bez przygotowania i bez odpoczynku. Mieszkańcy Faerunu rzadko odróżniają go od sługi czartów, dlatego większość czarnoksiężników nie mówi, skąd ma swoją moc.
 
