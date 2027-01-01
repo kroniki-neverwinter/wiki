@@ -26,6 +26,20 @@ title: 'Nowe zaklęcia'
 
 ### Poziom III
 - **Broń Wstrząsowa:** jak ostrość, ale dla broni obuchowych
+- **Klątwa Nadciągających Ostrzy Legionu:** Klasa Pancerza wszystkich wrogów w promieniu 6,7 metra jest niższa o 2 przez 1 turę na poziom czarującego; bez rzutu obronnego. Nie sumuje się z Klątwą Nadciągających Ostrzy.
+- **Lodowy Wybuch:** 1k4 obrażeń od zimna i 1 punkt obrażeń obuchowych na poziom czarującego (maks. 10k4 i 10) w promieniu 6,7 metra; Refleks zmniejsza całość obrażeń o połowę
+- **Mroźny Dotyk:** po udanym ataku dotykowym zmniejsza Zręczność celu o 3k6 na 1 rundę na poziom czarującego; Wytrwałość zmniejsza karę o połowę. Nie sumuje się z Mniejszym Mroźnym Dotykiem i nie działa na istoty całkowicie niewrażliwe na zimno.
+- **Nieumarła Bomba:** przywołany przez czarującego nieumarły wybucha, gdy ktoś go zrani. Wybuch zadaje 1k6 obrażeń magicznych na każde 2 poziomy czarującego (maks. 10k6) wszystkim wrogom i sojusznikom w promieniu 3 metrów, a także samemu czarującemu, jeśli stoi zbyt blisko. Czarujący może mieć tylko jednego takiego nieumarłego, a czar trwa 1 godzinę na poziom.
+- **Pierścień Ostrzy:** ostrza krążą wokół czarującego przez 1 rundę na poziom i co rundę zadają każdemu wrogowi nie dalej niż 2,5 metra od niego 1k6 obrażeń ciętych i 1 na każde 2 poziomy czarującego (maks. +5)
+- **Promień Wyczerpania:** po udanym dystansowym ataku dotykowym Siła i Zręczność celu spadają o 6, a jego szybkość ruchu o połowę, na 1 rundę na poziom czarującego. Udany rzut na Wytrwałość ogranicza kary do 2 punktów i jednej czwartej szybkości.
+- **Strzała Mrocznego Płomienia:** najbliższy strzał z łuku lub kuszy zadaje dodatkowo 2k6 obrażeń magicznych i podpala cel, który przez 2 kolejne rundy otrzymuje po 2k6 takich samych obrażeń
+- **Ślepota na Rzeczywistość:** cel jest ogłuszony i oślepiony przez 1 rundę na poziom czarującego; Siła Woli odpiera, a rzut można ponawiać co rundę
+- **Światło Dnia:** dotknięta istota roztacza jasne światło przez 10 tur na poziom czarującego. Światło i magiczna Ciemność rozpraszają się wzajemnie: gdy znajdą się bliżej niż 18 metrów od siebie, oba czary przestają działać. Jedno Światło Dnia rozprasza jedną Ciemność.
+- **Tnąca Ciemność:** po udanym dystansowym ataku dotykowym zadaje 1k8 obrażeń od energii negatywnej na każde 2 poziomy czarującego (maks. 5k8). Nieumarłych leczy o tyle samo.
+- **Unieruchomienie Nieumarłych:** do 3 wrogich nieumarłych nie może się ruszać ani walczyć przez 1 rundę na poziom czarującego (maks. 5 rund); Siła Woli odpiera
+- **Uzdrowienie Zwierzęcego Towarzysza:** przywraca własnemu zwierzęcemu towarzyszowi 10 Punktów Wytrzymałości na poziom czarującego (maks. 150). Dla Łowcy jest to czar 3, a dla Druida 5 poziomu.
+- **Wigor:** cel odzyskuje 2 Punkty Wytrzymałości na rundę przez 10 rund i 1 rundę na poziom czarującego (maks. 25 rund). Zastępuje Mniejszy Wigor, ale nie sumuje się z innymi czarami, które zapewniają regenerację.
+- **Złe Oko:** cel ma karę -4 do ataku, rzutów obronnych i umiejętności przez 1 turę na poziom czarującego albo do chwili, gdy zrani czarującego; Siła Woli odpiera
 
 ### Poziom IV
 - **Grupowa Zbroja Maga**
