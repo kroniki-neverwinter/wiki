@@ -40,6 +40,14 @@ export function describeStatus(data, now = new Date()) {
       detail: playersText(data.players),
     };
   }
+  // Flaga z komendy Golema „/nwn stop”; znika po starcie serwera.
+  if (data.maintenance) {
+    return {
+      kind: "maintenance",
+      label: "Przerwa techniczna",
+      detail: "Niedługo wracamy",
+    };
+  }
   return isNightBreak(now)
     ? { kind: "offline", label: "Przerwa nocna", detail: "Start o 7:00" }
     : { kind: "offline", label: "Offline", detail: "Serwer nie odpowiada" };
