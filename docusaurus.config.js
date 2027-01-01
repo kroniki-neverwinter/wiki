@@ -31,6 +31,8 @@ const config = {
     apiUrl: process.env.KN_FORM_API_URL || defaultAppUrls.apiUrl,
     discordAuthUrl:
       process.env.KN_DISCORD_AUTH_URL || defaultAppUrls.discordAuthUrl,
+    serverStatusUrl:
+      process.env.KN_SERVER_STATUS_URL || defaultAppUrls.serverStatusUrl,
     discordMeUrl: process.env.KN_DISCORD_ME_URL || defaultAppUrls.discordMeUrl,
   },
 

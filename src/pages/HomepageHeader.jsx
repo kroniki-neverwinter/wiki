@@ -2,13 +2,14 @@ import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Heading from "@theme/Heading";
+import ServerStatusBadge from "../components/server-status/ServerStatusBadge";
 import logo from "../../static/img/KN_logo_transparent_2.png";
 import styles from "./index.module.css";
 
 const serverDetails = [
   ["Moduł", "KronikiNeverwinter"],
   ["Setting", "Zapomniane Krainy, Wybrzeże Mieczy"],
-  ["Adres serwera", "4.185.28.160"],
+  ["Adres serwera", "nwn.net.pl"],
   ["Port", "30121"],
 ];
 
@@ -21,6 +22,7 @@ export default function HomepageHeader() {
         <Heading as="h1" className="hero__title">
           {siteConfig.title}
         </Heading>
+        <ServerStatusBadge />
         <img
           src={logo}
           alt="Kroniki Neverwinter logo"
