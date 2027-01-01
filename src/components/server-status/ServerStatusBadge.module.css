@@ -1,0 +1,98 @@
+/* Odznaka statusu serwera na stronie głównej. Kolory wiki: pergamin i brąz; stan widać też po kształcie kropki. */
+.wrapper {
+  margin: 1rem 0;
+}
+
+.badge {
+  --paper: #f3eedc;
+  --line: rgb(188, 171, 131);
+  --state: #6b5f4c;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem 0.6rem;
+  padding: 0.45rem 1.1rem 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: var(--paper);
+  line-height: 1.35;
+}
+
+.online {
+  --state: #2c6527;
+}
+
+.offline {
+  --state: rgb(136, 59, 40);
+}
+
+:global([data-theme="dark"]) .badge {
+  --paper: #1f160c;
+  --line: #4a3820;
+  --state: #a8977a;
+}
+
+:global([data-theme="dark"]) .online {
+  --state: #8cc878;
+}
+
+:global([data-theme="dark"]) .offline {
+  --state: #e08a5e;
+}
+
+.dot {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  border: 2px dashed var(--state);
+  border-radius: 50%;
+}
+
+.online .dot {
+  border: 0;
+  background: var(--state);
+  animation: pulse 2.4s ease-out infinite;
+}
+
+.offline .dot {
+  border: 3px solid var(--state);
+}
+
+.label {
+  color: var(--state);
+}
+
+.detail {
+  padding-left: 0.6rem;
+  border-left: 1px solid var(--line);
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--state) 55%, transparent);
+  }
+
+  70%,
+  100% {
+    box-shadow: 0 0 0 9px transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .online .dot {
+    animation: none;
+  }
+}
+
+/* Na telefonie dłuższy tekst przechodzi do drugiej linii, więc kreska tylko by przeszkadzała. */
+@media (max-width: 480px) {
+  .badge {
+    border-radius: 18px;
+  }
+
+  .detail {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
