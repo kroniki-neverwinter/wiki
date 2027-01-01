@@ -75,6 +75,7 @@ Należy jednak pamiętać, że:
 | Wizja   	                         | VII | - | - | - | - | - |
 | Wielki obraz	                     | III | - | - | - | - | - |
 | Wielkie tworzenie	                 | V | - | - | - | - | - |
+| Wróżenie                           | IV | III | V | IV | - | - |
 | Wykrycie magii	                   | 0 | 0 | 0 | 0 | - | - |
 | Wykrycie myśli	                   | II | - | - | - | - | - |
 | Wykrycie podsłuchu	               | IV | - | - | - | - | - |
