@@ -27,6 +27,10 @@
   --state: rgb(136, 59, 40);
 }
 
+.maintenance {
+  --state: #8a5a00;
+}
+
 :global([data-theme="dark"]) .badge {
   --paper: #1f160c;
   --line: #4a3820;
@@ -39,6 +43,10 @@
 
 :global([data-theme="dark"]) .offline {
   --state: #e08a5e;
+}
+
+:global([data-theme="dark"]) .maintenance {
+  --state: #e2b04a;
 }
 
 .dot {
@@ -57,6 +65,11 @@
 
 .offline .dot {
   border: 3px solid var(--state);
+}
+
+.maintenance .dot {
+  border: 2px solid var(--state);
+  background: linear-gradient(90deg, var(--state) 50%, transparent 50%);
 }
 
 .label {
