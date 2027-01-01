@@ -78,6 +78,7 @@ Należy jednak pamiętać, że:
 | Wróżenie                           | IV | III | V | IV | - | - |
 | Wykrycie magii	                   | 0 | 0 | 0 | 0 | - | - |
 | Wykrycie myśli	                   | II | - | - | - | - | - |
+| Wykrycie nieumarłych               | I | - | I | - | - | I |
 | Wykrycie podsłuchu	               | IV | - | - | - | - | - |
 | Wykrycie sekretnego przejścia	     | I | - | - | - | - | - |
 | Wykrycie trucizny	                 | 0 | - | 0 | 0 | I | I |
