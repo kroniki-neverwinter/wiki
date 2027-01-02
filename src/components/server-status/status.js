@@ -16,7 +16,7 @@ export function isNightBreak(now = new Date()) {
 
 // „22 gracze” brzmi źle: formę „gracze” mają tylko liczby 2–4.
 export function playersText(count) {
-  if (count === 0) return "Nikogo w grze";
+  if (count === 0) return "Nikogo nie ma w grze";
   if (count === 1) return "1 gracz w grze";
   return `${count} ${count <= 4 ? "gracze" : "graczy"} w grze`;
 }
