@@ -54,6 +54,7 @@ Należy jednak pamiętać, że:
 | Niewykrywalność	                   | III | - | - | - | IV | - |
 | Obcowanie z naturą                 | - | - | - | V | IV | - |
 | Oddychanie pod wodą	               | III | - | III | III | - | - |
+| Odporna Kula Otiluke'a              | IV | - | - | - | - | - |
 | Otwórz/Zamknij	                   | 0 | - | - | - | - | - |
 | Ożywienie liny	                   | I | - | - | - | - | - |
 | Pirotechnika	                     | II | - | - | - | - | - |
