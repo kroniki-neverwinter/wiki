@@ -14,11 +14,11 @@ export function isNightBreak(now = new Date()) {
   return minutes >= BREAK_START && minutes < BREAK_END;
 }
 
-// „22 gracze” brzmi źle: formę „gracze” mają tylko liczby 2–4.
+// Decyzja: 1 gracz, a od 2 wzwyż zawsze „graczy” (także 2–4).
 export function playersText(count) {
   if (count === 0) return "Nikogo nie ma w grze";
   if (count === 1) return "1 gracz w grze";
-  return `${count} ${count <= 4 ? "gracze" : "graczy"} w grze`;
+  return `${count} graczy w grze`;
 }
 
 // data: odpowiedź API, null po błędzie, undefined przed pierwszą odpowiedzią.
