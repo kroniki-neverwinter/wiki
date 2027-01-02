@@ -56,7 +56,6 @@ title: 'Nowe zaklęcia'
 - **Krzyk:** 5k6 obrażeń od dźwięku i głuchota na 2k6 rund w stożku długości 9 metrów; udany rzut na Wytrwałość zmniejsza obrażenia o połowę i chroni przed głuchotą. Czaru nie można rzucić pod wpływem Ciszy.
 - **Mrożąca Strzała:** najbliższy strzał z łuku lub kuszy zadaje dodatkowo 2k6 obrażeń od zimna i paraliżuje cel na najwyżej 3 rundy; Wytrwałość odpiera paraliż, a rzut można ponawiać co rundę
 - **Nagły Stalagmit:** 1k6 obrażeń kłutych na poziom czarującego (maks. 10k6); udany rzut na Refleks zmniejsza obrażenia o połowę, a nieudany oznacza też, że cel przez 3 rundy nie może ruszyć się z miejsca. Może jednak walczyć i rzucać czary.
-- **Obniżenie Odporności na Czary:** zmniejsza odporność celu na czary o 1 na poziom czarującego (maks. 15) na 1 rundę na poziom; Wytrwałość odpiera, ale Stopień Trudności rzutu jest wyższy o 5
 - **Panaceum:** usuwa ślepotę, głuchotę, zamęt, oszołomienie, strach, paraliż, truciznę, chorobę, sen i ogłuszenie, a także przywraca 1k8 Punktów Wytrzymałości i 1 na poziom czarującego (maks. +20). Nieumarłych rani. Dla Kapłana jest to czar 4, a dla Druida i Szamana 5 poziomu.
 - **Skarabeusze Zagłady:** 1k6 obrażeń magicznych na każde 2 poziomy czarującego (maks. 10k6) każdemu wrogowi w stożku długości 11 metrów; Siła Woli zmniejsza obrażenia o połowę. Za każdą zranioną żywą istotę czarujący otrzymuje na 10 rund 1k4 tymczasowych Punktów Wytrzymałości.
 - **Tnące Rozproszenie:** działa jak Rozproszenie Magii, a wróg, z którego zdjęto czar, otrzymuje 2 punkty obrażeń magicznych na każdy krąg tego czaru
